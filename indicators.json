@@ -1854,9 +1854,9 @@
       }
     },
     "bid_depth": {
-      "n_samples": 63908,
-      "median_n_bids": 6.0,
-      "median_n_bidders": 5.0,
+      "n_samples": 64199,
+      "median_n_bids": 6,
+      "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
     },
     "boat_left": {
@@ -2013,8 +2013,8 @@
       "n_sold": 113,
       "days": 7,
       "source": "weekly_read.stall_metrics",
-      "prior_ns_rate": 0.2248062015503876,
-      "prior_reserve_gap": 0.4482758620689655
+      "prior_ns_rate": 0.2484472049689441,
+      "prior_reserve_gap": 0.47368421052631576
     },
     "manual_premium": {
       "manual_median": 53993.0,
@@ -3634,13 +3634,13 @@
       {
         "as_of": "2026-12-01",
         "value": 5.0,
-        "n": 63908,
+        "n": 64199,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 63908,
-          "median_n_bids": 6.0,
-          "median_n_bidders": 5.0,
+          "n_samples": 64199,
+          "median_n_bids": 6,
+          "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
         }
       }
@@ -56935,8 +56935,8 @@
           "n_sold": 113,
           "days": 7,
           "source": "weekly_read.stall_metrics",
-          "prior_ns_rate": 0.2248062015503876,
-          "prior_reserve_gap": 0.4482758620689655
+          "prior_ns_rate": 0.2484472049689441,
+          "prior_reserve_gap": 0.47368421052631576
         }
       }
     ]
