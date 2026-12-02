@@ -1867,7 +1867,7 @@
       }
     },
     "bid_depth": {
-      "n_samples": 64399,
+      "n_samples": 64507,
       "median_n_bids": 6,
       "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
@@ -3651,11 +3651,11 @@
       {
         "as_of": "2026-12-02",
         "value": 5.0,
-        "n": 64399,
+        "n": 64507,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 64399,
+          "n_samples": 64507,
           "median_n_bids": 6,
           "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
