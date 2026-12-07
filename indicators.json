@@ -1867,7 +1867,7 @@
       }
     },
     "bid_depth": {
-      "n_samples": 63163,
+      "n_samples": 63523,
       "median_n_bids": 6,
       "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
@@ -2028,8 +2028,8 @@
       "n_sold": 77,
       "days": 7,
       "source": "weekly_read.stall_metrics",
-      "prior_ns_rate": 0.2248062015503876,
-      "prior_reserve_gap": 0.4482758620689655
+      "prior_ns_rate": 0.3153153153153153,
+      "prior_reserve_gap": 0.17647058823529413
     },
     "manual_premium": {
       "manual_median": 52000.0,
@@ -2196,6 +2196,16 @@
       }
     },
     "poster_clock": [
+      {
+        "car_id": "chevrolet-camaro-4g",
+        "name": "Chevrolet Camaro (4th gen, 1993-2002)",
+        "launch_year": 1993,
+        "poster_year": null,
+        "peak_wallet_year": 2023,
+        "years_from_peak": 3,
+        "near_peak": true,
+        "note": null
+      },
       {
         "car_id": "pontiac-firebird-4g",
         "name": "Pontiac Firebird / Trans Am (4th gen, 1993-2002)",
@@ -2368,7 +2378,7 @@
       },
       {
         "_truncated": true,
-        "n_total": 102
+        "n_total": 105
       }
     ],
     "import_unlock": {
@@ -3727,11 +3737,11 @@
       {
         "as_of": "2026-12-07",
         "value": 5.0,
-        "n": 63163,
+        "n": 63523,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 63163,
+          "n_samples": 63523,
           "median_n_bids": 6,
           "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
@@ -60451,8 +60461,8 @@
           "n_sold": 77,
           "days": 7,
           "source": "weekly_read.stall_metrics",
-          "prior_ns_rate": 0.2248062015503876,
-          "prior_reserve_gap": 0.4482758620689655
+          "prior_ns_rate": 0.3153153153153153,
+          "prior_reserve_gap": 0.17647058823529413
         }
       }
     ]
