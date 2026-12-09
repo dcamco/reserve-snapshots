@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T13:16:53.919712-06:00",
+ "generated_at": "2026-12-09T13:27:35.426507-06:00",
  "tickets": [
   {
    "title": "2006 Lamborghini Gallardo Spyder",
@@ -1372,5 +1372,119 @@
    "err_pct": -4.1,
    "mode": "recap"
   }
- ]
+ ],
+ "calibration": {
+  "min_n": 20,
+  "baseline_excluded_n": 3,
+  "baseline_notes": {
+   "naive": "median of the car's last 5 prior hammers (>=3 needed)",
+   "det": "deterministic hammer (predictions.hammer_pred)",
+   "ai_adjust": "AI-adjusted hammer (predictions.hammer_ai_adjust)"
+  },
+  "modes": {
+   "live": {
+    "n": 2,
+    "sufficient": false
+   },
+   "recap": {
+    "n": 58,
+    "sufficient": true,
+    "desk": {
+     "n": 58,
+     "mae": 11.98,
+     "mae_ci": [
+      9.66,
+      14.34
+     ],
+     "median_bias": -5.25,
+     "median_bias_ci": [
+      -8.5,
+      -2.05
+     ],
+     "mean_bias": -6.4,
+     "mean_bias_ci": [
+      -9.95,
+      -3.12
+     ]
+    },
+    "baselines": {
+     "naive": {
+      "n": 55,
+      "mae": 45.15,
+      "mae_ci": [
+       34.79,
+       56.96
+      ],
+      "median_bias": -1.8,
+      "median_bias_ci": [
+       -10.3,
+       25.0
+      ],
+      "mean_bias": 14.17,
+      "mean_bias_ci": [
+       -0.87,
+       29.89
+      ],
+      "coverage": 0.948,
+      "desk_mae_same_lots": 11.79,
+      "mae_diff": -33.36,
+      "mae_diff_ci": [
+       -45.03,
+       -23.06
+      ]
+     },
+     "det": {
+      "n": 51,
+      "mae": 20.08,
+      "mae_ci": [
+       15.7,
+       24.52
+      ],
+      "median_bias": -7.3,
+      "median_bias_ci": [
+       -14.7,
+       2.5
+      ],
+      "mean_bias": -7.62,
+      "mean_bias_ci": [
+       -14.5,
+       -0.45
+      ],
+      "coverage": 0.879,
+      "desk_mae_same_lots": 11.88,
+      "mae_diff": -8.2,
+      "mae_diff_ci": [
+       -12.83,
+       -3.61
+      ]
+     },
+     "ai_adjust": {
+      "n": 51,
+      "mae": 20.54,
+      "mae_ci": [
+       14.53,
+       27.96
+      ],
+      "median_bias": -1.5,
+      "median_bias_ci": [
+       -5.7,
+       5.1
+      ],
+      "mean_bias": 3.94,
+      "mean_bias_ci": [
+       -4.28,
+       13.63
+      ],
+      "coverage": 0.879,
+      "desk_mae_same_lots": 11.88,
+      "mae_diff": -8.66,
+      "mae_diff_ci": [
+       -15.92,
+       -2.1
+      ]
+     }
+    }
+   }
+  }
+ }
 }
