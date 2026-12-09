@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T05:30:31.090143-06:00",
+ "generated_at": "2026-12-09T08:54:22.832571-06:00",
  "tickets": [
   {
    "title": "2006 Lamborghini Gallardo Spyder",
@@ -865,448 +865,512 @@
    "url": "https://bringatrailer.com/listing/2006-ferrari-612-scaglietti-32/",
    "expected": 255000.0,
    "hammer": 260000.0,
-   "err_pct": -1.9
+   "err_pct": -1.9,
+   "mode": "live"
   },
   {
    "title": "Original-Owner 1990 Ferrari 348 TS",
    "url": "https://bringatrailer.com/listing/1990-ferrari-348-58/",
    "expected": 91000.0,
    "hammer": 90000.0,
-   "err_pct": 1.1
+   "err_pct": 1.1,
+   "mode": "recap"
   },
   {
    "title": "Ex\u2013Tommy Hilfiger, 34k-Mile 1999 Ferrari 456M GT 6-Speed",
    "url": "https://bringatrailer.com/listing/1999-ferrari-456m-gt-5/",
    "expected": 118000.0,
    "hammer": 141456.0,
-   "err_pct": -16.6
+   "err_pct": -16.6,
+   "mode": "live"
   },
   {
    "title": "23k-Mile 2008 Porsche 911 Turbo Cabriolet",
    "url": "https://bringatrailer.com/listing/2008-porsche-911-turbo-cabriolet-191/",
    "expected": 88000.0,
    "hammer": 84000.0,
-   "err_pct": 4.8
+   "err_pct": 4.8,
+   "mode": "recap"
   },
   {
    "title": "2002 BMW M3 Coupe 6-Speed",
    "url": "https://bringatrailer.com/listing/2002-bmw-m3-coupe-136/",
    "expected": 22500.0,
    "hammer": 19750.0,
-   "err_pct": 13.9
+   "err_pct": 13.9,
+   "mode": "recap"
   },
   {
    "title": "15k-Mile 2006 Mercedes-Benz SL500",
    "url": "https://bringatrailer.com/listing/2006-mercedes-benz-sl500-124/",
    "expected": 18000.0,
    "hammer": 22500.0,
-   "err_pct": -20.0
+   "err_pct": -20.0,
+   "mode": "recap"
   },
   {
    "title": "2007 Mercedes-Benz SL65 AMG Designo Graphite Edition",
    "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl65-amg-43/",
    "expected": 41000.0,
    "hammer": 38000.0,
-   "err_pct": 7.9
+   "err_pct": 7.9,
+   "mode": "recap"
   },
   {
    "title": "Euro 1994 BMW 850CSi 6-Speed",
    "url": "https://bringatrailer.com/listing/1994-bmw-850csi-54/",
    "expected": 102000.0,
    "hammer": null,
-   "err_pct": null
+   "err_pct": null,
+   "mode": "recap"
   },
   {
    "title": "1990 BMW 325i Convertible 5-Speed",
    "url": "https://bringatrailer.com/listing/1989-bmw-325i-225/",
    "expected": 10500.0,
    "hammer": 9000.0,
-   "err_pct": 16.7
+   "err_pct": 16.7,
+   "mode": "recap"
   },
   {
    "title": "2007 Mercedes-Benz SL550 50th Anniversary Edition",
    "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl550-181/",
    "expected": 15000.0,
    "hammer": 14000.0,
-   "err_pct": 7.1
+   "err_pct": 7.1,
+   "mode": "recap"
   },
   {
    "title": "Original-Owner, 20k-Mile 1998 Pontiac Firebird Trans Am WS6 Coupe 6-Speed",
    "url": "https://bringatrailer.com/listing/1998-pontiac-firebird-trans-am-coupe-22/",
    "expected": 31000.0,
    "hammer": 32000.0,
-   "err_pct": -3.1
+   "err_pct": -3.1,
+   "mode": "recap"
   },
   {
    "title": "28k-Mile 2010 Porsche Cayman S",
    "url": "https://bringatrailer.com/listing/2010-porsche-cayman-s-43/",
    "expected": 29000.0,
    "hammer": 32000.0,
-   "err_pct": -9.4
+   "err_pct": -9.4,
+   "mode": "recap"
   },
   {
    "title": "12k-Mile 2001 Chevrolet Corvette Z06",
    "url": "https://bringatrailer.com/listing/2001-chevrolet-corvette-z06-94/",
    "expected": 28500.0,
    "hammer": 37250.0,
-   "err_pct": -23.5
+   "err_pct": -23.5,
+   "mode": "recap"
   },
   {
    "title": "2013 Maserati GranTurismo MC",
    "url": "https://bringatrailer.com/listing/2013-maserati-granturismo-mc-17/",
    "expected": 36000.0,
    "hammer": 37250.0,
-   "err_pct": -3.4
+   "err_pct": -3.4,
+   "mode": "recap"
   },
   {
    "title": "Supercharged 2008 Honda S2000",
    "url": "https://bringatrailer.com/listing/2008-honda-s2000-134/",
    "expected": 46000.0,
    "hammer": 51000.0,
-   "err_pct": -9.8
+   "err_pct": -9.8,
+   "mode": "recap"
   },
   {
    "title": "1996 Porsche 911 Carrera Coupe",
    "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-104/",
    "expected": 78000.0,
    "hammer": 88000.0,
-   "err_pct": -11.4
+   "err_pct": -11.4,
+   "mode": "recap"
   },
   {
    "title": "20k-Mile 2005 Ferrari F430 Spider",
    "url": "https://bringatrailer.com/listing/2005-ferrari-f430-105/",
    "expected": 190000.0,
    "hammer": 176000.0,
-   "err_pct": 8.0
+   "err_pct": 8.0,
+   "mode": "recap"
   },
   {
    "title": "16k-Mile 2007 Lamborghini Gallardo Spyder 6-Speed",
    "url": "https://bringatrailer.com/listing/2007-lamborghini-gallardo-spyder-15/",
    "expected": 235000.0,
    "hammer": 265000.0,
-   "err_pct": -11.3
+   "err_pct": -11.3,
+   "mode": "recap"
   },
   {
    "title": "91-Mile 2024 Porsche 718 Spyder RS Weissach",
    "url": "https://bringatrailer.com/listing/2024-porsche-718-spyder-rs-35/",
    "expected": 198000.0,
    "hammer": 211014.0,
-   "err_pct": -6.2
+   "err_pct": -6.2,
+   "mode": "recap"
   },
   {
    "title": "1996 Porsche 911 Carrera Coupe 6-Speed",
    "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-102/",
    "expected": 115000.0,
    "hammer": 112000.0,
-   "err_pct": 2.7
+   "err_pct": 2.7,
+   "mode": "recap"
   },
   {
    "title": "21k-Mile 2010 Audi R8 6-Speed",
    "url": "https://bringatrailer.com/listing/2010-audi-r8-77/",
    "expected": 88000.0,
    "hammer": 93500.0,
-   "err_pct": -5.9
+   "err_pct": -5.9,
+   "mode": "recap"
   },
   {
    "title": "49k-Mile 1991 Acura NSX 5-Speed",
    "url": "https://bringatrailer.com/listing/1991-acura-nsx-314/",
    "expected": 86000.0,
    "hammer": 90500.0,
-   "err_pct": -5.0
+   "err_pct": -5.0,
+   "mode": "recap"
   },
   {
    "title": "32k-Mile 1995 Porsche 911 Carrera Cabriolet",
    "url": "https://bringatrailer.com/listing/1995-porsche-911-carrera-cabriolet-192/",
    "expected": 58000.0,
    "hammer": 71000.0,
-   "err_pct": -18.3
+   "err_pct": -18.3,
+   "mode": "recap"
   },
   {
    "title": "1,200-Mile 2004 Ford Mustang SVT Cobra Mystichrome Convertible",
    "url": "https://bringatrailer.com/listing/2004-ford-mustang-svt-cobra-convertible-35/",
    "expected": 70000.0,
    "hammer": 62565.0,
-   "err_pct": 11.9
+   "err_pct": 11.9,
+   "mode": "recap"
   },
   {
    "title": "22-Years-Owned 1987 Porsche 911 Carrera Cabriolet G50",
    "url": "https://bringatrailer.com/listing/1987-porsche-911-carrera-cabriolet-151/",
    "expected": 70000.0,
    "hammer": 61411.0,
-   "err_pct": 14.0
+   "err_pct": 14.0,
+   "mode": "recap"
   },
   {
    "title": "8k-Mile 2006 Aston Martin V8 Vantage Coupe 6-Speed",
    "url": "https://bringatrailer.com/listing/2006-aston-martin-v8-vantage-73/",
    "expected": 56000.0,
    "hammer": 56000.0,
-   "err_pct": 0.0
+   "err_pct": 0.0,
+   "mode": "recap"
   },
   {
    "title": "Original-Owner, 5k-Mile 2002 Honda S2000",
    "url": "https://bringatrailer.com/listing/2002-honda-s2000-243/",
    "expected": 52000.0,
    "hammer": 55000.0,
-   "err_pct": -5.5
+   "err_pct": -5.5,
+   "mode": "recap"
   },
   {
    "title": "2005 Mercedes-Benz SL65 AMG",
    "url": "https://bringatrailer.com/listing/2005-mercedes-benz-sl65-amg-111-2/",
    "expected": 42000.0,
    "hammer": 44000.0,
-   "err_pct": -4.5
+   "err_pct": -4.5,
+   "mode": "recap"
   },
   {
    "title": "2005 Bentley Continental GT",
    "url": "https://bringatrailer.com/listing/2005-bentley-continental-gt-116/",
    "expected": 22000.0,
    "hammer": 31000.0,
-   "err_pct": -29.0
+   "err_pct": -29.0,
+   "mode": "recap"
   },
   {
    "title": "Modified 1991 BMW 850i",
    "url": "https://bringatrailer.com/listing/1991-bmw-850i-221/",
    "expected": 19000.0,
    "hammer": 18850.0,
-   "err_pct": 0.8
+   "err_pct": 0.8,
+   "mode": "recap"
   },
   {
    "title": "323k-Mile, Original-Owner 2004 Honda S2000",
    "url": "https://bringatrailer.com/listing/2004-honda-s2000-237/",
    "expected": 13500.0,
    "hammer": 17500.0,
-   "err_pct": -22.9
+   "err_pct": -22.9,
+   "mode": "recap"
   },
   {
    "title": "34k-Mile 2000 Porsche Boxster 5-Speed",
    "url": "https://bringatrailer.com/listing/2000-porsche-boxster-157/",
    "expected": 16000.0,
    "hammer": 14750.0,
-   "err_pct": 8.5
+   "err_pct": 8.5,
+   "mode": "recap"
   },
   {
    "title": "19k-Mile 1994 Pontiac Firebird Trans Am GT Coupe",
    "url": "https://bringatrailer.com/listing/1994-pontiac-firebird-trans-am-gt-coupe-9/",
    "expected": 15000.0,
    "hammer": 13127.0,
-   "err_pct": 14.3
+   "err_pct": 14.3,
+   "mode": "recap"
   },
   {
    "title": "2003 Mercedes-Benz SL500 Designo Launch Edition",
    "url": "https://bringatrailer.com/listing/2003-mercedes-benz-sl500-408/",
    "expected": 10500.0,
    "hammer": 9750.0,
-   "err_pct": 7.7
+   "err_pct": 7.7,
+   "mode": "recap"
   },
   {
    "title": "733-Mile 2001 Dodge Viper GTS",
    "url": "https://bringatrailer.com/listing/2001-dodge-viper-gts-54/",
    "expected": 81000.0,
    "hammer": null,
-   "err_pct": null
+   "err_pct": null,
+   "mode": "live"
   },
   {
    "title": "15k-Mile 1999 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-69/",
    "expected": 250000.0,
    "hammer": null,
-   "err_pct": null
+   "err_pct": null,
+   "mode": "live"
   },
   {
    "title": "11k-Mile 2002 Dodge Viper GTS Final Edition",
    "url": "https://bringatrailer.com/listing/2002-dodge-viper-gts-56/",
    "expected": 69000.0,
    "hammer": null,
-   "err_pct": null
+   "err_pct": null,
+   "mode": "live"
   },
   {
    "title": "Japanese-Market 2001 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-96/",
    "expected": 68000.0,
    "hammer": 73500.0,
-   "err_pct": -7.5
+   "err_pct": -7.5,
+   "mode": "recap"
   },
   {
    "title": "Euro 1985 Ferrari 308 GTS Quattrovalvole",
    "url": "https://bringatrailer.com/listing/1985-ferrari-308-gts-quattrovalvole-61/",
    "expected": 88000.0,
    "hammer": 90000.0,
-   "err_pct": -2.2
+   "err_pct": -2.2,
+   "mode": "recap"
   },
   {
    "title": "Non-Sunroof, RoW 1987 Porsche 911 Carrera Coupe G50",
    "url": "https://bringatrailer.com/listing/1987-porsche-911-carrera-coupe-127/",
    "expected": 92000.0,
    "hammer": 140987.0,
-   "err_pct": -34.7
+   "err_pct": -34.7,
+   "mode": "recap"
   },
   {
    "title": "1981 Porsche 928 5-Speed",
    "url": "https://bringatrailer.com/listing/1981-porsche-928s-3/",
    "expected": 42000.0,
    "hammer": 60000.0,
-   "err_pct": -30.0
+   "err_pct": -30.0,
+   "mode": "recap"
   },
   {
    "title": "21k-Mile 2003 Dodge Viper SRT-10 Roadster",
    "url": "https://bringatrailer.com/listing/2003-dodge-viper-srt-10-roadster-47/",
    "expected": 41000.0,
    "hammer": 52000.0,
-   "err_pct": -21.2
+   "err_pct": -21.2,
+   "mode": "recap"
   },
   {
    "title": "2001 BMW M3 Coupe 6-Speed",
    "url": "https://bringatrailer.com/listing/2001-bmw-m3-coupe-50/",
    "expected": 50000.0,
    "hammer": 48000.0,
-   "err_pct": 4.2
+   "err_pct": 4.2,
+   "mode": "recap"
   },
   {
    "title": "Single-Family-Owned 2007 Subaru Impreza WRX STi",
    "url": "https://bringatrailer.com/listing/2007-subaru-impreza-wrx-sti-88/",
    "expected": 32000.0,
    "hammer": 42755.0,
-   "err_pct": -25.2
+   "err_pct": -25.2,
+   "mode": "recap"
   },
   {
    "title": "33k-Mile 2018 Subaru WRX STi Type RA",
    "url": "https://bringatrailer.com/listing/2018-subaru-wrx-sti-34/",
    "expected": 33000.0,
    "hammer": 32250.0,
-   "err_pct": 2.3
+   "err_pct": 2.3,
+   "mode": "recap"
   },
   {
    "title": "One-Owner, Supercharged 1996 Ford Mustang SVT Cobra Convertible",
    "url": "https://bringatrailer.com/listing/1996-ford-mustang-svt-cobra-convertible-22/",
    "expected": 22500.0,
    "hammer": 27750.0,
-   "err_pct": -18.9
+   "err_pct": -18.9,
+   "mode": "recap"
   },
   {
    "title": "1997 BMW M3 Coupe 5-Speed",
    "url": "https://bringatrailer.com/listing/1997-bmw-m3-340/",
    "expected": 27500.0,
    "hammer": 23500.0,
-   "err_pct": 17.0
+   "err_pct": 17.0,
+   "mode": "recap"
   },
   {
    "title": "7k-Mile 2005 Lamborghini Murcielago Roadster 6-Speed Conversion",
    "url": "https://bringatrailer.com/listing/2005-lamborghini-murcielago-roadster-12/",
    "expected": 520000.0,
    "hammer": 650000.0,
-   "err_pct": -20.0
+   "err_pct": -20.0,
+   "mode": "recap"
   },
   {
    "title": "10k-Mile 2016 Lamborghini Aventador LP700-4 Roadster",
    "url": "https://bringatrailer.com/listing/2016-lamborghini-aventador-lp700-4-roadster-6/",
    "expected": 365000.0,
    "hammer": 416000.0,
-   "err_pct": -12.3
+   "err_pct": -12.3,
+   "mode": "recap"
   },
   {
    "title": "Euro 1986 Ferrari Testarossa",
    "url": "https://bringatrailer.com/listing/1986-ferrari-testarossa-49/",
    "expected": 195000.0,
    "hammer": 251000.0,
-   "err_pct": -22.3
+   "err_pct": -22.3,
+   "mode": "recap"
   },
   {
    "title": "25k-Mile 2010 Porsche 911 Turbo Cabriolet 6-Speed",
    "url": "https://bringatrailer.com/listing/2010-porsche-911-turbo-cabriolet-38-2/",
    "expected": 185000.0,
    "hammer": 180000.0,
-   "err_pct": 2.8
+   "err_pct": 2.8,
+   "mode": "recap"
   },
   {
    "title": "2011 Porsche 911 Turbo S Coupe",
    "url": "https://bringatrailer.com/listing/2011-porsche-911-turbo-s-coupe-65/",
    "expected": 135000.0,
    "hammer": 140000.0,
-   "err_pct": -3.6
+   "err_pct": -3.6,
+   "mode": "recap"
   },
   {
    "title": "1998 Porsche 911 Carrera Targa",
    "url": "https://bringatrailer.com/listing/1998-porsche-911-carrera-targa-17/",
    "expected": 85000.0,
    "hammer": 90000.0,
-   "err_pct": -5.6
+   "err_pct": -5.6,
+   "mode": "recap"
   },
   {
    "title": "47k-Mile 2003 BMW M5",
    "url": "https://bringatrailer.com/listing/2003-bmw-m5-255/",
    "expected": 60000.0,
    "hammer": 83539.0,
-   "err_pct": -28.2
+   "err_pct": -28.2,
+   "mode": "recap"
   },
   {
    "title": "Modified 1993 Toyota Supra Turbo 6-Speed",
    "url": "https://bringatrailer.com/listing/1993-toyota-supra-192/",
    "expected": 65000.0,
    "hammer": 82850.0,
-   "err_pct": -21.5
+   "err_pct": -21.5,
+   "mode": "recap"
   },
   {
    "title": "7k-Mile 2016 Porsche Cayman GT4 Project",
    "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-258/",
    "expected": 55000.0,
    "hammer": 66000.0,
-   "err_pct": -16.7
+   "err_pct": -16.7,
+   "mode": "recap"
   },
   {
    "title": "25k-Mile 2008 BMW M3 Sedan 6-Speed",
    "url": "https://bringatrailer.com/listing/2008-bmw-m3-sedan-62-2/",
    "expected": 55000.0,
    "hammer": 59500.0,
-   "err_pct": -7.6
+   "err_pct": -7.6,
+   "mode": "recap"
   },
   {
    "title": "18k-Mile 2015 Porsche Panamera Turbo S",
    "url": "https://bringatrailer.com/listing/2015-porsche-panamera-turbo-s-11/",
    "expected": 58000.0,
    "hammer": 52777.0,
-   "err_pct": 9.9
+   "err_pct": 9.9,
+   "mode": "recap"
   },
   {
    "title": "10k-Mile 2004 Mercedes-Benz SL55 AMG",
    "url": "https://bringatrailer.com/listing/2004-mercedes-benz-sl55-amg-120/",
    "expected": 29000.0,
    "hammer": 35000.0,
-   "err_pct": -17.1
+   "err_pct": -17.1,
+   "mode": "recap"
   },
   {
    "title": "2006 Lotus Elise",
    "url": "https://bringatrailer.com/listing/2006-lotus-elise-100/",
    "expected": 34000.0,
    "hammer": 34666.0,
-   "err_pct": -1.9
+   "err_pct": -1.9,
+   "mode": "recap"
   },
   {
    "title": "18k-Mile 2003 Chevrolet Corvette Z06",
    "url": "https://bringatrailer.com/listing/2003-chevrolet-corvette-z06-200/",
    "expected": 32000.0,
    "hammer": 34000.0,
-   "err_pct": -5.9
+   "err_pct": -5.9,
+   "mode": "recap"
   },
   {
    "title": "27k-Mile 2008 Mercedes-Benz SL55 AMG",
    "url": "https://bringatrailer.com/listing/2008-mercedes-benz-sl55-amg-28/",
    "expected": 34000.0,
    "hammer": 32000.0,
-   "err_pct": 6.2
+   "err_pct": 6.2,
+   "mode": "recap"
   },
   {
    "title": "2012 Maserati GranTurismo S",
    "url": "https://bringatrailer.com/listing/2012-maserati-granturismo-s-8/",
    "expected": 19000.0,
    "hammer": 30350.0,
-   "err_pct": -37.4
+   "err_pct": -37.4,
+   "mode": "recap"
   },
   {
    "title": "2013 Porsche Panamera GTS",
    "url": "https://bringatrailer.com/listing/2013-porsche-panamera-gts-37/",
    "expected": 29000.0,
    "hammer": 30250.0,
-   "err_pct": -4.1
+   "err_pct": -4.1,
+   "mode": "recap"
   }
  ]
 }

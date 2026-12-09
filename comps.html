@@ -140,8 +140,8 @@ button.ghost{background:var(--panel);border:1px solid var(--line2);color:var(--f
 <script>
 let D=null, I={}, R=[];
 const $=s=>document.querySelector(s), money=n=>n==null?'–':'$'+Math.round(n).toLocaleString();
-Promise.all([fetch('comps.json?v=1796815830').then(r=>r.json()),
-             fetch('intel.json?v=1796815830').then(r=>r.json()).catch(()=>({}))])
+Promise.all([fetch('comps.json?v=1796828062').then(r=>r.json()),
+             fetch('intel.json?v=1796828062').then(r=>r.json()).catch(()=>({}))])
   .then(([d,i])=>{D=d;I=i;init();});
 function premium(src,h){const p=D.premiums[src]||D.premium_default;let f=Math.max(h*p[0],p[1]);if(p[2])f=Math.min(f,p[2]);return f;}
 function allin(src,h){return h+premium(src,h);}
@@ -240,10 +240,11 @@ function intel(car){
   const vcol=/EARLY BUY/.test(it.verdict)?'up':(/FROTH|dead/.test(it.verdict)?'down':'dim');
   el.innerHTML=`<b class='${vcol}'>${it.verdict}</b> · forward-demand <b>${it.forward_demand}</b> (${it.phase})
     · rarity ${it.rarity}${it.survivors?' · ~'+it.survivors.toLocaleString()+' survivors':''}<br>
-    <span class='dim'>move 12m</span> ${pc(it.move_pct)} · <span class='dim'>ST trend</span> ${pc(it.st_trend_pct)}
+    <span class='dim'>move T12 vs prior</span> ${pc(it.move_pct)} · <span class='dim'>ST trend</span> ${pc(it.st_trend_pct)}
     · <span class='dim'>real CAGR</span> ${pc(it.real_cagr_pct)} · <span class='dim'>carry</span> ${it.carry_pct??'–'}%
     · <span class='dim'>NET real</span> <b class='${(it.net_real_pct??0)>=0?"up":"down"}'>${pc(it.net_real_pct)}</b><br>
-    <span class='dim'>12m median</span> ${money(it.median_value)} · <span class='dim'>90d floor (all-in p25)</span> ${money(it.floor_90d)}
+    <span class='dim'>12m median (hammer${it.median_value_n!=null?', n='+it.median_value_n:''})</span> ${money(it.median_value)}
+    · <span class='dim'>90d floor p25${it.floor_90d_n!=null?' (n='+it.floor_90d_n+')':''}</span> ${money(it.floor_90d_hammer)} hammer / ${money(it.floor_90d)} all-in
     · <span class='dim'>sell-through 12m</span> ${it.sell_through_12m??'–'}% (${it.settled_12m} settled)
     ${it.note?`<br><span class='dim'>${it.note}</span>`:''}`;
 }
