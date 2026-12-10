@@ -1867,7 +1867,7 @@
       }
     },
     "bid_depth": {
-      "n_samples": 64959,
+      "n_samples": 65079,
       "median_n_bids": 6,
       "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
@@ -1959,19 +1959,19 @@
       ],
       "ratio": 1.25,
       "n_tracked": 182,
-      "n_facets_on_tape": 579,
+      "n_facets_on_tape": 580,
       "grain": "car_id+transmission+sub_variant",
       "min_90d": 3,
       "min_t12": 5,
       "n_listed": 9
     },
     "manual_share": {
-      "raw_share": 0.6132233928844099,
+      "raw_share": 0.6133760879523591,
       "n_solds": 6549,
-      "n_manual": 4016,
-      "n_dual_books": 50,
-      "same_book_pooled": 0.5814621409921671,
-      "same_book_median": 0.5670454545454546,
+      "n_manual": 4017,
+      "n_dual_books": 53,
+      "same_book_pooled": 0.6078574914592484,
+      "same_book_median": 0.6341463414634146,
       "dual_car_ids": [
         "acura-nsx",
         "alfa-4c",
@@ -1987,6 +1987,7 @@
         "bmw-e9x-m3",
         "chevrolet-camaro-4g",
         "dodge-ram-srt10",
+        "dodge-viper",
         "ferrari-355",
         "ferrari-360",
         "ferrari-456",
@@ -2003,6 +2004,8 @@
         "mazda-rx7-fc",
         "mazda-rx7-fd",
         "mercedes-r230-sl",
+        "mitsubishi-evo-iv-vi",
+        "mitsubishi-evo-x",
         "nissan-300zx",
         "nissan-350z",
         "nissan-370z",
@@ -2039,15 +2042,15 @@
       "n_sold": 81,
       "days": 7,
       "source": "weekly_read.stall_metrics",
-      "prior_ns_rate": 0.3153153153153153,
-      "prior_reserve_gap": 0.17647058823529413
+      "prior_ns_rate": 0.18791946308724833,
+      "prior_reserve_gap": 0.6071428571428571
     },
     "manual_premium": {
       "manual_median": 54000.0,
-      "auto_median": 56875.0,
-      "n_manual": 3554,
-      "n_auto": 2190,
-      "naive_premium": -0.05054945054945059,
+      "auto_median": 56550.0,
+      "n_manual": 3552,
+      "n_auto": 2193,
+      "naive_premium": -0.04509283819628651,
       "naive_label": "mix, not premium",
       "same_book_premium": 0.525,
       "same_book_premium_pct": 52.5,
@@ -3774,11 +3777,11 @@
       {
         "as_of": "2026-12-09",
         "value": 5.0,
-        "n": 64959,
+        "n": 65079,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 64959,
+          "n_samples": 65079,
           "median_n_bids": 6,
           "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
@@ -7434,8 +7437,8 @@
       },
       {
         "as_of": "2026-12-09",
-        "value": -0.05054945054945059,
-        "n": 3554,
+        "value": -0.04509283819628651,
+        "n": 3552,
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
@@ -8974,7 +8977,7 @@
       },
       {
         "as_of": "2026-12-09",
-        "value": 0.6132233928844099,
+        "value": 0.6133760879523591,
         "n": 6549,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -9744,8 +9747,8 @@
       },
       {
         "as_of": "2026-12-09",
-        "value": 0.5814621409921671,
-        "n": 50,
+        "value": 0.6078574914592484,
+        "n": 53,
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
@@ -61630,8 +61633,8 @@
           "n_sold": 81,
           "days": 7,
           "source": "weekly_read.stall_metrics",
-          "prior_ns_rate": 0.3153153153153153,
-          "prior_reserve_gap": 0.17647058823529413
+          "prior_ns_rate": 0.18791946308724833,
+          "prior_reserve_gap": 0.6071428571428571
         }
       }
     ]
