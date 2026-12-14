@@ -1,6 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T22:51:46.958235-06:00",
+ "generated_at": "2026-12-13T23:51:46.472936-06:00",
+ "last_activity": "2026-11-16",
  "tickets": [
   {
    "title": "2006 Lamborghini Gallardo Spyder",
@@ -8,7 +9,9 @@
    "bid": null,
    "time_left": "\u2014",
    "close_at": null,
-   "status": "LOCKED"
+   "status": "LOCKED",
+   "ticketed_at": "2026-09-10",
+   "ended_at": null
   },
   {
    "title": "https://carsandbids.com/auctions/3gAmPZ4e/2008-lamborghini-gallardo-spyder",
@@ -16,7 +19,9 @@
    "bid": null,
    "time_left": "\u2014",
    "close_at": null,
-   "status": "LOCKED"
+   "status": "LOCKED",
+   "ticketed_at": "2026-09-11",
+   "ended_at": null
   },
   {
    "title": "https://carsandbids.com/auctions/KP0o24gQ/2000-ferrari-456m-gta",
@@ -24,7 +29,9 @@
    "bid": null,
    "time_left": "\u2014",
    "close_at": null,
-   "status": "LOCKED"
+   "status": "LOCKED",
+   "ticketed_at": "2026-09-11",
+   "ended_at": null
   },
   {
    "title": "https://silverarrowcars.com/products/2006-lamborghini-lp640-murcielago",
@@ -32,31 +39,9 @@
    "bid": null,
    "time_left": "\u2014",
    "close_at": null,
-   "status": "LOCKED"
-  },
-  {
-   "title": "10k-Mile 2004 Ferrari 360 Challenge Stradale 6-Speed Conversion",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-challenge-stradale-48/",
-   "bid": 625000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "12k-Mile 2004 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-115/",
-   "bid": 75000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "14k-Mile 2004 Ferrari 360 Spider 6-Speed",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-119/",
-   "bid": 175000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
+   "status": "LOCKED",
+   "ticketed_at": "2026-09-10",
+   "ended_at": null
   },
   {
    "title": "15k-Mile 2002 Ferrari 456M GTA",
@@ -64,279 +49,9 @@
    "bid": 42500,
    "time_left": "ended",
    "close_at": null,
-   "status": "NO_LOCK"
-  },
-  {
-   "title": "15k-Mile 2007 Ferrari F430",
-   "url": "https://bringatrailer.com/listing/2007-ferrari-f430-91/",
-   "bid": 193000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "NO_LOCK"
-  },
-  {
-   "title": "16k-Mile 1999 Ferrari 360 Modena 6-Speed",
-   "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-68/",
-   "bid": 210360,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "18k-Mile 1988 Mazda RX-7 Turbo 10th Anniversary 5-Speed",
-   "url": "https://bringatrailer.com/listing/1988-mazda-rx-7-turbo-10th-anniversary-15/",
-   "bid": 29000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "18k-Mile 2002 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-73/",
-   "bid": 97500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "18k-Mile 2003 Ferrari 360 Spider 6-Speed",
-   "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-96/",
-   "bid": 153500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "1980 Ferrari 308 GTSi",
-   "url": "https://bringatrailer.com/listing/1980-ferrari-308-gtsi-38/",
-   "bid": 55000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "1982 Ferrari 308 GTSi",
-   "url": "https://bringatrailer.com/listing/1982-ferrari-308-gtsi-24/",
-   "bid": 78000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "1988 Mazda RX-7 Turbo 10th Anniversary 5-Speed",
-   "url": "https://bringatrailer.com/listing/1988-mazda-rx-7-turbo-10th-anniversary-16/",
-   "bid": 20250,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "1999 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-70/",
-   "bid": 61000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "19k-Mile 2005 Ferrari 612 Scaglietti",
-   "url": "https://bringatrailer.com/listing/2005-ferrari-612-scaglietti-46/",
-   "bid": 81500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "2000 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-111/",
-   "bid": 65500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "2000 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-114/",
-   "bid": 80000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "2000 Ferrari 360 Modena Challenge Race Car",
-   "url": "https://bringatrailer.com/listing/2000-ferrari-360-challenge-race-car-2/",
-   "bid": null,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "2001 Ferrari 360 Spider 6-Speed",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-109/",
-   "bid": 77000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "2003 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/2003-ferrari-360-modena-63/",
-   "bid": 101000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "2003 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/2003-ferrari-360-modena-62/",
-   "bid": 88360,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "20k-Mile 2001 Ferrari 550 Maranello",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-550-maranello-36/",
-   "bid": 251000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "20k-Mile 2004 Ferrari 360 Challenge Stradale",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-challenge-stradale-54/",
-   "bid": 675000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "21k-Mile 2000 Ferrari 456M GT 6-Speed",
-   "url": "https://bringatrailer.com/listing/2000-ferrari-456m-gt-11/",
-   "bid": 135000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "22k-Mile 2004 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-118/",
-   "bid": 81000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "24-Years-Owned Euro 1981 Ferrari 308 GTBi Project",
-   "url": "https://bringatrailer.com/listing/1981-ferrari-308-gtbi-8/",
-   "bid": null,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "24k-Mile 2000 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-110/",
-   "bid": 86500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "26k-Kilometer 1997 Ferrari 456 GTA",
-   "url": "https://bringatrailer.com/listing/1997-ferrari-456-gta-13/",
-   "bid": 67500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "NO_LOCK"
-  },
-  {
-   "title": "28k-Mile 2000 Ferrari 360 Modena",
-   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-112/",
-   "bid": 80000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "29k-Mile 2001 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-110/",
-   "bid": 86000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "32k-Mile 2001 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-112/",
-   "bid": 83000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "44k-Mile 1993 Ferrari 348 TS Serie Speciale",
-   "url": "https://bringatrailer.com/listing/1993-ferrari-348-serie-speciale-2-2/",
-   "bid": 284250,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "5,500-Mile 2003 Ferrari 456M GTA",
-   "url": "https://bringatrailer.com/listing/2003-ferrari-456m-gta-11/",
-   "bid": 91000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "50k-Mile 1995 Ferrari 456 GT 6-Speed",
-   "url": "https://bringatrailer.com/listing/1995-ferrari-456-gt-48/",
-   "bid": 62000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "5k-Mile 2004 Ferrari 360 Spider 6-Speed",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-117/",
-   "bid": 255000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "Euro 1977 Ferrari 308 GTB &#8220;Vetroresina&#8221; Fiberglass Bodywork",
-   "url": "https://bringatrailer.com/listing/complete-factory-fiberglass-body/",
-   "bid": 13000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "Euro 1984 Ferrari 308 GTS Quattrovalvole",
-   "url": "https://bringatrailer.com/listing/1984-ferrari-308-gts-quattrovalvole-32/",
-   "bid": 58888,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "Original-Owner 1987 Mazda RX-7 Turbo II 5-Speed",
-   "url": "https://bringatrailer.com/listing/1987-mazda-rx-7-turbo-ii-10/",
-   "bid": 32000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
-  },
-  {
-   "title": "Turbocharged, 29k-Mile 1989 Mazda RX-7 Convertible 5-Speed",
-   "url": "https://bringatrailer.com/listing/1989-mazda-rx-7-convertible-24/",
-   "bid": 25000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "ticketed (awaiting lock)"
+   "status": "NO_LOCK",
+   "ticketed_at": "2026-11-16",
+   "ended_at": "2026-11-23"
   },
   {
    "title": "https://bringatrailer.com/listing/1984-ferrari-400i-2/",
@@ -344,15 +59,169 @@
    "bid": 40000,
    "time_left": "ended",
    "close_at": null,
-   "status": "NO_LOCK"
+   "status": "NO_LOCK",
+   "ticketed_at": "2026-11-16",
+   "ended_at": "2026-11-16"
   },
   {
-   "title": "1,200-Mile 2004 Ford Mustang SVT Cobra Mystichrome Convertible",
-   "url": "https://bringatrailer.com/listing/2004-ford-mustang-svt-cobra-convertible-35/",
+   "title": "44k-Mile 1993 Ferrari 348 TS Serie Speciale",
+   "url": "https://bringatrailer.com/listing/1993-ferrari-348-serie-speciale-2-2/",
+   "bid": 284250,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-29",
+   "ended_at": "2026-10-07"
+  },
+  {
+   "title": "1980 Ferrari 308 GTSi",
+   "url": "https://bringatrailer.com/listing/1980-ferrari-308-gtsi-38/",
    "bid": 55000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-10-01",
+   "ended_at": "2026-10-06"
+  },
+  {
+   "title": "1999 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-70/",
+   "bid": 61000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-29",
+   "ended_at": "2026-10-05"
+  },
+  {
+   "title": "2000 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-114/",
+   "bid": 80000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-28",
+   "ended_at": "2026-10-03"
+  },
+  {
+   "title": "Euro 1984 Ferrari 308 GTS Quattrovalvole",
+   "url": "https://bringatrailer.com/listing/1984-ferrari-308-gts-quattrovalvole-32/",
+   "bid": 58888,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-28",
+   "ended_at": "2026-10-03"
+  },
+  {
+   "title": "18k-Mile 2003 Ferrari 360 Spider 6-Speed",
+   "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-96/",
+   "bid": 153500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-26",
+   "ended_at": "2026-10-02"
+  },
+  {
+   "title": "32k-Mile 2001 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-112/",
+   "bid": 83000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-26",
+   "ended_at": "2026-10-01"
+  },
+  {
+   "title": "2003 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/2003-ferrari-360-modena-62/",
+   "bid": 88360,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-26",
+   "ended_at": "2026-09-30"
+  },
+  {
+   "title": "20k-Mile 2004 Ferrari 360 Challenge Stradale",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-challenge-stradale-54/",
+   "bid": 675000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-18",
+   "ended_at": "2026-09-29"
+  },
+  {
+   "title": "21k-Mile 2000 Ferrari 456M GT 6-Speed",
+   "url": "https://bringatrailer.com/listing/2000-ferrari-456m-gt-11/",
+   "bid": 135000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-22",
+   "ended_at": "2026-09-29"
+  },
+  {
+   "title": "22k-Mile 2004 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-118/",
+   "bid": 81000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-29"
+  },
+  {
+   "title": "28k-Mile 2000 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-112/",
+   "bid": 80000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-22",
+   "ended_at": "2026-09-28"
+  },
+  {
+   "title": "2000 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-111/",
+   "bid": 65500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-20",
+   "ended_at": "2026-09-26"
+  },
+  {
+   "title": "19k-Mile 2005 Ferrari 612 Scaglietti",
+   "url": "https://bringatrailer.com/listing/2005-ferrari-612-scaglietti-46/",
+   "bid": 81500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-19",
+   "ended_at": "2026-09-25"
+  },
+  {
+   "title": "5,500-Mile 2003 Ferrari 456M GTA",
+   "url": "https://bringatrailer.com/listing/2003-ferrari-456m-gta-11/",
+   "bid": 91000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-19",
+   "ended_at": "2026-09-25"
+  },
+  {
+   "title": "14k-Mile 2004 Ferrari 360 Spider 6-Speed",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-119/",
+   "bid": 175000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-18",
+   "ended_at": "2026-09-24"
   },
   {
    "title": "10k-Mile 2004 Mercedes-Benz SL55 AMG",
@@ -360,7 +229,9 @@
    "bid": 19250,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "10k-Mile 2016 Lamborghini Aventador LP700-4 Roadster",
@@ -368,47 +239,9 @@
    "bid": 407000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "11k-Mile 2002 Dodge Viper GTS Final Edition",
-   "url": "https://bringatrailer.com/listing/2002-dodge-viper-gts-56/",
-   "bid": 59000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "12k-Mile 2001 Chevrolet Corvette Z06",
-   "url": "https://bringatrailer.com/listing/2001-chevrolet-corvette-z06-94/",
-   "bid": 34000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "15k-Mile 1999 Ferrari 360 Modena 6-Speed",
-   "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-69/",
-   "bid": 250360,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "15k-Mile 2006 Mercedes-Benz SL500",
-   "url": "https://bringatrailer.com/listing/2006-mercedes-benz-sl500-124/",
-   "bid": 16500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "16k-Mile 2007 Lamborghini Gallardo Spyder 6-Speed",
-   "url": "https://bringatrailer.com/listing/2007-lamborghini-gallardo-spyder-15/",
-   "bid": 235000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "18k-Mile 2003 Chevrolet Corvette Z06",
@@ -416,7 +249,9 @@
    "bid": 30500,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "18k-Mile 2015 Porsche Panamera Turbo S",
@@ -424,47 +259,9 @@
    "bid": null,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "1981 Porsche 928 5-Speed",
-   "url": "https://bringatrailer.com/listing/1981-porsche-928s-3/",
-   "bid": 26250,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "1990 BMW 325i Convertible 5-Speed",
-   "url": "https://bringatrailer.com/listing/1989-bmw-325i-225/",
-   "bid": 8500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "1996 Porsche 911 Carrera Coupe",
-   "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-104/",
-   "bid": 86000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "1996 Porsche 911 Carrera Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-102/",
-   "bid": 80000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "1997 BMW M3 Coupe 5-Speed",
-   "url": "https://bringatrailer.com/listing/1997-bmw-m3-340/",
-   "bid": 22250,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "1998 Porsche 911 Carrera Targa",
@@ -472,55 +269,9 @@
    "bid": 82000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "19k-Mile 1994 Pontiac Firebird Trans Am GT Coupe",
-   "url": "https://bringatrailer.com/listing/1994-pontiac-firebird-trans-am-gt-coupe-9/",
-   "bid": 11500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2001 BMW M3 Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2001-bmw-m3-coupe-50/",
-   "bid": 39000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2002 BMW M3 Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2002-bmw-m3-coupe-136/",
-   "bid": 15000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2003 Mercedes-Benz SL500 Designo Launch Edition",
-   "url": "https://bringatrailer.com/listing/2003-mercedes-benz-sl500-408/",
-   "bid": 7000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2005 Bentley Continental GT",
-   "url": "https://bringatrailer.com/listing/2005-bentley-continental-gt-116/",
-   "bid": 20500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2005 Mercedes-Benz SL65 AMG",
-   "url": "https://bringatrailer.com/listing/2005-mercedes-benz-sl65-amg-111-2/",
-   "bid": 42500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "2006 Lotus Elise",
@@ -528,23 +279,9 @@
    "bid": 34666,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2007 Mercedes-Benz SL550 50th Anniversary Edition",
-   "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl550-181/",
-   "bid": 13500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2007 Mercedes-Benz SL65 AMG Designo Graphite Edition",
-   "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl65-amg-43/",
-   "bid": 38000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "2011 Porsche 911 Turbo S Coupe",
@@ -552,7 +289,9 @@
    "bid": 115000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "2012 Maserati GranTurismo S",
@@ -560,15 +299,9 @@
    "bid": 21500,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "2013 Maserati GranTurismo MC",
-   "url": "https://bringatrailer.com/listing/2013-maserati-granturismo-mc-17/",
-   "bid": 32000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "2013 Porsche Panamera GTS",
@@ -576,47 +309,9 @@
    "bid": null,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "20k-Mile 2005 Ferrari F430 Spider",
-   "url": "https://bringatrailer.com/listing/2005-ferrari-f430-105/",
-   "bid": 176000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "21k-Mile 2003 Dodge Viper SRT-10 Roadster",
-   "url": "https://bringatrailer.com/listing/2003-dodge-viper-srt-10-roadster-47/",
-   "bid": 52000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "21k-Mile 2010 Audi R8 6-Speed",
-   "url": "https://bringatrailer.com/listing/2010-audi-r8-77/",
-   "bid": 92500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "22-Years-Owned 1987 Porsche 911 Carrera Cabriolet G50",
-   "url": "https://bringatrailer.com/listing/1987-porsche-911-carrera-cabriolet-151/",
-   "bid": 60911,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "23k-Mile 2008 Porsche 911 Turbo Cabriolet",
-   "url": "https://bringatrailer.com/listing/2008-porsche-911-turbo-cabriolet-191/",
-   "bid": 69500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "25k-Mile 2008 BMW M3 Sedan 6-Speed",
@@ -624,7 +319,9 @@
    "bid": 40000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "25k-Mile 2010 Porsche 911 Turbo Cabriolet 6-Speed",
@@ -632,7 +329,9 @@
    "bid": 160992,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "27k-Mile 2008 Mercedes-Benz SL55 AMG",
@@ -640,55 +339,9 @@
    "bid": 23000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "28k-Mile 2010 Porsche Cayman S",
-   "url": "https://bringatrailer.com/listing/2010-porsche-cayman-s-43/",
-   "bid": 24500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "323k-Mile, Original-Owner 2004 Honda S2000",
-   "url": "https://bringatrailer.com/listing/2004-honda-s2000-237/",
-   "bid": 17500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "32k-Mile 1995 Porsche 911 Carrera Cabriolet",
-   "url": "https://bringatrailer.com/listing/1995-porsche-911-carrera-cabriolet-192/",
-   "bid": 55500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "33k-Mile 2018 Subaru WRX STi Type RA",
-   "url": "https://bringatrailer.com/listing/2018-subaru-wrx-sti-34/",
-   "bid": 29000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "34k-Mile 2000 Porsche Boxster 5-Speed",
-   "url": "https://bringatrailer.com/listing/2000-porsche-boxster-157/",
-   "bid": 10050,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "37k-Mile 2006 Ferrari 612 Scaglietti 6-Speed",
-   "url": "https://bringatrailer.com/listing/2006-ferrari-612-scaglietti-32/",
-   "bid": 215000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "47k-Mile 2003 BMW M5",
@@ -696,23 +349,9 @@
    "bid": 52500,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "49k-Mile 1991 Acura NSX 5-Speed",
-   "url": "https://bringatrailer.com/listing/1991-acura-nsx-314/",
-   "bid": 88000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "733-Mile 2001 Dodge Viper GTS",
-   "url": "https://bringatrailer.com/listing/2001-dodge-viper-gts-54/",
-   "bid": 70000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "7k-Mile 2005 Lamborghini Murcielago Roadster 6-Speed Conversion",
@@ -720,7 +359,9 @@
    "bid": 555555,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "7k-Mile 2016 Porsche Cayman GT4 Project",
@@ -728,23 +369,9 @@
    "bid": null,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "8k-Mile 2006 Aston Martin V8 Vantage Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2006-aston-martin-v8-vantage-73/",
-   "bid": 54000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "91-Mile 2024 Porsche 718 Spyder RS Weissach",
-   "url": "https://bringatrailer.com/listing/2024-porsche-718-spyder-rs-35/",
-   "bid": 211014,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "Euro 1985 Ferrari 308 GTS Quattrovalvole",
@@ -752,7 +379,9 @@
    "bid": 86500,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "Euro 1986 Ferrari Testarossa",
@@ -760,39 +389,9 @@
    "bid": 165000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Euro 1994 BMW 850CSi 6-Speed",
-   "url": "https://bringatrailer.com/listing/1994-bmw-850csi-54/",
-   "bid": 94000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Ex\u2013Tommy Hilfiger, 34k-Mile 1999 Ferrari 456M GT 6-Speed",
-   "url": "https://bringatrailer.com/listing/1999-ferrari-456m-gt-5/",
-   "bid": 130000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Japanese-Market 2001 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-96/",
-   "bid": 42610,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Modified 1991 BMW 850i",
-   "url": "https://bringatrailer.com/listing/1991-bmw-850i-221/",
-   "bid": 17350,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
   },
   {
    "title": "Modified 1993 Toyota Supra Turbo 6-Speed",
@@ -800,7 +399,69 @@
    "bid": 82850,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-23",
+   "ended_at": "2026-09-22"
+  },
+  {
+   "title": "1981 Porsche 928 5-Speed",
+   "url": "https://bringatrailer.com/listing/1981-porsche-928s-3/",
+   "bid": 26250,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
+  },
+  {
+   "title": "1997 BMW M3 Coupe 5-Speed",
+   "url": "https://bringatrailer.com/listing/1997-bmw-m3-340/",
+   "bid": 22250,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
+  },
+  {
+   "title": "2001 BMW M3 Coupe 6-Speed",
+   "url": "https://bringatrailer.com/listing/2001-bmw-m3-coupe-50/",
+   "bid": 39000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
+  },
+  {
+   "title": "21k-Mile 2003 Dodge Viper SRT-10 Roadster",
+   "url": "https://bringatrailer.com/listing/2003-dodge-viper-srt-10-roadster-47/",
+   "bid": 52000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
+  },
+  {
+   "title": "33k-Mile 2018 Subaru WRX STi Type RA",
+   "url": "https://bringatrailer.com/listing/2018-subaru-wrx-sti-34/",
+   "bid": 29000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
+  },
+  {
+   "title": "Japanese-Market 2001 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-96/",
+   "bid": 42610,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
   },
   {
    "title": "Non-Sunroof, RoW 1987 Porsche 911 Carrera Coupe G50",
@@ -808,7 +469,9 @@
    "bid": 110000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
   },
   {
    "title": "One-Owner, Supercharged 1996 Ford Mustang SVT Cobra Convertible",
@@ -816,31 +479,9 @@
    "bid": 20750,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Original-Owner 1990 Ferrari 348 TS",
-   "url": "https://bringatrailer.com/listing/1990-ferrari-348-58/",
-   "bid": 87500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Original-Owner, 20k-Mile 1998 Pontiac Firebird Trans Am WS6 Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/1998-pontiac-firebird-trans-am-coupe-22/",
-   "bid": 28000,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
-  },
-  {
-   "title": "Original-Owner, 5k-Mile 2002 Honda S2000",
-   "url": "https://bringatrailer.com/listing/2002-honda-s2000-243/",
-   "bid": 51500,
-   "time_left": "ended",
-   "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
   },
   {
    "title": "Single-Family-Owned 2007 Subaru Impreza WRX STi",
@@ -848,7 +489,479 @@
    "bid": 41250,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-21",
+   "ended_at": "2026-09-20"
+  },
+  {
+   "title": "1988 Mazda RX-7 Turbo 10th Anniversary 5-Speed",
+   "url": "https://bringatrailer.com/listing/1988-mazda-rx-7-turbo-10th-anniversary-16/",
+   "bid": 20250,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-13",
+   "ended_at": "2026-09-19"
+  },
+  {
+   "title": "2003 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/2003-ferrari-360-modena-63/",
+   "bid": 101000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-13",
+   "ended_at": "2026-09-19"
+  },
+  {
+   "title": "50k-Mile 1995 Ferrari 456 GT 6-Speed",
+   "url": "https://bringatrailer.com/listing/1995-ferrari-456-gt-48/",
+   "bid": 62000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-12",
+   "ended_at": "2026-09-18"
+  },
+  {
+   "title": "15k-Mile 1999 Ferrari 360 Modena 6-Speed",
+   "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-69/",
+   "bid": 250360,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-11",
+   "ended_at": "2026-09-17"
+  },
+  {
+   "title": "1982 Ferrari 308 GTSi",
+   "url": "https://bringatrailer.com/listing/1982-ferrari-308-gtsi-24/",
+   "bid": 78000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-11",
+   "ended_at": "2026-09-17"
+  },
+  {
+   "title": "10k-Mile 2004 Ferrari 360 Challenge Stradale 6-Speed Conversion",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-challenge-stradale-48/",
+   "bid": 625000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-05",
+   "ended_at": "2026-09-16"
+  },
+  {
+   "title": "20k-Mile 2001 Ferrari 550 Maranello",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-550-maranello-36/",
+   "bid": 251000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-10",
+   "ended_at": "2026-09-16"
+  },
+  {
+   "title": "24k-Mile 2000 Ferrari 360 Modena",
+   "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-110/",
+   "bid": 86500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-16"
+  },
+  {
+   "title": "15k-Mile 2007 Ferrari F430",
+   "url": "https://bringatrailer.com/listing/2007-ferrari-f430-91/",
+   "bid": 193000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "NO_LOCK",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-15"
+  },
+  {
+   "title": "18k-Mile 2002 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-73/",
+   "bid": 97500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-15"
+  },
+  {
+   "title": "Euro 1977 Ferrari 308 GTB &#8220;Vetroresina&#8221; Fiberglass Bodywork",
+   "url": "https://bringatrailer.com/listing/complete-factory-fiberglass-body/",
+   "bid": 13000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-15"
+  },
+  {
+   "title": "Turbocharged, 29k-Mile 1989 Mazda RX-7 Convertible 5-Speed",
+   "url": "https://bringatrailer.com/listing/1989-mazda-rx-7-convertible-24/",
+   "bid": 25000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-15"
+  },
+  {
+   "title": "11k-Mile 2002 Dodge Viper GTS Final Edition",
+   "url": "https://bringatrailer.com/listing/2002-dodge-viper-gts-56/",
+   "bid": 59000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-14",
+   "ended_at": "2026-09-14"
+  },
+  {
+   "title": "18k-Mile 1988 Mazda RX-7 Turbo 10th Anniversary 5-Speed",
+   "url": "https://bringatrailer.com/listing/1988-mazda-rx-7-turbo-10th-anniversary-15/",
+   "bid": 29000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-06",
+   "ended_at": "2026-09-12"
+  },
+  {
+   "title": "29k-Mile 2001 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-110/",
+   "bid": 86000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-05",
+   "ended_at": "2026-09-11"
+  },
+  {
+   "title": "Ex\u2013Tommy Hilfiger, 34k-Mile 1999 Ferrari 456M GT 6-Speed",
+   "url": "https://bringatrailer.com/listing/1999-ferrari-456m-gt-5/",
+   "bid": 130000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-11",
+   "ended_at": "2026-09-11"
+  },
+  {
+   "title": "Original-Owner 1987 Mazda RX-7 Turbo II 5-Speed",
+   "url": "https://bringatrailer.com/listing/1987-mazda-rx-7-turbo-ii-10/",
+   "bid": 32000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-05",
+   "ended_at": "2026-09-11"
+  },
+  {
+   "title": "16k-Mile 1999 Ferrari 360 Modena 6-Speed",
+   "url": "https://bringatrailer.com/listing/1999-ferrari-360-modena-68/",
+   "bid": 210360,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-04",
+   "ended_at": "2026-09-10"
+  },
+  {
+   "title": "733-Mile 2001 Dodge Viper GTS",
+   "url": "https://bringatrailer.com/listing/2001-dodge-viper-gts-54/",
+   "bid": 70000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-10",
+   "ended_at": "2026-09-10"
+  },
+  {
+   "title": "5k-Mile 2004 Ferrari 360 Spider 6-Speed",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-117/",
+   "bid": 255000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-09-03",
+   "ended_at": "2026-09-09"
+  },
+  {
+   "title": "1,200-Mile 2004 Ford Mustang SVT Cobra Mystichrome Convertible",
+   "url": "https://bringatrailer.com/listing/2004-ford-mustang-svt-cobra-convertible-35/",
+   "bid": 55000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "1996 Porsche 911 Carrera Coupe 6-Speed",
+   "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-102/",
+   "bid": 80000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "19k-Mile 1994 Pontiac Firebird Trans Am GT Coupe",
+   "url": "https://bringatrailer.com/listing/1994-pontiac-firebird-trans-am-gt-coupe-9/",
+   "bid": 11500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "2003 Mercedes-Benz SL500 Designo Launch Edition",
+   "url": "https://bringatrailer.com/listing/2003-mercedes-benz-sl500-408/",
+   "bid": 7000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "2005 Bentley Continental GT",
+   "url": "https://bringatrailer.com/listing/2005-bentley-continental-gt-116/",
+   "bid": 20500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "2005 Mercedes-Benz SL65 AMG",
+   "url": "https://bringatrailer.com/listing/2005-mercedes-benz-sl65-amg-111-2/",
+   "bid": 42500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "21k-Mile 2010 Audi R8 6-Speed",
+   "url": "https://bringatrailer.com/listing/2010-audi-r8-77/",
+   "bid": 92500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "22-Years-Owned 1987 Porsche 911 Carrera Cabriolet G50",
+   "url": "https://bringatrailer.com/listing/1987-porsche-911-carrera-cabriolet-151/",
+   "bid": 60911,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "323k-Mile, Original-Owner 2004 Honda S2000",
+   "url": "https://bringatrailer.com/listing/2004-honda-s2000-237/",
+   "bid": 17500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "32k-Mile 1995 Porsche 911 Carrera Cabriolet",
+   "url": "https://bringatrailer.com/listing/1995-porsche-911-carrera-cabriolet-192/",
+   "bid": 55500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "34k-Mile 2000 Porsche Boxster 5-Speed",
+   "url": "https://bringatrailer.com/listing/2000-porsche-boxster-157/",
+   "bid": 10050,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "49k-Mile 1991 Acura NSX 5-Speed",
+   "url": "https://bringatrailer.com/listing/1991-acura-nsx-314/",
+   "bid": 88000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "8k-Mile 2006 Aston Martin V8 Vantage Coupe 6-Speed",
+   "url": "https://bringatrailer.com/listing/2006-aston-martin-v8-vantage-73/",
+   "bid": 54000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "91-Mile 2024 Porsche 718 Spyder RS Weissach",
+   "url": "https://bringatrailer.com/listing/2024-porsche-718-spyder-rs-35/",
+   "bid": 211014,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "Modified 1991 BMW 850i",
+   "url": "https://bringatrailer.com/listing/1991-bmw-850i-221/",
+   "bid": 17350,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "Original-Owner, 5k-Mile 2002 Honda S2000",
+   "url": "https://bringatrailer.com/listing/2002-honda-s2000-243/",
+   "bid": 51500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-09",
+   "ended_at": "2026-09-08"
+  },
+  {
+   "title": "12k-Mile 2001 Chevrolet Corvette Z06",
+   "url": "https://bringatrailer.com/listing/2001-chevrolet-corvette-z06-94/",
+   "bid": 34000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "16k-Mile 2007 Lamborghini Gallardo Spyder 6-Speed",
+   "url": "https://bringatrailer.com/listing/2007-lamborghini-gallardo-spyder-15/",
+   "bid": 235000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "1990 BMW 325i Convertible 5-Speed",
+   "url": "https://bringatrailer.com/listing/1989-bmw-325i-225/",
+   "bid": 8500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "1996 Porsche 911 Carrera Coupe",
+   "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-104/",
+   "bid": 86000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "2007 Mercedes-Benz SL550 50th Anniversary Edition",
+   "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl550-181/",
+   "bid": 13500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "2013 Maserati GranTurismo MC",
+   "url": "https://bringatrailer.com/listing/2013-maserati-granturismo-mc-17/",
+   "bid": 32000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "20k-Mile 2005 Ferrari F430 Spider",
+   "url": "https://bringatrailer.com/listing/2005-ferrari-f430-105/",
+   "bid": 176000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "28k-Mile 2010 Porsche Cayman S",
+   "url": "https://bringatrailer.com/listing/2010-porsche-cayman-s-43/",
+   "bid": 24500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "Euro 1994 BMW 850CSi 6-Speed",
+   "url": "https://bringatrailer.com/listing/1994-bmw-850csi-54/",
+   "bid": 94000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "Original-Owner 1990 Ferrari 348 TS",
+   "url": "https://bringatrailer.com/listing/1990-ferrari-348-58/",
+   "bid": 87500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "Original-Owner, 20k-Mile 1998 Pontiac Firebird Trans Am WS6 Coupe 6-Speed",
+   "url": "https://bringatrailer.com/listing/1998-pontiac-firebird-trans-am-coupe-22/",
+   "bid": 28000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
   },
   {
    "title": "Supercharged 2008 Honda S2000",
@@ -856,7 +969,109 @@
    "bid": 40000,
    "time_left": "ended",
    "close_at": null,
-   "status": "scored"
+   "status": "scored",
+   "ticketed_at": "2026-09-08",
+   "ended_at": "2026-09-07"
+  },
+  {
+   "title": "15k-Mile 2006 Mercedes-Benz SL500",
+   "url": "https://bringatrailer.com/listing/2006-mercedes-benz-sl500-124/",
+   "bid": 16500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-07",
+   "ended_at": "2026-09-06"
+  },
+  {
+   "title": "2002 BMW M3 Coupe 6-Speed",
+   "url": "https://bringatrailer.com/listing/2002-bmw-m3-coupe-136/",
+   "bid": 15000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-07",
+   "ended_at": "2026-09-06"
+  },
+  {
+   "title": "2007 Mercedes-Benz SL65 AMG Designo Graphite Edition",
+   "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl65-amg-43/",
+   "bid": 38000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-07",
+   "ended_at": "2026-09-06"
+  },
+  {
+   "title": "23k-Mile 2008 Porsche 911 Turbo Cabriolet",
+   "url": "https://bringatrailer.com/listing/2008-porsche-911-turbo-cabriolet-191/",
+   "bid": 69500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-09-07",
+   "ended_at": "2026-09-06"
+  },
+  {
+   "title": "26k-Kilometer 1997 Ferrari 456 GTA",
+   "url": "https://bringatrailer.com/listing/1997-ferrari-456-gta-13/",
+   "bid": 67500,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "NO_LOCK",
+   "ticketed_at": "2026-09-05",
+   "ended_at": "2026-09-05"
+  },
+  {
+   "title": "12k-Mile 2004 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-spider-115/",
+   "bid": 75000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-08-29",
+   "ended_at": "2026-09-02"
+  },
+  {
+   "title": "2000 Ferrari 360 Modena Challenge Race Car",
+   "url": "https://bringatrailer.com/listing/2000-ferrari-360-challenge-race-car-2/",
+   "bid": null,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-08-29",
+   "ended_at": "2026-09-01"
+  },
+  {
+   "title": "24-Years-Owned Euro 1981 Ferrari 308 GTBi Project",
+   "url": "https://bringatrailer.com/listing/1981-ferrari-308-gtbi-8/",
+   "bid": null,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-08-29",
+   "ended_at": "2026-09-01"
+  },
+  {
+   "title": "2001 Ferrari 360 Spider 6-Speed",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-109/",
+   "bid": 77000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "expired (never locked)",
+   "ticketed_at": "2026-08-29",
+   "ended_at": "2026-08-31"
+  },
+  {
+   "title": "37k-Mile 2006 Ferrari 612 Scaglietti 6-Speed",
+   "url": "https://bringatrailer.com/listing/2006-ferrari-612-scaglietti-32/",
+   "bid": 215000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "scored",
+   "ticketed_at": "2026-08-29",
+   "ended_at": "2026-08-30"
   }
  ],
  "bakeoff": [

@@ -1867,7 +1867,7 @@
       }
     },
     "bid_depth": {
-      "n_samples": 64727,
+      "n_samples": 64847,
       "median_n_bids": 6,
       "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
@@ -2052,8 +2052,8 @@
       "n_sold": 93,
       "days": 7,
       "source": "weekly_read.stall_metrics",
-      "prior_ns_rate": 0.23770491803278687,
-      "prior_reserve_gap": 0.32142857142857145
+      "prior_ns_rate": 0.3162393162393162,
+      "prior_reserve_gap": 0.2222222222222222
     },
     "manual_premium": {
       "manual_median": 54500.0,
@@ -3953,11 +3953,11 @@
       {
         "as_of": "2026-12-13",
         "value": 5.0,
-        "n": 64727,
+        "n": 64847,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 64727,
+          "n_samples": 64847,
           "median_n_bids": 6,
           "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
@@ -135216,8 +135216,8 @@
           "n_sold": 93,
           "days": 7,
           "source": "weekly_read.stall_metrics",
-          "prior_ns_rate": 0.23770491803278687,
-          "prior_reserve_gap": 0.32142857142857145
+          "prior_ns_rate": 0.3162393162393162,
+          "prior_reserve_gap": 0.2222222222222222
         }
       }
     ]
@@ -135233,14 +135233,14 @@
     },
     {
       "id": "real10y_down_75bp_m2_accel",
-      "fired": false,
+      "fired": null,
       "detail": "no FRED 10y real; M2 acceleration unknown",
       "source": "fred",
       "display_only": true
     },
     {
       "id": "used_cpi_or_manheim_plus10_yoy",
-      "fired": false,
+      "fired": null,
       "detail": "used-CPI YoY n/a; Manheim YoY n/a",
       "source": "fred/manheim",
       "display_only": true
@@ -135254,14 +135254,14 @@
     },
     {
       "id": "y2k_trends_2x_and_poster_clock",
-      "fired": false,
+      "fired": null,
       "detail": "5 Y2K books near poster-clock peak; Google Trends optional/best-effort \u2014 no 2\u00d7 print this run",
       "source": "poster-clock + trends",
       "display_only": true
     },
     {
       "id": "maintenance_cpi_plus15_from_base",
-      "fired": false,
+      "fired": null,
       "detail": "no CUSR0000SETD vs base 2020-01-01",
       "source": "fred.CUSR0000SETD",
       "display_only": true

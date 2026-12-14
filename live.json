@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T22:51:10.042071-06:00",
- "bid_at": 1797223838.378152,
+ "generated_at": "2026-12-13T23:51:08.800181-06:00",
+ "bid_at": 1797227438.825542,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -11,12 +11,13 @@
    "bid": 170000,
    "end": 1797271500,
    "no_reserve": false,
-   "watchers": 1329,
+   "watchers": 1335,
    "ref": 261000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 65,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-550"
   },
   {
    "title": "Aston Martin DBR2 Re-Creation",
@@ -29,7 +30,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Euro 1996 Ferrari 550 Maranello",
@@ -42,7 +44,8 @@
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 86,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-550"
   },
   {
    "title": "2,400-Mile 2023 Ferrari 812 GTS",
@@ -55,7 +58,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1988 Porsche 911 Turbo Cabriolet M505 Slant Nose",
@@ -68,7 +72,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Twin-Turbocharged LSX-Powered 1969 Chevrolet Camaro 6-Speed",
@@ -81,20 +86,22 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "10k-Mile 2004 Lamborghini Gallardo",
    "url": "https://bringatrailer.com/listing/2004-lamborghini-gallardo-73/",
-   "bid": 62500,
+   "bid": 65000,
    "end": 1797273180,
    "no_reserve": false,
-   "watchers": 880,
+   "watchers": 898,
    "ref": 113000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 55,
-   "tracked": true
+   "deal_pct": 58,
+   "tracked": true,
+   "car_id": "lamborghini-gallardo"
   },
   {
    "title": "2024 Land Rover Range Rover P530 Autobiography",
@@ -107,7 +114,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2003 Mercedes-Benz SL500",
@@ -115,12 +123,13 @@
    "bid": 13550,
    "end": 1797273300,
    "no_reserve": true,
-   "watchers": 487,
+   "watchers": 493,
    "ref": 10750,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 126,
-   "tracked": true
+   "tracked": true,
+   "car_id": "mercedes-r230-sl"
   },
   {
    "title": "21-Years-Owned 1967 Ford Mustang Coupe 289",
@@ -133,7 +142,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1996 Ford F-350 XLT Crew Cab Power Stroke Dually 4\u00d74 5-Speed",
@@ -146,7 +156,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "15k-Mile 1984 Porsche 928S",
@@ -154,12 +165,13 @@
    "bid": 12250,
    "end": 1797273480,
    "no_reserve": false,
-   "watchers": 1100,
+   "watchers": 1106,
    "ref": 10500,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 117,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-928"
   },
   {
    "title": "Modified 2020 Jeep Gladiator Rubicon",
@@ -172,7 +184,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "BSA Gold Star Replica",
@@ -185,7 +198,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "3,600-Mile 1987 Chevrolet Camaro Z28 IROC-Z 5-Speed",
@@ -198,7 +212,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "42k-Mile 2006 Lexus LS430",
@@ -211,7 +226,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2018 Porsche Cayenne S",
@@ -224,7 +240,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2024 Porsche 718 Cayman GT4 RS Clubsport",
@@ -232,12 +249,13 @@
    "bid": 130000,
    "end": 1797273840,
    "no_reserve": false,
-   "watchers": 828,
+   "watchers": 834,
    "ref": 185000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 70,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-cayman-gt4"
   },
   {
    "title": "1997 Jeep Wrangler Sport 4.0 5-Speed",
@@ -250,7 +268,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "493 Six Pack\u2013Powered 1970 Dodge Super Bee Coupe 4-Speed",
@@ -263,7 +282,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1995 Mercedes-Benz E320 Wagon",
@@ -276,7 +296,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1972 Porsche 911T Coupe 5-Speed Project",
@@ -289,7 +310,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1979 Cadillac Coupe DeVille",
@@ -302,7 +324,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2000 Porsche Boxster 5-Speed",
@@ -310,12 +333,13 @@
    "bid": 6200,
    "end": 1797274200,
    "no_reserve": false,
-   "watchers": 464,
+   "watchers": 468,
    "ref": 13500,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 46,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-986-boxster"
   },
   {
    "title": "1,400-Mile 2020 Ford Mustang Shelby GT500 Carbon Fiber Track Pack",
@@ -328,7 +352,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Supercharged 1995 BMW M3 Coupe 5-Speed",
@@ -336,12 +361,13 @@
    "bid": 17500,
    "end": 1797274320,
    "no_reserve": false,
-   "watchers": 574,
+   "watchers": 579,
    "ref": 20000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 88,
-   "tracked": true
+   "tracked": true,
+   "car_id": "bmw-e36-m3"
   },
   {
    "title": "2025 Bentley Continental GTC Speed First Edition",
@@ -354,7 +380,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "21-Years-Owned, 239 Flathead-Powered 1953 Glasspar G2 w/Tri-Power Intake",
@@ -367,7 +394,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2017 Mercedes-AMG E43 4MATIC Sedan",
@@ -380,7 +408,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "45k-Mile 2009 Aston Martin V8 Vantage Roadster",
@@ -393,7 +422,8 @@
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 120,
-   "tracked": true
+   "tracked": true,
+   "car_id": "aston-vantage"
   },
   {
    "title": "1973 Audi 100 LS",
@@ -406,7 +436,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1960 Porsche 356B Roadster",
@@ -419,7 +450,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "7k-Mile 1989 Ferrari Testarossa",
@@ -427,12 +459,13 @@
    "bid": 122221,
    "end": 1797274800,
    "no_reserve": false,
-   "watchers": 1130,
+   "watchers": 1133,
    "ref": 325000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 38,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-testarossa"
   },
   {
    "title": "2004 Toyota Tacoma SR5 Double Cab TRD V6 4\u00d74",
@@ -445,7 +478,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1968 Maserati Mistral 4000 Alloy Coupe",
@@ -458,7 +492,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Illuminated Honda Sign",
@@ -471,7 +506,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2013 BMW 135is Coupe 6-Speed",
@@ -484,7 +520,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1986 Jeep Grand Wagoneer Project",
@@ -497,7 +534,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "LS3-Powered 1966 Chevrolet Corvette Convertible",
@@ -510,7 +548,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "One-Owner, 23k-Mile 2011 Tesla Roadster 2.5",
@@ -523,7 +562,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1957 Ford Thunderbird",
@@ -536,7 +576,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "428-Powered 1969 Ford F-250 Ranger Highboy 4\u00d74 4-Speed",
@@ -549,7 +590,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2012 Ferrari FF",
@@ -557,12 +599,13 @@
    "bid": 119000,
    "end": 1797275220,
    "no_reserve": false,
-   "watchers": 1014,
+   "watchers": 1020,
    "ref": 152240,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 78,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-ff"
   },
   {
    "title": "Single-Family-Owned, 27k-Mile 2000 GMC Sierra 1500 SLE 4\u00d74",
@@ -575,7 +618,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "41k-Mile 2007 Jaguar XK Convertible",
@@ -588,7 +632,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1928 Ford Model A Roadster",
@@ -601,7 +646,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "959-Style 1983 Porsche 911SC Coupe",
@@ -609,12 +655,13 @@
    "bid": 20959,
    "end": 1797275460,
    "no_reserve": true,
-   "watchers": 1039,
+   "watchers": 1045,
    "ref": 57000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 37,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-911sc"
   },
   {
    "title": "24k-Mile 2006 Bentley Arnage T Mulliner",
@@ -627,7 +674,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2021 Lamborghini Urus",
@@ -635,12 +683,13 @@
    "bid": 140000,
    "end": 1797275580,
    "no_reserve": false,
-   "watchers": 528,
+   "watchers": 530,
    "ref": 163000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 86,
-   "tracked": true
+   "tracked": true,
+   "car_id": "lamborghini-urus"
   },
   {
    "title": "5k-Mile 2022 Cadillac CT5-V Blackwing",
@@ -653,7 +702,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1972 Datsun 240Z",
@@ -666,7 +716,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2001 Porsche 911 Carrera Coupe 6-Speed",
@@ -679,7 +730,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Half-Scale Ferrari SF-Style Display Model",
@@ -692,7 +744,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1964 Dodge Polara 500 Hardtop 426 Street Wedge",
@@ -705,7 +758,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "45k-Mile 2006 Aston Martin DB9 Volante",
@@ -718,7 +772,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2022 MV Agusta F3 RC",
@@ -731,7 +786,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "29k-Mile 2014 Fiat 500 Abarth 5-Speed",
@@ -744,7 +800,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2013 Porsche 911 Carrera 4S Coupe",
@@ -757,7 +814,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Modified 1971 Chevrolet Pickup 4\u00d74",
@@ -770,7 +828,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "24k-Mile 2021 Karma Revero GT Sport",
@@ -783,7 +842,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "8k-Mile 2014 Toyota FJ Cruiser",
@@ -796,7 +856,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2005 Volvo V70 2.5T",
@@ -809,7 +870,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1969 Jaguar E-Type Series II Coupe",
@@ -822,7 +884,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1987 Toyota 4Runner SR5 4\u00d74 5-Speed",
@@ -835,12 +898,13 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1994 Mercedes-Benz 210D 5-Speed",
    "url": "https://bringatrailer.com/listing/1994-mercedes-benz-210d/",
-   "bid": 3000,
+   "bid": 3100,
    "end": 1797276540,
    "no_reserve": false,
    "watchers": null,
@@ -848,7 +912,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "23k-Mile 2009 Audi R8 Coupe",
@@ -856,12 +921,13 @@
    "bid": 45250,
    "end": 1797276600,
    "no_reserve": false,
-   "watchers": 850,
+   "watchers": 855,
    "ref": 77500,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 58,
-   "tracked": true
+   "tracked": true,
+   "car_id": "audi-r8"
   },
   {
    "title": "1969 Dinalpin Alpine A110",
@@ -874,7 +940,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Single-Family-Owned 1993 Toyota Pickup XtraCab Deluxe V6 4\u00d74 5-Speed",
@@ -887,7 +954,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2001 Land Rover Defender 110",
@@ -900,7 +968,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1958 Chevrolet Corvette Fuelie 283/290 4-Speed",
@@ -913,7 +982,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "18k-Mile 2014 Porsche 911 50th Anniversary Edition 7-Speed",
@@ -926,7 +996,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2009 BMW K1300S",
@@ -939,7 +1010,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2022 Harrington 250 Junior Car",
@@ -952,7 +1024,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1940 Packard Super Eight One-Sixty Series 1805 Touring Sedan",
@@ -965,7 +1038,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "49k-Mile 2017 Porsche Cayenne Platinum Edition",
@@ -978,7 +1052,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Porsche 964 Workshop Manuals, Press Kit, & 1:18-Scale Model",
@@ -991,7 +1066,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1952 MG TD",
@@ -1004,7 +1080,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2002 Chevrolet Suburban 2500 LT 8.1L 4\u00d74",
@@ -1017,7 +1094,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1.5L-Powered, Super Seven-Spec Lotus",
@@ -1030,7 +1108,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "6k-Mile 2021 Ram 1500 TRX Launch Edition",
@@ -1043,7 +1122,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Modified 2005 Porsche Cayenne S",
@@ -1056,7 +1136,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1955 Chevrolet Corvette 265",
@@ -1069,7 +1150,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "38k-Mile 2013 Mercedes-Benz GLK350",
@@ -1082,7 +1164,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1984 BMW R80G/S Paris-Dakar",
@@ -1095,7 +1178,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "47k-Mile 2022 Alfa Romeo Stelvio Quadrifoglio",
@@ -1108,7 +1192,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "350-Powered 1957 Chevrolet Bel Air Nomad",
@@ -1121,7 +1206,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "31k-Mile 2009 Porsche 911 Carrera S Coupe 6-Speed",
@@ -1134,7 +1220,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "One-Owner 1995 Chevrolet Caprice Classic Wagon",
@@ -1147,7 +1234,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "20-Years-Owned 1991 Nissan Figaro",
@@ -1160,7 +1248,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "18k-Mile 2015 Cadillac Escalade ESV Luxury 4WD",
@@ -1173,7 +1262,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Mercedes-Benz 190SL Tool Kit",
@@ -1186,7 +1276,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2025 Porsche 911 GT3 RS",
@@ -1199,7 +1290,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "12k-Mile 2010 Maserati GranTurismo S",
@@ -1212,7 +1304,8 @@
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 53,
-   "tracked": true
+   "tracked": true,
+   "car_id": "maserati-granturismo"
   },
   {
    "title": "10k-Mile 2010 Ferrari 458 Italia",
@@ -1225,7 +1318,8 @@
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 56,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-458"
   },
   {
    "title": "50k-Mile 1979 Chevrolet Corvette L82",
@@ -1238,7 +1332,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1,500-Mile 2016 Tesla Model X P90D",
@@ -1251,7 +1346,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "42k-Mile 2002 Mercedes-Benz SLK320",
@@ -1264,7 +1360,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1991 Jaguar XJ-S Classic Collection V12 Convertible",
@@ -1277,7 +1374,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "30k-Mile 2007 Mini Cooper S",
@@ -1290,7 +1388,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Fuel-Injected, 383 Stroker-Powered 1979 International Harvester Scout II 4\u00d74",
@@ -1303,7 +1402,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "One-Owner, 31k-Mile 2001 Ford F-350 Super Duty XLT Crew Cab Power Stroke 4\u00d74 6-Speed",
@@ -1316,7 +1416,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1993 Ford Bronco Eddie Bauer",
@@ -1329,7 +1430,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "42k-Mile 2001 Toyota Camry LE V6",
@@ -1342,7 +1444,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Vengeance Racing-Modified, 10k-Mile 2014 Chevrolet Camaro Z/28",
@@ -1355,7 +1458,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2,800-Mile 2009 Ferrari 599 GTB Fiorano",
@@ -1363,12 +1467,13 @@
    "bid": 200000,
    "end": 1797279000,
    "no_reserve": false,
-   "watchers": 974,
+   "watchers": 975,
    "ref": 231000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 87,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-599"
   },
   {
    "title": "2005 Saab 9-3 Arc Convertible 5-Speed",
@@ -1381,7 +1486,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Supercharged 2026 Ford F-150 STX Lobo SuperCrew 4\u00d74",
@@ -1394,7 +1500,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2.1L-Powered 1968 Porsche 912 Coupe 5-Speed",
@@ -1407,7 +1514,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1991 Mercedes-Benz 560SEL",
@@ -1420,7 +1528,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2022 Bentley Continental GT V8 Convertible",
@@ -1433,7 +1542,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2008 BMW Z4 Coupe 3.0si 6-Speed",
@@ -1446,7 +1556,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1968 MG MGB Roadster",
@@ -1459,7 +1570,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Single-Family-Owned 1964 Chevrolet Corvette Convertible 327/250",
@@ -1472,7 +1584,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "47k-Mile 2004 Maserati Coupe Cambiocorsa",
@@ -1480,12 +1593,13 @@
    "bid": 3000,
    "end": 1797279540,
    "no_reserve": false,
-   "watchers": 240,
+   "watchers": 244,
    "ref": 12000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 25,
-   "tracked": true
+   "tracked": true,
+   "car_id": "maserati-4200"
   },
   {
    "title": "47k-Mile 2012 BMW X3 xDrive35i",
@@ -1498,7 +1612,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2012 Porsche Cayenne Turbo",
@@ -1511,7 +1626,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "7k-Mile 2019 Ferrari 812 Superfast",
@@ -1524,7 +1640,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2024 Porsche 911 Carrera T Coupe",
@@ -1537,7 +1654,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Supercharged 427ci LSX V8 Engine",
@@ -1550,7 +1668,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2026 Tesla Cybertruck Premium AWD",
@@ -1563,7 +1682,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1991 BMW 318i Convertible 5-Speed",
@@ -1571,12 +1691,13 @@
    "bid": 4600,
    "end": 1797280200,
    "no_reserve": false,
-   "watchers": 477,
+   "watchers": 481,
    "ref": 12500,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 37,
-   "tracked": true
+   "tracked": true,
+   "car_id": "bmw-e30"
   },
   {
    "title": "1982 Chevrolet Corvette Collector Edition",
@@ -1589,12 +1710,13 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1962 Chevrolet Chevy II Nova Project",
    "url": "https://bringatrailer.com/listing/1962-chevrolet-chevy-ii-nova-19/",
-   "bid": 3600,
+   "bid": 4069,
    "end": 1797280320,
    "no_reserve": true,
    "watchers": null,
@@ -1602,7 +1724,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Chevrolet Corvette C1 Removable Hardtop",
@@ -1615,7 +1738,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2002 Toyota 4Runner Limited 4WD",
@@ -1628,7 +1752,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "347-Powered 1956 Pontiac Star Chief Convertible Coupe",
@@ -1641,7 +1766,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2002 Ford Excursion Limited V10 4\u00d74",
@@ -1654,7 +1780,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "1993 Honda Acty SDX Pickup 4WD 5-Speed",
@@ -1667,7 +1794,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Three-Piece Lamborghini Diablo Luggage Collection & Spare Parts Manual",
@@ -1680,7 +1808,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": true
+   "tracked": true,
+   "car_id": "lamborghini-diablo"
   },
   {
    "title": "1990 AM General HMMWV M998",
@@ -1693,7 +1822,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "19k-Kilometer Japanese-Market 2008 Ferrari F430",
@@ -1701,12 +1831,13 @@
    "bid": 65500,
    "end": 1797280800,
    "no_reserve": true,
-   "watchers": 632,
+   "watchers": 638,
    "ref": 155000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 42,
-   "tracked": true
+   "tracked": true,
+   "car_id": "ferrari-f430"
   },
   {
    "title": "1961 Austin-Healey Bugeye Sprite Project",
@@ -1719,7 +1850,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Gulf-Branded Bowser 575 Gas Pump & Oil Tank",
@@ -1732,7 +1864,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2001 Honda Accord LX V6 Sedan",
@@ -1745,7 +1878,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2014 Cadillac Escalade Premium AWD",
@@ -1758,7 +1892,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "45k-Mile 2001 Porsche 911 Turbo Coupe 6-Speed",
@@ -1766,12 +1901,13 @@
    "bid": 65000,
    "end": 1797281100,
    "no_reserve": false,
-   "watchers": 1321,
+   "watchers": 1330,
    "ref": 105000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 62,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-996-turbo"
   },
   {
    "title": "2017 Land Rover Range Rover Sport HSE",
@@ -1784,7 +1920,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "383-Powered 1966 Chevrolet Chevelle Malibu Sport Coupe 4-Speed",
@@ -1797,7 +1934,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "Single-Family-Owned 1995 Porsche 911 Carrera Coupe 6-Speed",
@@ -1805,12 +1943,13 @@
    "bid": 66000,
    "end": 1797281280,
    "no_reserve": false,
-   "watchers": 1144,
+   "watchers": 1150,
    "ref": 101994,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 65,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-993"
   },
   {
    "title": "1975 Chevrolet K5 Blazer-Based Custom 4\u00d74 Buggy",
@@ -1823,7 +1962,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "16k-Mile 2018 BMW M4 Convertible Competition Package",
@@ -1836,7 +1976,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "18k-Mile, Carbon Steel Gray Metallic 2018 Porsche 911 GT3",
@@ -1844,12 +1985,13 @@
    "bid": 130000,
    "end": 1797281460,
    "no_reserve": false,
-   "watchers": 1068,
+   "watchers": 1069,
    "ref": 251000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 52,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-991-gt3"
   },
   {
    "title": "2009 Porsche Cayman S",
@@ -1857,12 +1999,13 @@
    "bid": 24810,
    "end": 1797281520,
    "no_reserve": false,
-   "watchers": 883,
+   "watchers": 887,
    "ref": 40000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 62,
-   "tracked": true
+   "tracked": true,
+   "car_id": "porsche-987-cayman"
   },
   {
    "title": "CEN BR6 Armored 2011 Chevrolet Suburban 2500 LS 4\u00d74",
@@ -1875,7 +2018,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "5.0L V8-Powered, Rear-Wheel-Drive 2001 Ford Focus SE 5-Speed",
@@ -1888,7 +2032,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   },
   {
    "title": "2023 Chevrolet Corvette Stingray Convertible 3LT Z51",
@@ -1901,7 +2046,8 @@
    "ref_src": null,
    "ref_conf": null,
    "deal_pct": null,
-   "tracked": false
+   "tracked": false,
+   "car_id": null
   }
  ]
 }
