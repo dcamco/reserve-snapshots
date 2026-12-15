@@ -1,1540 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T12:52:11.964121-06:00",
- "bid_at": 1797360687.834409,
+ "generated_at": "2026-12-15T13:51:56.611321-06:00",
+ "bid_at": 1797364271.09593,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
   {
-   "title": "Factory-Supercharged 1957 Ford Thunderbird F-Code 3-Speed",
-   "url": "https://bringatrailer.com/listing/1957-ford-thunderbird-492/",
-   "bid": 143000,
-   "end": 1797360690,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2002 Chevrolet Silverado 1500 LS 4\u00d74",
-   "url": "https://bringatrailer.com/listing/2002-chevrolet-silverado-1500-48/",
-   "bid": 22900,
-   "end": 1797360702,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1975 Steyr-Puch Pinzgauer 712M 6\u00d76",
-   "url": "https://bringatrailer.com/listing/1975-steyr-puch-pinzgauer-712-2/",
-   "bid": 24000,
-   "end": 1797360713,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "47k-Mile 1999 GMC Safari SLT AWD",
-   "url": "https://bringatrailer.com/listing/1999-gmc-safari/",
-   "bid": 15000,
-   "end": 1797360724,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2025 Aston Martin Vanquish",
-   "url": "https://bringatrailer.com/listing/2025-aston-martin-vanquish-3/",
-   "bid": 351000,
-   "end": 1797360724,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2006 Lamborghini Gallardo SE Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2006-lamborghini-gallardo-coupe-19/",
-   "bid": 155555,
-   "end": 1797360780,
-   "no_reserve": false,
-   "watchers": 1078,
-   "ref": 250000,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 62,
-   "tracked": true,
-   "car_id": "lamborghini-gallardo",
-   "detail": {
-    "miles": 32000,
-    "gearbox": "manual",
-    "vin": "ZHWGU12N66LA02841",
-    "n_comps": 10,
-    "p_sold": 0.73,
-    "comps_est": 157366,
-    "ai_est": 250000,
-    "why": "Factory gated SE 1-of-250 manual\u2014verifiable rare variant trophy, anchor p90, 32k-mi dollar adjust",
-    "pros": [
-     "Factory gated manual\u2014only ~5 US examples, rare variant",
-     "32k miles on 18-year-old car; minimal use",
-     "Clean Carfax, no codes, all systems operational",
-     "Smooth clutch engagement, strong V10, front axle works"
-    ],
-    "cons": [
-     "Paint-meter both doors elevated; seller visual check insufficient",
-     "Zero service records; original clutch status unverified",
-     "Exhaust story creep\u2014claimed Superleggera, actual Supercar Specialists muffler",
-     "Recent ownership churn; current owner 2 months, prior absent"
-    ],
-    "warnings": [
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "views": 7972,
-    "n_bids": 10,
-    "n_bidders": 8,
-    "bids": [
-     [
-      1796748823,
-      1000
-     ],
-     [
-      1796749267,
-      30000
-     ],
-     [
-      1796749338,
-      31842
-     ],
-     [
-      1796776482,
-      42006
-     ],
-     [
-      1796788466,
-      69420
-     ],
-     [
-      1796823144,
-      69920
-     ],
-     [
-      1796842819,
-      120000
-     ],
-     [
-      1796849881,
-      121000
-     ],
-     [
-      1796943018,
-      125000
-     ],
-     [
-      1797036839,
-      141000
-     ]
-    ]
-   }
-  },
-  {
-   "title": "39k-Mile 2014 BMW X1 sDrive28i",
-   "url": "https://bringatrailer.com/listing/2014-bmw-x1-sdrive28i-4/",
-   "bid": 7100,
-   "end": 1797360840,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1957 Chevrolet Corvette 283/283 Fuelie 4-Speed",
-   "url": "https://bringatrailer.com/listing/1957-chevrolet-corvette-192/",
-   "bid": 58500,
-   "end": 1797360900,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2015 Jeep Wrangler Unlimited Rubicon AEV JK350",
-   "url": "https://bringatrailer.com/listing/2015-jeep-wrangler-unlimited-61/",
-   "bid": 16300,
-   "end": 1797360960,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "16\u00d76\u201d and 16\u00d77\u201d Fuchs Wheels for Porsche",
-   "url": "https://bringatrailer.com/listing/wheels-785/",
-   "bid": 1100,
-   "end": 1797361020,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Concours d\u2019Lemons \u201cWorst of Show\u201d GL1100-Powered Custom Trike",
-   "url": "https://bringatrailer.com/listing/honda-gl1100-trike/",
-   "bid": 4200,
-   "end": 1797361080,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1995 Nissan 240SX SE",
-   "url": "https://bringatrailer.com/listing/1995-nissan-240sx-45/",
-   "bid": 7300,
-   "end": 1797361140,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Gen III 427-Powered 1969 Chevrolet Camaro Coupe",
-   "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-658/",
-   "bid": 85000,
-   "end": 1797361200,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "14k-Mile 2010 Audi R8 V10 Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2010-audi-r8-82/",
-   "bid": 166000,
-   "end": 1797361200,
-   "no_reserve": true,
-   "watchers": 1410,
-   "ref": 172000,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 97,
-   "tracked": true,
-   "car_id": "audi-r8",
-   "detail": {
-    "miles": 14000,
-    "gearbox": "manual",
-    "vin": "WUADNAFG0AN000326",
-    "n_comps": 30,
-    "p_sold": 0.97,
-    "comps_est": 150924,
-    "ai_est": 172000,
-    "why": "Trophy gated-manual V10, 14k mi, 16yr sole-owner, clean\u2014tenure+time-capsule put p90 as floor",
-    "pros": [
-     "14-year single ownership, 14k miles\u2014trophy tenure signal.",
-     "Factory gated V10 manual, rare spec, collector favorite.",
-     "Regular dealer maintenance, clean diagnostic scan, no faults."
-    ],
-    "cons": [
-     "Relist after failed prior sale\u2014market already rejected lot.",
-     "Early 2010 frame-cracking risk zone; suspension photos absent.",
-     "Physical service records unavailable; seller cites dealer hearsay.",
-     "Front struts replaced 2024 on ultra-low miles\u2014time-decay wear."
-    ],
-    "warnings": [
-     "This car was listed before and did not sell.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "views": 11597,
-    "n_bids": 16,
-    "n_bidders": 10,
-    "bids": [
-     [
-      1796757525,
-      45000
-     ],
-     [
-      1796758100,
-      46000
-     ],
-     [
-      1796758182,
-      88888
-     ],
-     [
-      1796760911,
-      89999
-     ],
-     [
-      1796762084,
-      100000
-     ],
-     [
-      1796762747,
-      110000
-     ],
-     [
-      1796763611,
-      111000
-     ],
-     [
-      1796772456,
-      120000
-     ],
-     [
-      1796790241,
-      128888
-     ],
-     [
-      1796790907,
-      135000
-     ],
-     [
-      1796824239,
-      140000
-     ],
-     [
-      1796838593,
-      145000
-     ],
-     [
-      1796853649,
-      147000
-     ],
-     [
-      1796856017,
-      150000
-     ],
-     [
-      1796870941,
-      155000
-     ],
-     [
-      1796871283,
-      160000
-     ]
-    ]
-   }
-  },
-  {
-   "title": "1977 Ford F-250 Custom Highboy 4\u00d74 4-Speed",
-   "url": "https://bringatrailer.com/listing/1977-ford-f-250-103/",
-   "bid": 33000,
-   "end": 1797361200,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Ducati-Powered Walt Siegl Motorcycles Adventure",
-   "url": "https://bringatrailer.com/listing/2008-walt-siegl-motorcycles-adventure/",
-   "bid": 21000,
-   "end": 1797361200,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2002 Jeep Grand Cherokee Limited V8 4\u00d74",
-   "url": "https://bringatrailer.com/listing/2002-jeep-grand-cherokee-27/",
-   "bid": 8800,
-   "end": 1797361260,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1985 Mazda RX-7 GS 5-Speed",
-   "url": "https://bringatrailer.com/listing/1985-mazda-rx-7-117/",
-   "bid": 8100,
-   "end": 1797361320,
-   "no_reserve": true,
-   "watchers": 747,
-   "ref": 13000,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 62,
-   "tracked": true,
-   "car_id": "mazda-rx7",
-   "detail": {
-    "miles": 53000,
-    "gearbox": "manual",
-    "vin": "JM1FB3317F0869231",
-    "n_comps": 29,
-    "p_sold": 0.85,
-    "comps_est": 12167,
-    "ai_est": 13000,
-    "why": "Ordinary 53k example; mileage-adj tape ~$14.5k, minus repaint and no compression test",
-    "pros": [
-     "Low 53k miles, clean Carfax, documented service records",
-     "Manual transmission, smooth running, strong acceleration per video",
-     "Seller responsive, transparent; door switch repairs pre-shipment"
-    ],
-    "cons": [
-     "Relist after failed auction\u2014market rejected it before",
-     "Five electrical issues unresolved: oil pressure, lights, switches",
-     "Repainted; five-year-old tires unsafe for long drives",
-     "Rotary 41 years old; seller avoided compression test"
-    ],
-    "warnings": [
-     "Recent sales run above our comps model, so its number may be low.",
-     "This car was listed before and did not sell.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "views": 6273,
-    "n_bids": 9,
-    "n_bidders": 8,
-    "bids": [
-     [
-      1796755612,
-      1100
-     ],
-     [
-      1796755684,
-      1985
-     ],
-     [
-      1796756090,
-      3007
-     ],
-     [
-      1796759423,
-      3107
-     ],
-     [
-      1796761035,
-      3600
-     ],
-     [
-      1797204744,
-      3700
-     ],
-     [
-      1797295711,
-      4000
-     ],
-     [
-      1797299050,
-      4100
-     ],
-     [
-      1797305177,
-      5000
-     ]
-    ]
-   }
-  },
-  {
-   "title": "1961 Chevrolet Corvair 95 Rampside Pickup 4-Speed",
-   "url": "https://bringatrailer.com/listing/1961-chevrolet-corvair-95-pickup-13/",
-   "bid": 4800,
-   "end": 1797361380,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1975 Chrysler Cordoba",
-   "url": "https://bringatrailer.com/listing/1975-chrysler-cordoba-5/",
-   "bid": 2650,
-   "end": 1797361440,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "25k-Mile 2013 Mini Cooper S Coupe",
-   "url": "https://bringatrailer.com/listing/2013-mini-cooper-s-coupe-7/",
-   "bid": 7700,
-   "end": 1797361500,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2021 MV Agusta Rush 1000",
-   "url": "https://bringatrailer.com/listing/2021-mv-agusta-rush-1000/",
-   "bid": 17000,
-   "end": 1797361560,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "48-Years-Family-Owned 1972 Chevrolet Monte Carlo",
-   "url": "https://bringatrailer.com/listing/1972-chevrolet-monte-carlo-56/",
-   "bid": 14500,
-   "end": 1797361620,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1923 Ford Model T Touring",
-   "url": "https://bringatrailer.com/listing/1923-ford-model-t-77/",
-   "bid": 5250,
-   "end": 1797361680,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "302-Powered 1959 Willys Jeep FC-150 3-Speed",
-   "url": "https://bringatrailer.com/listing/1959-willys-jeep-fc-150/",
-   "bid": 23250,
-   "end": 1797361740,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1994 Acura Legend GS Sedan",
-   "url": "https://bringatrailer.com/listing/1994-acura-legend-35/",
-   "bid": 10500,
-   "end": 1797361740,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Neon Sinclair Dino Sign & Oil Tank",
-   "url": "https://bringatrailer.com/listing/sign-649/",
-   "bid": 3000,
-   "end": 1797361800,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2025 BMW 760i xDrive",
-   "url": "https://bringatrailer.com/listing/2025-bmw-760i-xdrive-2/",
-   "bid": 54000,
-   "end": 1797361860,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1967 Pontiac GTO Sport Coupe",
-   "url": "https://bringatrailer.com/listing/1967-pontiac-gto-248/",
-   "bid": 39750,
-   "end": 1797361860,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "AM General HMMWV M1123",
-   "url": "https://bringatrailer.com/listing/2000-am-general-hmmwv-military-3/",
-   "bid": 10000,
-   "end": 1797361920,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "15\u00d76.5\u2033 and 16\u00d78\u2033 Enkei Wheels for NSX Type-R",
-   "url": "https://bringatrailer.com/listing/wheels-789/",
-   "bid": 5100,
-   "end": 1797361980,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": true,
-   "car_id": "acura-nsx",
-   "detail": null
-  },
-  {
-   "title": "40-Years-Owned 1970 Schwinn Sting-Ray Orange Krate Bicycle",
-   "url": "https://bringatrailer.com/listing/40-years-owned-1970-schwinn-sting-ray-orange-krate-bicycle/",
-   "bid": 1800,
-   "end": 1797362040,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1966 Jaguar XKE Series I 4.2 Roadster",
-   "url": "https://bringatrailer.com/listing/1966-jaguar-e-type-series-1-roadster-8/",
-   "bid": 112000,
-   "end": 1797362100,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1966 Lincoln Continental Convertible",
-   "url": "https://bringatrailer.com/listing/1966-lincoln-continental-57/",
-   "bid": 40000,
-   "end": 1797362160,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2004 Harley-Davidson Electra Glide Standard Police w/Sidecar",
-   "url": "https://bringatrailer.com/listing/2004-harley-davidson-electra-glide/",
-   "bid": 4600,
-   "end": 1797362220,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "540-Powered 1968 Chevrolet Chevelle SS 396 Sport Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/1968-chevrolet-chevelle-ss-396-96/",
-   "bid": 45500,
-   "end": 1797362280,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2011 Mercedes-Benz S550",
-   "url": "https://bringatrailer.com/listing/2011-mercedes-benz-s550-21/",
-   "bid": 12500,
-   "end": 1797362340,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "25k-Mile 2003 Mercury Grand Marquis GS",
-   "url": "https://bringatrailer.com/listing/2003-mercury-grand-marquis-11/",
-   "bid": 7999,
-   "end": 1797362400,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1974 Honda CB750",
-   "url": "https://bringatrailer.com/listing/1974-honda-cb750-66/",
-   "bid": 1200,
-   "end": 1797362460,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "22-Years-Owned 1965 Ford Mustang GT Convertible A-Code 289",
-   "url": "https://bringatrailer.com/listing/1965-ford-mustang-1037/",
-   "bid": 37177,
-   "end": 1797362520,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Midway Race-Way Pinball Machine",
-   "url": "https://bringatrailer.com/listing/pinball-machine-159/",
-   "bid": 5000,
-   "end": 1797362580,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1970 Ford Bronco 302",
-   "url": "https://bringatrailer.com/listing/1970-ford-bronco-289/",
-   "bid": 18500,
-   "end": 1797362640,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "35-Years-Owned 1956 Continental Mark II",
-   "url": "https://bringatrailer.com/listing/1956-continental-mark-ii-31/",
-   "bid": 17000,
-   "end": 1797362700,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2023 Chevrolet Corvette Stingray Convertible 2LT Z51",
-   "url": "https://bringatrailer.com/listing/2023-chevrolet-corvette-stingray-convertible-131/",
-   "bid": 66666,
-   "end": 1797362820,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1980 Porsche 911SC Targa",
-   "url": "https://bringatrailer.com/listing/1980-porsche-911sc-targa-98/",
-   "bid": 30500,
-   "end": 1797362880,
-   "no_reserve": false,
-   "watchers": 1511,
-   "ref": 62527,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 49,
-   "tracked": true,
-   "car_id": "porsche-911sc",
-   "detail": {
-    "miles": 82000,
-    "gearbox": "manual",
-    "vin": "91A0140552",
-    "n_comps": 63,
-    "p_sold": 0.85,
-    "comps_est": 62527,
-    "ai_est": 62527,
-    "why": "Driver SC, well-sorted mechanicals offset respray/hood bubbles/mild TMU; anchor tape median.",
-    "pros": [
-     "Rebuilt transmission, engine-out service, suspension work documented",
-     "Manual 5-speed Mocha/Beige with oil-fed chain tensioners",
-     "Major work at recognized specialists (Renntag, Martin's, Porsche)"
-    ],
-    "cons": [
-     "Hood paint bubbles persist after Oct 2025 respray; unresolved",
-     "Mileage credibility weak (speedo swapped, pre-1981 VIN, no Carfax)",
-     "Engine still grimy despite claimed comprehensive dry-ice cleaning",
-     "Market skepticism priced in: $13k = 79% below model median"
-    ],
-    "warnings": [
-     "The AI wanted to move the estimate further; we limited how far it could go.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "views": 8218,
-    "n_bids": 18,
-    "n_bidders": 14,
-    "bids": [
-     [
-      1796778213,
-      1
-     ],
-     [
-      1796779044,
-      911
-     ],
-     [
-      1796824882,
-      1666
-     ],
-     [
-      1796852139,
-      3505
-     ],
-     [
-      1796857139,
-      8911
-     ],
-     [
-      1796923369,
-      9011
-     ],
-     [
-      1797034772,
-      9111
-     ],
-     [
-      1797097375,
-      10000
-     ],
-     [
-      1797120184,
-      10250
-     ],
-     [
-      1797130212,
-      11900
-     ],
-     [
-      1797135380,
-      13000
-     ],
-     [
-      1797198384,
-      13850
-     ],
-     [
-      1797200690,
-      15250
-     ],
-     [
-      1797212062,
-      16000
-     ],
-     [
-      1797272623,
-      16250
-     ],
-     [
-      1797283464,
-      17125
-     ],
-     [
-      1797299605,
-      17400
-     ],
-     [
-      1797310210,
-      20000
-     ]
-    ]
-   }
-  },
-  {
-   "title": "1957 Ford Thunderbird",
-   "url": "https://bringatrailer.com/listing/1957-ford-thunderbird-491/",
-   "bid": 17750,
-   "end": 1797362940,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2014 Volkswagen Beetle TDI Convertible",
-   "url": "https://bringatrailer.com/listing/2014-volkswagen-beetle-tdi-8/",
-   "bid": 10500,
-   "end": 1797363000,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1996 Ford Bronco XLT",
-   "url": "https://bringatrailer.com/listing/1996-ford-bronco-292/",
-   "bid": 18000,
-   "end": 1797363060,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Outlaw-Style, 2.3L-Powered 1962 Porsche 356B Coupe",
-   "url": "https://bringatrailer.com/listing/1962-porsche-356b-coupe-32/",
-   "bid": 140000,
-   "end": 1797363120,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "48k-Mile 2007 BMW M6 Convertible",
-   "url": "https://bringatrailer.com/listing/2007-bmw-m6-convertible-73/",
-   "bid": 16000,
-   "end": 1797363180,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1982 Jeep CJ-7 4-Speed",
-   "url": "https://bringatrailer.com/listing/1982-jeep-cj-7-74/",
-   "bid": 7300,
-   "end": 1797363240,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "15k-Mile 2017 Bentley Continental GT V8 S Convertible Mulliner",
-   "url": "https://bringatrailer.com/listing/2017-bentley-continental-gt-v8-s-convertible-13/",
-   "bid": 90000,
-   "end": 1797363300,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1997 Chevrolet Camaro Z28 Convertible",
-   "url": "https://bringatrailer.com/listing/1997-chevrolet-camaro-z28-46/",
-   "bid": 4500,
-   "end": 1797363360,
-   "no_reserve": false,
-   "watchers": 273,
-   "ref": 8300,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 54,
-   "tracked": true,
-   "car_id": "chevrolet-camaro-4g",
-   "detail": {
-    "miles": 81000,
-    "gearbox": "auto",
-    "vin": "2G1FP32P3V2104739",
-    "n_comps": 13,
-    "p_sold": 0.85,
-    "comps_est": 8541,
-    "ai_est": 8300,
-    "why": "Ordinary auto convertible, 81k mi; anchor tape median, no trophy/doubt signals.",
-    "pros": [
-     "LT1 V8 engine \u2014 good power, desirable",
-     "Clean Carfax, no reported accidents",
-     "Moderate 81k miles for '97",
-     "Limited-slip differential adds value"
-    ],
-    "cons": [
-     "Auto transmission instead of manual \u2014 material penalty",
-     "Aftermarket audio replaces original equipment",
-     "Soft top condition/age unknown \u2014 potential cost",
-     "No service records or maintenance documentation"
-    ],
-    "warnings": [
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "views": 1835,
-    "n_bids": 2,
-    "n_bidders": 2,
-    "bids": [
-     [
-      1796783459,
-      577
-     ],
-     [
-      1796783551,
-      4500
-     ]
-    ]
-   }
-  },
-  {
-   "title": "2025 Mercedes-AMG G63",
-   "url": "https://bringatrailer.com/listing/2025-mercedes-amg-g63-9/",
-   "bid": 187700,
-   "end": 1797363360,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "6-Mile 2026 Lexus LC500 Convertible Inspiration Series",
-   "url": "https://bringatrailer.com/listing/2026-lexus-lc500-15/",
-   "bid": 135000,
-   "end": 1797363420,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "One-Owner 1984 Award Challenger 23\u2032 Travel Trailer",
-   "url": "https://bringatrailer.com/listing/1984-1984-award-challenger-travel-trailer-23/",
-   "bid": 5000,
-   "end": 1797363480,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "58-Mile 2007 Triumph Speed Triple",
-   "url": "https://bringatrailer.com/listing/2007-triumph-speed-triple-3/",
-   "bid": 2800,
-   "end": 1797363540,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "5k-Mile 2018 Ford Mustang Shelby GT350R",
-   "url": "https://bringatrailer.com/listing/2018-ford-mustang-shelby-gt350r-75/",
-   "bid": 55000,
-   "end": 1797363600,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2018 Land Rover Range Rover Sport HSE Td6",
-   "url": "https://bringatrailer.com/listing/2018-land-rover-range-rover-sport-31/",
-   "bid": 6300,
-   "end": 1797363660,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "21k-Mile 1997 Land Rover Defender 90 NAS",
-   "url": "https://bringatrailer.com/listing/1997-land-rover-defender-90-nas-200/",
-   "bid": 55000,
-   "end": 1797363720,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2016 Winnebago Era 170X",
-   "url": "https://bringatrailer.com/listing/2016-mercedes-benz-sprinter-rv-conversion-11/",
-   "bid": 47000,
-   "end": 1797363780,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Euro 1985 Mercedes-Benz 300D 5-Speed",
-   "url": "https://bringatrailer.com/listing/1985-mercedes-benz-300d-turbo-143/",
-   "bid": 13000,
-   "end": 1797363840,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "28-Years-Owned 1967 Ford Mustang GTA Fastback S-Code 390",
-   "url": "https://bringatrailer.com/listing/1967-ford-mustang-gt-72/",
-   "bid": 51000,
-   "end": 1797363900,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1969 Datsun 2000 Roadster",
-   "url": "https://bringatrailer.com/listing/1969-datsun-2000-roadster-90/",
-   "bid": 16500,
-   "end": 1797363960,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "105cc-Powered 1996 Honda EZ90 Cub",
-   "url": "https://bringatrailer.com/listing/105cc-powered-1996-honda-ez90-cub/",
-   "bid": 7400,
-   "end": 1797364020,
-   "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "Single-Family-Owned, 13k-Mile 2003 Mercury Marauder",
-   "url": "https://bringatrailer.com/listing/2003-mercury-marauder-85/",
-   "bid": 23500,
-   "end": 1797364080,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "6k-Mile 2012 Mercedes-Benz E350 Sedan",
-   "url": "https://bringatrailer.com/listing/2012-mercedes-benz-e350-sedan-19/",
-   "bid": 12012,
-   "end": 1797364140,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "1955 Jaguar XK140 Drophead Coupe 4-Speed",
-   "url": "https://bringatrailer.com/listing/1955-jaguar-xk140-35/",
-   "bid": 30250,
-   "end": 1797364200,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "2007 BMW M5 6-Speed",
-   "url": "https://bringatrailer.com/listing/2007-bmw-m5-124/",
-   "bid": 30500,
-   "end": 1797364200,
-   "no_reserve": true,
-   "watchers": 856,
-   "ref": 43000,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 71,
-   "tracked": true,
-   "car_id": "bmw-e60-m5",
-   "detail": {
-    "miles": 57000,
-    "gearbox": "manual",
-    "vin": "WBSNB93557CX07754",
-    "n_comps": 31,
-    "p_sold": 0.95,
-    "comps_est": 35133,
-    "ai_est": 43000,
-    "why": "Same car drew only $39.5k (reserve not met) 2 weeks ago; no-reserve relist lifts modestly",
-    "pros": [
-     "6-speed manual + 57k miles = rarity + time-capsule condition",
-     "Black Sapphire + Indy Red interior (factory trophy spec)",
-     "Documented service records + window sticker included"
-    ],
-    "cons": [
-     "Carfax Dec 2013 damage + PDR contradicts pristine claim",
-     "DSC replacement done but dealer invoice missing (credibility flag)",
-     "Rod bearings/VANOS undocumented on V10; paint questioned repeatedly",
-     "Same VIN NO_SALE $39.5k 18 days ago (bottom quartile)"
-    ],
-    "warnings": [
-     "The listing mentions past damage, and the estimate was cut for it.",
-     "This exact car has sold before, and that sale anchors the estimate.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "views": 7177,
-    "n_bids": 20,
-    "n_bidders": 13,
-    "bids": [
-     [
-      1796758647,
-      10000
-     ],
-     [
-      1796759110,
-      11000
-     ],
-     [
-      1796759159,
-      12000
-     ],
-     [
-      1796759192,
-      15000
-     ],
-     [
-      1796760136,
-      15250
-     ],
-     [
-      1796760257,
-      18000
-     ],
-     [
-      1796765087,
-      19000
-     ],
-     [
-      1796792371,
-      19250
-     ],
-     [
-      1796855106,
-      21000
-     ],
-     [
-      1796918170,
-      22000
-     ],
-     [
-      1796962410,
-      22250
-     ],
-     [
-      1797051445,
-      22500
-     ],
-     [
-      1797086927,
-      22750
-     ],
-     [
-      1797103950,
-      23500
-     ],
-     [
-      1797127988,
-      23751
-     ],
-     [
-      1797205643,
-      24001
-     ],
-     [
-      1797209069,
-      24500
-     ],
-     [
-      1797251332,
-      24750
-     ],
-     [
-      1797262905,
-      26000
-     ],
-     [
-      1797265150,
-      26250
-     ]
-    ]
-   }
-  },
-  {
-   "title": "Supercharged 460-Powered 1993 Ford F-150 SVT Lightning",
-   "url": "https://bringatrailer.com/listing/1993-ford-f-150-svt-lightning-40/",
-   "bid": 8000,
-   "end": 1797364260,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
    "title": "6.0L Vortec-Powered 1973 Toyota Land Cruiser FJ40 5-Speed",
    "url": "https://bringatrailer.com/listing/1973-toyota-land-cruiser-fj40-146-2/",
-   "bid": 45250,
+   "bid": 48000,
    "end": 1797364320,
    "no_reserve": true,
    "watchers": null,
@@ -1549,7 +23,7 @@
   {
    "title": "1980 Suzuki GS1000S",
    "url": "https://bringatrailer.com/listing/1980-suzuki-gs-1000/",
-   "bid": 9500,
+   "bid": 9600,
    "end": 1797364380,
    "no_reserve": false,
    "watchers": null,
@@ -1579,7 +53,7 @@
   {
    "title": "16\u00d78.5\u2033 and 16\u00d79\u2033 BBS RS Wheels for Porsche",
    "url": "https://bringatrailer.com/listing/16x8-5-and-16x9-bbs-rs-wheels-for-porsche/",
-   "bid": 400,
+   "bid": 500,
    "end": 1797364500,
    "no_reserve": true,
    "watchers": null,
@@ -1594,7 +68,7 @@
   {
    "title": "Original-Owner, 11k-Mile 1984 Chevrolet Corvette Coupe Z51 4-Speed",
    "url": "https://bringatrailer.com/listing/1984-chevrolet-corvette-coupe-84/",
-   "bid": 13500,
+   "bid": 17750,
    "end": 1797364560,
    "no_reserve": false,
    "watchers": null,
@@ -1639,7 +113,7 @@
   {
    "title": "B230FT-Powered 1976 Volvo 244 5-Speed",
    "url": "https://bringatrailer.com/listing/1976-volvo-244/",
-   "bid": 4850,
+   "bid": 5900,
    "end": 1797364800,
    "no_reserve": true,
    "watchers": null,
@@ -1657,7 +131,7 @@
    "bid": 40000,
    "end": 1797364980,
    "no_reserve": false,
-   "watchers": 744,
+   "watchers": 755,
    "ref": 43596,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1688,7 +162,7 @@
      "The AI wanted to move the estimate further; we limited how far it could go.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 4432,
+    "views": 4725,
     "n_bids": 10,
     "n_bidders": 8,
     "bids": [
@@ -1741,7 +215,7 @@
    "bid": 47000,
    "end": 1797365280,
    "no_reserve": false,
-   "watchers": 789,
+   "watchers": 790,
    "ref": 49500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1772,7 +246,7 @@
      "Recent sales run above our comps model, so its number may be low.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 5292,
+    "views": 5356,
     "n_bids": 14,
     "n_bidders": 11,
     "bids": [
@@ -1853,7 +327,7 @@
   {
    "title": "48k-Mile 2005 Porsche Boxster S 6-Speed",
    "url": "https://bringatrailer.com/listing/2005-porsche-boxster-s-93/",
-   "bid": 16750,
+   "bid": 17250,
    "end": 1797365880,
    "no_reserve": false,
    "watchers": null,
@@ -1916,7 +390,7 @@
    "bid": 20000,
    "end": 1797366120,
    "no_reserve": true,
-   "watchers": 629,
+   "watchers": 633,
    "ref": 40000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1949,7 +423,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough.",
      "Few sales of this exact version, so the estimate also uses related versions."
     ],
-    "views": 4490,
+    "views": 4644,
     "n_bids": 11,
     "n_bidders": 7,
     "bids": [
@@ -2018,7 +492,7 @@
   {
    "title": "34k-Kilometer 1997 Chevrolet Astro AWD Starcraft Conversion Van",
    "url": "https://bringatrailer.com/listing/1997-chevrolet-astro-11/",
-   "bid": 10511,
+   "bid": 11411,
    "end": 1797366240,
    "no_reserve": false,
    "watchers": null,
@@ -2051,7 +525,7 @@
    "bid": 5100,
    "end": 1797366300,
    "no_reserve": false,
-   "watchers": 274,
+   "watchers": 275,
    "ref": null,
    "ref_src": null,
    "ref_conf": null,
@@ -2078,7 +552,7 @@
      "Open recall unexplained (what, when, fixed?); model's 60% no-sale rate = market skepticism"
     ],
     "warnings": [],
-    "views": 2077,
+    "views": 2126,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2329,7 +803,7 @@
   {
    "title": "19k-Mile 2017 Porsche Cayenne Platinum Edition",
    "url": "https://bringatrailer.com/listing/2017-porsche-cayenne-26/",
-   "bid": 24250,
+   "bid": 24500,
    "end": 1797367320,
    "no_reserve": false,
    "watchers": null,
@@ -2377,7 +851,7 @@
    "bid": 68000,
    "end": 1797367500,
    "no_reserve": false,
-   "watchers": 786,
+   "watchers": 790,
    "ref": 129000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2407,7 +881,7 @@
      "Few sales of this exact version, so the estimate also uses related versions.",
      "This car was listed before and did not sell."
     ],
-    "views": 4455,
+    "views": 4531,
     "n_bids": 7,
     "n_bidders": 6,
     "bids": [
@@ -2460,10 +934,10 @@
   {
    "title": "12k-Mile 2005 Ferrari F430 Spider",
    "url": "https://bringatrailer.com/listing/2005-ferrari-f430-119/",
-   "bid": 132000,
+   "bid": 133430,
    "end": 1797367620,
    "no_reserve": true,
-   "watchers": 1000,
+   "watchers": 1007,
    "ref": 186963,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2495,7 +969,7 @@
      "The AI wanted to move the estimate further; we limited how far it could go.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 5286,
+    "views": 5486,
     "n_bids": 8,
     "n_bidders": 7,
     "bids": [
@@ -2537,7 +1011,7 @@
   {
    "title": "2003 Ford F-250 Super Duty Lariat Crew Cab Power Stroke 4\u00d74",
    "url": "https://bringatrailer.com/listing/2003-ford-f-250-57/",
-   "bid": 7700,
+   "bid": 12000,
    "end": 1797367680,
    "no_reserve": true,
    "watchers": null,
@@ -2642,7 +1116,7 @@
   {
    "title": "2.5L Iron Duke-Powered \u201926 Ford Custom Wood-Bodied \u201cModel T-oilet\u201d Project",
    "url": "https://bringatrailer.com/listing/1926-ford-model-t-76/",
-   "bid": 1600,
+   "bid": 1700,
    "end": 1797368160,
    "no_reserve": true,
    "watchers": null,
@@ -2672,7 +1146,7 @@
   {
    "title": "2004 Land Rover Discovery II Westminster",
    "url": "https://bringatrailer.com/listing/2004-land-rover-discovery-ii-173/",
-   "bid": 4300,
+   "bid": 4500,
    "end": 1797368280,
    "no_reserve": true,
    "watchers": null,
@@ -2705,7 +1179,7 @@
    "bid": 4700,
    "end": 1797368400,
    "no_reserve": true,
-   "watchers": 553,
+   "watchers": 558,
    "ref": 26000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2736,7 +1210,7 @@
      "The listing mentions past damage, and the estimate was cut for it.",
      "The AI wanted to move the estimate further; we limited how far it could go."
     ],
-    "views": 3756,
+    "views": 3830,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -2769,7 +1243,7 @@
   {
    "title": "26k-Mile 2019 Lincoln Continental Black Label",
    "url": "https://bringatrailer.com/listing/2019-lincoln-continental-9/",
-   "bid": 23000,
+   "bid": 25500,
    "end": 1797368460,
    "no_reserve": false,
    "watchers": null,
@@ -2787,7 +1261,7 @@
    "bid": 68000,
    "end": 1797368520,
    "no_reserve": false,
-   "watchers": 997,
+   "watchers": 998,
    "ref": 77500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2817,7 +1291,7 @@
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 7280,
+    "views": 7340,
     "n_bids": 7,
     "n_bidders": 4,
     "bids": [
@@ -2855,7 +1329,7 @@
   {
    "title": "2019 Mercedes-Maybach S650",
    "url": "https://bringatrailer.com/listing/2019-mercedes-maybach-s650-sedan-6/",
-   "bid": 60000,
+   "bid": 60555,
    "end": 1797368520,
    "no_reserve": true,
    "watchers": null,
@@ -2975,7 +1449,7 @@
   {
    "title": "2010 Chevrolet Express 3500 Airstream Avenue 4\u00d74 Conversion",
    "url": "https://bringatrailer.com/listing/2010-chevrolet-express-4/",
-   "bid": 22250,
+   "bid": 23500,
    "end": 1797369000,
    "no_reserve": true,
    "watchers": null,
@@ -2990,7 +1464,7 @@
   {
    "title": "1985 Mercedes-Benz 380SL",
    "url": "https://bringatrailer.com/listing/1985-mercedes-benz-380sl-258/",
-   "bid": 12000,
+   "bid": 15000,
    "end": 1797369060,
    "no_reserve": true,
    "watchers": null,
@@ -3050,7 +1524,7 @@
   {
    "title": "1958 Jaguar XK150 S 3.4L 4-Speed",
    "url": "https://bringatrailer.com/listing/1958-jaguar-xk150-s-2/",
-   "bid": 55000,
+   "bid": 60000,
    "end": 1797369300,
    "no_reserve": false,
    "watchers": null,
@@ -3098,7 +1572,7 @@
    "bid": 37000,
    "end": 1797369480,
    "no_reserve": false,
-   "watchers": 1036,
+   "watchers": 1037,
    "ref": 41000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -3128,7 +1602,7 @@
      "Recent sales run above our comps model, so its number may be low.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 6509,
+    "views": 6619,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -3154,7 +1628,7 @@
   {
    "title": "5k-Mile 2010 Ford Taurus SHO",
    "url": "https://bringatrailer.com/listing/2010-ford-taurus-8/",
-   "bid": 9970,
+   "bid": 13000,
    "end": 1797369600,
    "no_reserve": true,
    "watchers": null,
@@ -3172,7 +1646,7 @@
    "bid": 25500,
    "end": 1797369660,
    "no_reserve": false,
-   "watchers": 674,
+   "watchers": 675,
    "ref": 26728,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -3206,7 +1680,7 @@
      "The AI wanted to move the estimate further; we limited how far it could go.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 5888,
+    "views": 5944,
     "n_bids": 9,
     "n_bidders": 8,
     "bids": [
@@ -3270,7 +1744,7 @@
    "bid": 111030,
    "end": 1797369780,
    "no_reserve": false,
-   "watchers": 1353,
+   "watchers": 1362,
    "ref": 400000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -3302,7 +1776,7 @@
      "This car was listed before and did not sell.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 8449,
+    "views": 8632,
     "n_bids": 8,
     "n_bidders": 4,
     "bids": [
@@ -3436,7 +1910,7 @@
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
-    "views": 5564,
+    "views": 5633,
     "n_bids": 6,
     "n_bidders": 6,
     "bids": [
@@ -3473,7 +1947,7 @@
    "bid": 1025000,
    "end": 1797444000,
    "no_reserve": false,
-   "watchers": 1029,
+   "watchers": 1030,
    "ref": 1400000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -3505,7 +1979,7 @@
      "Few sales of this exact version, so the estimate also uses related versions.",
      "Recent sales run above our comps model, so its number may be low."
     ],
-    "views": 9427,
+    "views": 9478,
     "n_bids": 8,
     "n_bidders": 5,
     "bids": [
@@ -3684,6 +2158,1279 @@
    "url": "https://bringatrailer.com/listing/2016-land-rover-range-rover-196/",
    "bid": 5600,
    "end": 1797447000,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1965 Volvo 544 Sport",
+   "url": "https://bringatrailer.com/listing/1965-volvo-544-4/",
+   "bid": 3100,
+   "end": 1797447300,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2006 Ferrari F430 Challenge Race Car 6-Speed Conversion",
+   "url": "https://bringatrailer.com/listing/2006-ferrari-f430-challenge/",
+   "bid": 72430,
+   "end": 1797447600,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": true,
+   "car_id": "ferrari-f430",
+   "detail": null
+  },
+  {
+   "title": "392 Hemi\u2013Powered 1970 Dodge Charger 6-Speed",
+   "url": "https://bringatrailer.com/listing/1970-dodge-charger-62/",
+   "bid": 77777,
+   "end": 1797447600,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2018 Mercedes-Benz S560 Sedan 4MATIC",
+   "url": "https://bringatrailer.com/listing/2018-mercedes-benz-s560-sedan-15/",
+   "bid": 6100,
+   "end": 1797447600,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1964 Volkswagen Type 2 Kombi 23-Window Conversion",
+   "url": "https://bringatrailer.com/listing/1964-volkswagen-bus-53/",
+   "bid": 12000,
+   "end": 1797447720,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "16k-Mile 2008 Porsche 911 Carrera Cabriolet 6-Speed",
+   "url": "https://bringatrailer.com/listing/2008-porsche-911-carrera-cabriolet-29/",
+   "bid": 36000,
+   "end": 1797447720,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "Six Gasoline, Oil, & Tire Company Signs",
+   "url": "https://bringatrailer.com/listing/signs-178/",
+   "bid": 1450,
+   "end": 1797447840,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "3.8L-Powered 1956 Jaguar XK140 Fixed Head Coupe 4-Speed",
+   "url": "https://bringatrailer.com/listing/1956-jaguar-xk140-25/",
+   "bid": 20600,
+   "end": 1797447900,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "9k-Mile 2000 Ford F-550 Super Duty 7.3L Power Stroke 4\u00d74 Dually Fire Truck",
+   "url": "https://bringatrailer.com/listing/2000-ford-f-550-11/",
+   "bid": 20000,
+   "end": 1797447900,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1979 Toyota Land Cruiser BJ40",
+   "url": "https://bringatrailer.com/listing/1979-toyota-land-cruiser-bj40-27/",
+   "bid": 7600,
+   "end": 1797447960,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "Twin-Turbocharged 468-Powered 1966 Chevrolet Chevelle Malibu Sport Coupe",
+   "url": "https://bringatrailer.com/listing/1966-chevrolet-chevelle-malibu-115/",
+   "bid": 18000,
+   "end": 1797448020,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "26k-Mile 2012 Porsche 911 Carrera GTS Coupe",
+   "url": "https://bringatrailer.com/listing/2012-porsche-911-carrera-gts-69/",
+   "bid": 56000,
+   "end": 1797448080,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2020 Alfa Romeo 4C Spider",
+   "url": "https://bringatrailer.com/listing/2020-alfa-romeo-4c-spider-16/",
+   "bid": 39000,
+   "end": 1797448140,
+   "no_reserve": false,
+   "watchers": 630,
+   "ref": 50492,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 77,
+   "tracked": true,
+   "car_id": "alfa-4c",
+   "detail": {
+    "miles": 22000,
+    "gearbox": "auto",
+    "vin": "ZARBAAB45LM357964",
+    "n_comps": 17,
+    "p_sold": 0.85,
+    "comps_est": 50492,
+    "ai_est": 50492,
+    "why": "Ordinary well-optioned 4C, not a trophy; 22k mi, belt done; anchor tape median, hype-capped",
+    "pros": [
+     "2020 final year (spiders-only); well-optioned (carbon halo + race suspension)",
+     "Low 22k miles; paint protection film preserves original paint",
+     "Experienced buyers: more engaging than Ferraris/Porsches they've owned"
+    ],
+    "cons": [
+     "Timing belt replaced at 22k miles (unusual/undocumented before invoices)",
+     "First-time seller; likely flip with no long-ownership provenance premium",
+     "Auto gearbox (not manual); collectors prefer 6MT in 4C",
+     "Current bid 25% below model hammer; reflects unresolved doubts"
+    ],
+    "warnings": [
+     "The AI wanted to move the estimate further; we limited how far it could go.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 3292,
+    "n_bids": 9,
+    "n_bidders": 7,
+    "bids": [
+     [
+      1796844594,
+      500
+     ],
+     [
+      1796844680,
+      5000
+     ],
+     [
+      1796844795,
+      10000
+     ],
+     [
+      1796844887,
+      15000
+     ],
+     [
+      1796847740,
+      30000
+     ],
+     [
+      1796867532,
+      30250
+     ],
+     [
+      1796930440,
+      32000
+     ],
+     [
+      1796931273,
+      38000
+     ],
+     [
+      1797297564,
+      39000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "1973 Volkswagen Type 2 Bus",
+   "url": "https://bringatrailer.com/listing/1973-volkswagen-bus-56/",
+   "bid": 5100,
+   "end": 1797448200,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1974 Chevrolet Camaro Z28",
+   "url": "https://bringatrailer.com/listing/1974-chevrolet-camaro-45/",
+   "bid": 23000,
+   "end": 1797448200,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2020 Land Rover Range Rover Sport SVR",
+   "url": "https://bringatrailer.com/listing/2020-land-rover-range-rover-sport-37/",
+   "bid": 14000,
+   "end": 1797448260,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "30k-Mile 2013 Maserati GranTurismo Convertible",
+   "url": "https://bringatrailer.com/listing/2013-maserati-granturismo-convertible-12/",
+   "bid": 15000,
+   "end": 1797448320,
+   "no_reserve": true,
+   "watchers": 563,
+   "ref": 26900,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 56,
+   "tracked": true,
+   "car_id": "maserati-granturismo",
+   "detail": {
+    "miles": 30000,
+    "gearbox": "pdk",
+    "vin": "ZAM45MMA5D0072049",
+    "n_comps": 12,
+    "p_sold": 0.89,
+    "comps_est": 26140,
+    "ai_est": 26900,
+    "why": "Ordinary 30k-mi GT Convertible; anchor tape median ~$27.5k, console rehabbed, no history flags",
+    "pros": [
+     "30,000 miles: exceptionally low mileage for 2013",
+     "Clean Carfax, factory original, no mechanical issues reported",
+     "F136 V8, timing chains (no belt service), runs strong",
+     "Convertible top seals well, no leaks in rain"
+    ],
+    "cons": [
+     "RELIST: prior sale failed\u2014signals buyer unease about car",
+     "Console replaced 2 days pre-listing; photos show color mismatch",
+     "Interior damaged by previous owner; needs detail work",
+     "Bid 59% below hammer: strong market skepticism about relist"
+    ],
+    "warnings": [
+     "Few sales with this gearbox, so the estimate also uses other gearboxes.",
+     "This car was listed before and did not sell.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 2527,
+    "n_bids": 10,
+    "n_bidders": 5,
+    "bids": [
+     [
+      1796862006,
+      3000
+     ],
+     [
+      1796939481,
+      3100
+     ],
+     [
+      1796939912,
+      5000
+     ],
+     [
+      1796939928,
+      5100
+     ],
+     [
+      1796955493,
+      6000
+     ],
+     [
+      1796991957,
+      6100
+     ],
+     [
+      1796992097,
+      6999
+     ],
+     [
+      1797041890,
+      11111
+     ],
+     [
+      1797116686,
+      13000
+     ],
+     [
+      1797295570,
+      15000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "377-Mile, One-Owner 1985 Avanti",
+   "url": "https://bringatrailer.com/listing/1985-avanti-2/",
+   "bid": 20500,
+   "end": 1797448380,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "540-Powered 1969 Chevrolet Camaro Coupe 5-Speed",
+   "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-671/",
+   "bid": 35500,
+   "end": 1797448440,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2019 Porsche 911 GT3 RS Manthey Racing Package",
+   "url": "https://bringatrailer.com/listing/2019-porsche-911-gt3-rs-77/",
+   "bid": 190000,
+   "end": 1797448500,
+   "no_reserve": false,
+   "watchers": 1050,
+   "ref": 242000,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 79,
+   "tracked": true,
+   "car_id": "porsche-991-gt3",
+   "detail": {
+    "miles": 19000,
+    "gearbox": "pdk",
+    "vin": "WP0AF2A9XKS165024",
+    "n_comps": 23,
+    "p_sold": 0.7,
+    "comps_est": 170584,
+    "ai_est": 242000,
+    "why": "Step-repriced tape; rare Manthey premium offset by rear accident history and replaced engine",
+    "pros": [
+     "Fresh factory engine, documented service records, dealer-maintained.",
+     "Manthey Racing Package ($123k) with premium factory options.",
+     "19,000 miles, carefully maintained by current owner."
+    ],
+    "cons": [
+     "Utility pole damage (left/right rear) extent unresolved in thread.",
+     "Engine replaced at 19k; prior owner had track days.",
+     "PDK transmission: only 8 prior sales, limited comps."
+    ],
+    "warnings": [
+     "We have no past sales of this exact gearbox or version to price from.",
+     "The listing mentions past damage, and the estimate was cut for it.",
+     "This car was listed before and did not sell.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 6795,
+    "n_bids": 7,
+    "n_bidders": 6,
+    "bids": [
+     [
+      1796842743,
+      55555
+     ],
+     [
+      1796849157,
+      60000
+     ],
+     [
+      1796930412,
+      66000
+     ],
+     [
+      1797050647,
+      111111
+     ],
+     [
+      1797087670,
+      170000
+     ],
+     [
+      1797258489,
+      175000
+     ],
+     [
+      1797323360,
+      185000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "43k-Mile 1988 Pontiac Fiero GT 5-Speed",
+   "url": "https://bringatrailer.com/listing/1988-pontiac-fiero-gt-119/",
+   "bid": 10500,
+   "end": 1797448500,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "50k-Mile 1995 Acura Integra GS-R 5-Speed",
+   "url": "https://bringatrailer.com/listing/1995-acura-integra-43/",
+   "bid": 23750,
+   "end": 1797448560,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "7k-Mile 2014 Ferrari California 30",
+   "url": "https://bringatrailer.com/listing/2014-ferrari-california-35/",
+   "bid": 90000,
+   "end": 1797448620,
+   "no_reserve": false,
+   "watchers": 750,
+   "ref": 102342,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 88,
+   "tracked": true,
+   "car_id": "ferrari-california",
+   "detail": {
+    "miles": 7000,
+    "gearbox": "dct",
+    "vin": "ZFF65TJA3E0202019",
+    "n_comps": 16,
+    "p_sold": 0.72,
+    "comps_est": 102342,
+    "ai_est": 102342,
+    "why": "7k miles lifts above $121k median; light options, exhaust rehabbed, ordinary cap p90",
+    "pros": [
+     "7k-mile time capsule; complete recent dealership service records",
+     "Clean Carfax, original window sticker, full documentation package",
+     "Last naturally aspirated V8 California; final-generation premium iteration"
+    ],
+    "cons": [
+     "Tires from 2020 (now 6-year-old); likely replacement needed ~$3-5k",
+     "Fault codes deleted but specifics unresolved; transparency gap",
+     "AC backplate sticky at 7k miles; electrical gremlin warning"
+    ],
+    "warnings": [
+     "The AI wanted to move the estimate further; we limited how far it could go.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 3087,
+    "n_bids": 6,
+    "n_bidders": 5,
+    "bids": [
+     [
+      1796853923,
+      5000
+     ],
+     [
+      1796855619,
+      10000
+     ],
+     [
+      1796861482,
+      10500
+     ],
+     [
+      1796861645,
+      20000
+     ],
+     [
+      1796917393,
+      80000
+     ],
+     [
+      1797124177,
+      90000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "22k-Mile 2002 Ford Thunderbird",
+   "url": "https://bringatrailer.com/listing/2002-ford-thunderbird-403/",
+   "bid": 10000,
+   "end": 1797448680,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1970 Chevrolet Pickup 4\u00d74 4-Speed",
+   "url": "https://bringatrailer.com/listing/1970-chevrolet-k10-pickup-29/",
+   "bid": 23333,
+   "end": 1797448740,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "14k-Mile 2005 Lamborghini Murci\u00e9lago Coupe 6-Speed Conversion",
+   "url": "https://bringatrailer.com/listing/2005-lamborghini-murcielago-coupe-8/",
+   "bid": 420000,
+   "end": 1797448800,
+   "no_reserve": false,
+   "watchers": 870,
+   "ref": 700000,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 60,
+   "tracked": true,
+   "car_id": "lamborghini-murcielago",
+   "detail": {
+    "miles": 14000,
+    "gearbox": "conversion",
+    "vin": "ZHWBU16S65LA01648",
+    "n_comps": 5,
+    "p_sold": 0.9,
+    "comps_est": 703565,
+    "ai_est": 700000,
+    "why": "Comp model and nearest-mileage print both near $700k; clean documented gated conversion",
+    "pros": [
+     "Extremely low mileage with preservation-grade maintenance",
+     "Conversion by Macchina with all OEM parts retained",
+     "Complete service records; Macchina vouches car is flawless",
+     "Desirable manual + color; multiple independent condition vouches"
+    ],
+    "cons": [
+     "Prior auction didn't complete; same seller relisting same car",
+     "Conversion comps pool minimal (n=5); pricing unanchored",
+     "Current bid 64% below model hammer; market doubt unresolved",
+     "Manual conversions narrow buyer pool; resale risk vs OEM"
+    ],
+    "warnings": [
+     "This car was listed before and did not sell.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 16456,
+    "n_bids": 13,
+    "n_bidders": 11,
+    "bids": [
+     [
+      1796830520,
+      10000
+     ],
+     [
+      1796830885,
+      11111
+     ],
+     [
+      1796831381,
+      12111
+     ],
+     [
+      1796832894,
+      50000
+     ],
+     [
+      1796840821,
+      55000
+     ],
+     [
+      1796842597,
+      55555
+     ],
+     [
+      1796856484,
+      60000
+     ],
+     [
+      1796908573,
+      69420
+     ],
+     [
+      1796962504,
+      69999
+     ],
+     [
+      1797025555,
+      105000
+     ],
+     [
+      1797030042,
+      250000
+     ],
+     [
+      1797260188,
+      270000
+     ],
+     [
+      1797283956,
+      275000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "2011 Audi S5 Prestige Cabriolet",
+   "url": "https://bringatrailer.com/listing/2011-audi-s5-36/",
+   "bid": 5500,
+   "end": 1797448800,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "50k-Mile 1995 Porsche 911 Carrera Coupe 6-Speed",
+   "url": "https://bringatrailer.com/listing/1995-porsche-911-carrera-coupe-161/",
+   "bid": 53500,
+   "end": 1797448920,
+   "no_reserve": false,
+   "watchers": 1253,
+   "ref": 121050,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 44,
+   "tracked": true,
+   "car_id": "porsche-993",
+   "detail": {
+    "miles": 50000,
+    "gearbox": "manual",
+    "vin": "WP0AA2994SS323327",
+    "n_comps": 49,
+    "p_sold": 0.96,
+    "comps_est": 121050,
+    "ai_est": 121050,
+    "why": "Sorted OEM+ 993, 50k mi, 13yr tenure, strong records; anchor low-mileage tape above median",
+    "pros": [
+     "50k miles on 1995 911; rare time-capsule mileage.",
+     "13-year current ownership; comprehensive records; documented multi-owner provenance.",
+     "Suspension, brakes, belts, electrical refreshed to OEM+ specification.",
+     "Honest condition disclosure; seller acknowledges all cosmetic wear."
+    ],
+    "cons": [
+     "Track history unresolved; modifications suggest possible motorsport-use.",
+     "Paint not claimed original; rock chips and storage damage.",
+     "Timing belt service not documented; verify status given age."
+    ],
+    "warnings": [
+     "The AI wanted to move the estimate further; we limited how far it could go.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 5589,
+    "n_bids": 11,
+    "n_bidders": 11,
+    "bids": [
+     [
+      1796854565,
+      2500
+     ],
+     [
+      1796855416,
+      2993
+     ],
+     [
+      1796865153,
+      3100
+     ],
+     [
+      1796868905,
+      3200
+     ],
+     [
+      1796871445,
+      20000
+     ],
+     [
+      1796880298,
+      21000
+     ],
+     [
+      1796935064,
+      23000
+     ],
+     [
+      1797090523,
+      23500
+     ],
+     [
+      1797101046,
+      51000
+     ],
+     [
+      1797262779,
+      52000
+     ],
+     [
+      1797304636,
+      53000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "9k-Mile 2003 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-101/",
+   "bid": 70000,
+   "end": 1797449100,
+   "no_reserve": false,
+   "watchers": 653,
+   "ref": 135000,
+   "ref_src": "AI",
+   "ref_conf": "A",
+   "deal_pct": 52,
+   "tracked": true,
+   "car_id": "ferrari-360",
+   "detail": {
+    "miles": 9000,
+    "gearbox": "f1",
+    "vin": "ZFFYT53A030133990",
+    "n_comps": 34,
+    "p_sold": 0.82,
+    "comps_est": 120725,
+    "ai_est": 135000,
+    "why": "9k-mi time-capsule Spider, desirable Giallo; price near p90 despite soft tape, dealer-flip F1",
+    "pros": [
+     "9k-mile time-capsule with 17 documented service records",
+     "Desirable Giallo/Nero spec with BBS wheels and F1",
+     "Clean Carfax; recent pre-sale service freshens buyer confidence"
+    ],
+    "cons": [
+     "Early F1 TCU likely needs undocumented $3-5k update",
+     "Massive discount (63% below hammer) signals undisclosed concern",
+     "Odometer integrity unverified; 9k-mile claim needs independent confirmation",
+     "Paint originality unconfirmed despite pristine condition claims"
+    ],
+    "warnings": [],
+    "views": 2971,
+    "n_bids": 8,
+    "n_bidders": 5,
+    "bids": [
+     [
+      1796857848,
+      3600
+     ],
+     [
+      1796858285,
+      40000
+     ],
+     [
+      1796874446,
+      45000
+     ],
+     [
+      1796905879,
+      50000
+     ],
+     [
+      1797174342,
+      58500
+     ],
+     [
+      1797175087,
+      65000
+     ],
+     [
+      1797270343,
+      66000
+     ],
+     [
+      1797270362,
+      70000
+     ]
+    ]
+   }
+  },
+  {
+   "title": "460-Powered 1978 Ford F-250 Ranger SuperCab 4\u00d74",
+   "url": "https://bringatrailer.com/listing/1978-ford-f-250-134/",
+   "bid": 25520,
+   "end": 1797449100,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "23k-Mile 2005 Toyota Tundra SR5 Access Cab V8 4\u00d74",
+   "url": "https://bringatrailer.com/listing/2005-toyota-tundra-74/",
+   "bid": 17000,
+   "end": 1797449100,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "42k-Mile 1988 Mercedes-Benz 560SL",
+   "url": "https://bringatrailer.com/listing/1988-mercedes-benz-560sl-643/",
+   "bid": 8150,
+   "end": 1797449280,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "25-Years-Owned 1997 Land Rover Defender 90 NAS",
+   "url": "https://bringatrailer.com/listing/1997-land-rover-defender-90-nas-197/",
+   "bid": 30000,
+   "end": 1797449400,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "Euro 8k-Kilometer 1989 Ferrari Testarossa",
+   "url": "https://bringatrailer.com/listing/1988-ferrari-testarossa-81-2/",
+   "bid": 194444,
+   "end": 1797449400,
+   "no_reserve": false,
+   "watchers": 1293,
+   "ref": 218000,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 89,
+   "tracked": true,
+   "car_id": "ferrari-testarossa",
+   "detail": {
+    "miles": 5000,
+    "gearbox": "manual",
+    "vin": "ZFFSA17S000079010",
+    "n_comps": 11,
+    "p_sold": 0.55,
+    "comps_est": 219508,
+    "ai_est": 218000,
+    "why": "Anchor to same-car $223k reserve-not-met three weeks ago; no material change, euro discount.",
+    "pros": [
+     "Extreme low mileage (8,300 km / 5k mi), genuinely rare",
+     "Manual gearbox on Testarossa commands documented buyer premium",
+     "Rosso/cream/black-dash = canonical Euro spec, not weird combo",
+     "Recent (2023) major service: belts, fuel, differential completed"
+    ],
+    "cons": [
+     "No-sale at $223k just 4 weeks ago; market rejected",
+     "Originality questions unresolved: non-original headrest, painted rockers, missing panels",
+     "Pre-2018 history unknown; Carfax '18+; $121k service spend unclear",
+     "Euro-market + Washington; 10-15% discount typical, smaller bidder pool"
+    ],
+    "warnings": [
+     "This car was listed before and did not sell.",
+     "This exact car has sold before, and that sale anchors the estimate.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 8634,
+    "n_bids": 21,
+    "n_bidders": 10,
+    "bids": [
+     [
+      1796410971,
+      1989
+     ],
+     [
+      1796411651,
+      75000
+     ],
+     [
+      1796415712,
+      81989
+     ],
+     [
+      1796422841,
+      95000
+     ],
+     [
+      1796422955,
+      100000
+     ],
+     [
+      1796423169,
+      110000
+     ],
+     [
+      1796433063,
+      111000
+     ],
+     [
+      1796437428,
+      112000
+     ],
+     [
+      1796451215,
+      113000
+     ],
+     [
+      1796457498,
+      115000
+     ],
+     [
+      1796458448,
+      125000
+     ],
+     [
+      1797183261,
+      150000
+     ],
+     [
+      1797184710,
+      155000
+     ],
+     [
+      1797220535,
+      156000
+     ],
+     [
+      1797220721,
+      165000
+     ],
+     [
+      1797265806,
+      166000
+     ],
+     [
+      1797276193,
+      175000
+     ],
+     [
+      1797305490,
+      177777
+     ],
+     [
+      1797318284,
+      183777
+     ],
+     [
+      1797318478,
+      188888
+     ],
+     [
+      1797318973,
+      194444
+     ]
+    ]
+   }
+  },
+  {
+   "title": "RUF CTR-Specification Euro 1986 Porsche 911 Turbo 6-Speed",
+   "url": "https://bringatrailer.com/listing/1986-porsche-ruf-ctr-specification-euro-930/",
+   "bid": 1000000,
+   "end": 1797449700,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "Half-Scale McLaren MCL Display Model",
+   "url": "https://bringatrailer.com/listing/display-model-137/",
+   "bid": 5600,
+   "end": 1797449700,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2018 Jeep Wrangler Sport Willys Wheeler Edition",
+   "url": "https://bringatrailer.com/listing/2018-jeep-wrangler-53/",
+   "bid": 3500,
+   "end": 1797450000,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1962 Alfa Romeo Giulietta Sprint Zagato Coda Tronca",
+   "url": "https://bringatrailer.com/listing/1962-alfa-romeo-giulietta-sz-coda-tronca-2/",
+   "bid": 140000,
+   "end": 1797450000,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "1949 Ford F-1 Pickup",
+   "url": "https://bringatrailer.com/listing/1949-ford-f-1-pickup-72/",
+   "bid": 10000,
+   "end": 1797450000,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "25k-Mile 2003 Porsche 911 Turbo Coupe X50 6-Speed",
+   "url": "https://bringatrailer.com/listing/2003-porsche-911-turbo-coupe-142/",
+   "bid": 128500,
+   "end": 1797450240,
+   "no_reserve": false,
+   "watchers": 1035,
+   "ref": 126291,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 102,
+   "tracked": true,
+   "car_id": "porsche-996-turbo",
+   "detail": {
+    "miles": 25000,
+    "gearbox": "manual",
+    "vin": "WP0AB29993S685264",
+    "n_comps": 16,
+    "p_sold": 0.85,
+    "comps_est": 126291,
+    "ai_est": 126291,
+    "why": "X50+PCCB manual trophy; same-mile comp $183k, deduct for replica wheels/non-stock suspension",
+    "pros": [
+     "25k miles shows minimal use, excellent preservation",
+     "Manual X50 with PCCB: desirable rare spec combination",
+     "Original owner 10 years, documented provenance story",
+     "Recently serviced, clean Carfax, transparent disclosure"
+    ],
+    "cons": [
+     "Oil sending unit fault/300 miles gap unexplained, credible doubt",
+     "Service history gaps; full baseline only now completed",
+     "Modified suspension/wheels/shifter; not original time-capsule example",
+     "Rear spoiler hydraulics original, face $5\u201310k replacement soon"
+    ],
+    "warnings": [
+     "The AI wanted to move the estimate further; we limited how far it could go.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "views": 6061,
+    "n_bids": 6,
+    "n_bidders": 3,
+    "bids": [
+     [
+      1796825786,
+      69996
+     ],
+     [
+      1796825800,
+      120000
+     ],
+     [
+      1796831022,
+      125000
+     ],
+     [
+      1796835270,
+      126000
+     ],
+     [
+      1796917943,
+      127500
+     ],
+     [
+      1796934827,
+      128500
+     ]
+    ]
+   }
+  },
+  {
+   "title": "1969 Alfa Romeo GTV 1750",
+   "url": "https://bringatrailer.com/listing/1969-alfa-romeo-gtv-1750-30/",
+   "bid": 25000,
+   "end": 1797450300,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "2006 Mercedes-Benz C55 AMG",
+   "url": "https://bringatrailer.com/listing/2006-mercedes-benz-c55-amg-39/",
+   "bid": 4000,
+   "end": 1797450360,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "Porcelain Goodyear Sign",
+   "url": "https://bringatrailer.com/listing/porcelain-goodyear-sign-5/",
+   "bid": 1500,
+   "end": 1797450420,
    "no_reserve": true,
    "watchers": null,
    "ref": null,
