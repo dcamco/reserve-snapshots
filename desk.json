@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T17:41:40.694787-06:00",
+ "generated_at": "2026-12-16T17:47:39.471578-06:00",
  "last_activity": "2026-12-16",
  "tickets": [
   {
@@ -27,9 +27,9 @@
    "title": "1982 Ferrari 308 GTSi",
    "url": "https://bringatrailer.com/listing/1982-ferrari-308-gtsi-11/",
    "bid": 54000,
-   "time_left": "18h 57m",
+   "time_left": "18h 51m",
    "close_at": "2026-12-17T12:39:00-06:00",
-   "status": "ticketed (awaiting lock)",
+   "status": "NO_LOCK",
    "ticketed_at": "2026-12-16",
    "ended_at": null
   },
@@ -117,9 +117,9 @@
    "title": "39k-Mile 2001 Ferrari 360 Modena 6-Speed Conversion",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-modena-36/",
    "bid": 50000,
-   "time_left": "19h 22m",
+   "time_left": "19h 16m",
    "close_at": "2026-12-17T13:04:00-06:00",
-   "status": "ticketed (awaiting lock)",
+   "status": "LOCKED",
    "ticketed_at": "2026-12-16",
    "ended_at": null
   },
@@ -127,7 +127,7 @@
    "title": "Euro 1977 Ferrari 308 GTS",
    "url": "https://bringatrailer.com/listing/1979-ferrari-308-gts-39/",
    "bid": 23670,
-   "time_left": "4d 20h",
+   "time_left": "4d 19h",
    "close_at": "2026-12-21T13:45:00-06:00",
    "status": "ticketed (awaiting lock)",
    "ticketed_at": "2026-12-16",
