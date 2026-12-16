@@ -58,13 +58,13 @@ button.ghost{background:var(--panel);border:1px solid var(--line2);color:var(--f
   border-radius:8px;padding:8px 14px;font-size:13px;cursor:pointer}
 .sharebar button:hover{background:#1c2330;border-color:#1f6feb}
 #sharemsg{font-size:12px}
-@media(max-width:640px){ table{min-width:560px} }
+@media(max-width:640px){ table{min-width:560px}
+  /* 16px stops iOS zooming into a field on focus */
+  .filters select,.filters input,.fob input,.fob select,#vinq{font-size:16px!important} }
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 </style></head><body>
 <div class='navwrap'>
-<div class='pages'>
-  <a href='./'>📊 Live Board</a>
-  <a class='here' href='comps.html'>🔎 Comps + FoB</a>
-</div>
+<div class='pages'><a id='boardtab' href='./'>Board</a><a href='live.html'>Live 24h</a><a class='here' aria-current='page' href='comps.html'>Comps</a><a href='indicators.html'>Indicators</a></div><script>try{var v=localStorage.getItem('rsv_view'),b=document.getElementById('boardtab');if(v&&b&&/^(index|drew|ech)\.html$/.test(v))b.href=v}catch(e){}</script>
 <nav class='jump'>
   <a href='#chains-h'>🔁 VIN chains</a>
   <a href='#fob-h'>🧮 FoB calc</a>
@@ -81,7 +81,7 @@ button.ghost{background:var(--panel);border:1px solid var(--line2);color:var(--f
   <label>Year max<input id='f_ymax' type='number' placeholder='any'></label>
   <label>Miles max<input id='f_mi' type='number' placeholder='any'></label>
   <label>Source<select id='f_src'><option value=''>all</option></select></label>
-  <label class='check'><input id='f_basis' type='checkbox'> all-in basis (+buyer premium)</label>
+  <label class='check'><input id='f_basis' type='checkbox'> with buyer's premium</label>
 </div>
 
 <div class='strip'>
@@ -135,14 +135,17 @@ button.ghost{background:var(--panel);border:1px solid var(--line2);color:var(--f
 </div>
 <div class='fobout' id='fobout' style='display:none'></div>
 
-<div class='dim' style='margin-top:30px;font-size:12px'>Data: clean sold comps (road cars, unmodified, clean-title) across BaT, Cars &amp; Bids, duPont REGISTRY Live, RM Sotheby's, SOMO. Hammer prices; all-in basis applies each house's published buyer-premium schedule. Refreshed with the board.</div>
+<div class='dim' style='margin-top:30px;font-size:12px'>Data: clean sold comps (road cars, unmodified, clean-title) across BaT, Cars &amp; Bids, duPont REGISTRY Live, RM Sotheby's, SOMO. Hammer prices; "with buyer's premium" adds each house's published buyer-premium schedule. Refreshed with the board.</div>
 
 <script>
 let D=null, I={}, R=[];
 const $=s=>document.querySelector(s), money=n=>n==null?'–':'$'+Math.round(n).toLocaleString();
-Promise.all([fetch('comps.json?v=1797417571').then(r=>r.json()),
-             fetch('intel.json?v=1797417571').then(r=>r.json()).catch(()=>({}))])
-  .then(([d,i])=>{D=d;I=i;init();});
+Promise.all([fetch('comps.json?v=1797432723').then(r=>r.json()),
+             fetch('intel.json?v=1797432723').then(r=>r.json()).catch(()=>({}))])
+  .then(([d,i])=>{D=d;I=i;init();})
+  .catch(e=>{$('#meta').innerHTML="<span class='down'>The comps feed didn't load.</span> "
+    +"Reload the page, or open a model page from the <a href='./'>board</a> for its tape.";
+    console.error(e);});
 function premium(src,h){const p=D.premiums[src]||D.premium_default;let f=Math.max(h*p[0],p[1]);if(p[2])f=Math.min(f,p[2]);return f;}
 function allin(src,h){return h+premium(src,h);}
 function init(){
@@ -219,7 +222,7 @@ function compsText(){
   if($('#f_ymin').value||$('#f_ymax').value)bits.push(($('#f_ymin').value||'…')+'-'+($('#f_ymax').value||'…'));
   if($('#f_mi').value)bits.push('≤'+(+$('#f_mi').value).toLocaleString()+' mi');
   bits.push({'365':'last 12mo','730':'last 24mo','':'all time'}[$('#f_win').value]);
-  if(basis==='allin')bits.push('all-in w/premium');
+  if(basis==='allin')bits.push('with buyer\'s premium');
   const lines=[bits.filter(Boolean).join(' · '),
     `${R.length} sales · median ${$('#s_med').textContent} (p25 ${$('#s_p25').textContent} / p75 ${$('#s_p75').textContent}) · 12m trend ${$('#s_trend').textContent.trim()}`,''];
   R.slice(0,25).forEach(r=>lines.push(
@@ -244,7 +247,7 @@ function intel(car){
     · <span class='dim'>real CAGR</span> ${pc(it.real_cagr_pct)} · <span class='dim'>carry</span> ${it.carry_pct??'–'}%
     · <span class='dim'>NET real</span> <b class='${(it.net_real_pct??0)>=0?"up":"down"}'>${pc(it.net_real_pct)}</b><br>
     <span class='dim'>12m median (hammer${it.median_value_n!=null?', n='+it.median_value_n:''})</span> ${money(it.median_value)}
-    · <span class='dim'>90d floor p25${it.floor_90d_n!=null?' (n='+it.floor_90d_n+')':''}</span> ${money(it.floor_90d_hammer)} hammer / ${money(it.floor_90d)} all-in
+    · <span class='dim'>90d floor p25${it.floor_90d_n!=null?' (n='+it.floor_90d_n+')':''}</span> ${money(it.floor_90d_hammer)} hammer / ${money(it.floor_90d)} with premium
     · <span class='dim'>sell-through 12m</span> ${it.sell_through_12m??'–'}% (${it.settled_12m} settled)
     ${it.note?`<br><span class='dim'>${it.note}</span>`:''}`;
 }

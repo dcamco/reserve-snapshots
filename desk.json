@@ -1,8 +1,18 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T04:39:36.427147-06:00",
+ "generated_at": "2026-12-16T08:52:09.933092-06:00",
  "last_activity": "2026-11-16",
  "tickets": [
+  {
+   "title": "2000 Ferrari 456m GTA \u00b7 C&B",
+   "url": "https://carsandbids.com/auctions/KP0o24gQ/2000-ferrari-456m-gta",
+   "bid": null,
+   "time_left": "\u2014",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-09-11",
+   "ended_at": null
+  },
   {
    "title": "2006 Lamborghini Gallardo Spyder",
    "url": "https://sothebysmotorsport.com/auction/2006-lamborghini-gallardospyder-11817",
@@ -14,33 +24,23 @@
    "ended_at": null
   },
   {
-   "title": "https://carsandbids.com/auctions/3gAmPZ4e/2008-lamborghini-gallardo-spyder",
-   "url": "https://carsandbids.com/auctions/3gAmPZ4e/2008-lamborghini-gallardo-spyder",
-   "bid": null,
-   "time_left": "\u2014",
-   "close_at": null,
-   "status": "LOCKED",
-   "ticketed_at": "2026-09-11",
-   "ended_at": null
-  },
-  {
-   "title": "https://carsandbids.com/auctions/KP0o24gQ/2000-ferrari-456m-gta",
-   "url": "https://carsandbids.com/auctions/KP0o24gQ/2000-ferrari-456m-gta",
-   "bid": null,
-   "time_left": "\u2014",
-   "close_at": null,
-   "status": "LOCKED",
-   "ticketed_at": "2026-09-11",
-   "ended_at": null
-  },
-  {
-   "title": "https://silverarrowcars.com/products/2006-lamborghini-lp640-murcielago",
+   "title": "2006 Lamborghini LP640 Murcielago \u00b7 silverarrowcars",
    "url": "https://silverarrowcars.com/products/2006-lamborghini-lp640-murcielago",
    "bid": null,
    "time_left": "\u2014",
    "close_at": null,
    "status": "LOCKED",
    "ticketed_at": "2026-09-10",
+   "ended_at": null
+  },
+  {
+   "title": "2008 Lamborghini Gallardo Spyder \u00b7 C&B",
+   "url": "https://carsandbids.com/auctions/3gAmPZ4e/2008-lamborghini-gallardo-spyder",
+   "bid": null,
+   "time_left": "\u2014",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-09-11",
    "ended_at": null
   },
   {
@@ -54,7 +54,7 @@
    "ended_at": "2026-11-23"
   },
   {
-   "title": "https://bringatrailer.com/listing/1984-ferrari-400i-2/",
+   "title": "1984 Ferrari 400i \u00b7 BaT",
    "url": "https://bringatrailer.com/listing/1984-ferrari-400i-2/",
    "bid": 40000,
    "time_left": "ended",

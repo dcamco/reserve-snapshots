@@ -1867,7 +1867,7 @@
       }
     },
     "bid_depth": {
-      "n_samples": 62685,
+      "n_samples": 63045,
       "median_n_bids": 6,
       "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
@@ -2334,12 +2334,12 @@
     "price_bands_note": "This universe is enthusiast cars on ingested tape, not Hagerty's ~$26k median market. K-shape = each price band's share of resolved lots and its sell-through, T12m vs prior T12m and 90d vs T12m, on a constant-source panel (only houses with resolved lots in both windows). Within-band median YoY is kept as context, not the instrument: fixed bands pin it near zero by construction.",
     "floors": {
       "bcv_p20": {
-        "label": "BCV p20 (clean 12m, analysis.bcv.bcv)",
+        "label": "BCV p20 (clean 12m)",
         "median": 44000.0,
         "n_cars": 99
       },
       "floor_90d_p25": {
-        "label": "90d floor p25 all-in (serve._floor_90d)",
+        "label": "90d floor p25, with buyer's premium",
         "median": 44493.75,
         "n_cars": 88
       }
@@ -4003,11 +4003,11 @@
       {
         "as_of": "2026-12-16",
         "value": 5.0,
-        "n": 62685,
+        "n": 63045,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 62685,
+          "n_samples": 63045,
           "median_n_bids": 6,
           "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
