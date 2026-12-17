@@ -140,8 +140,8 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 <script>
 let D=null, I={}, R=[];
 const $=s=>document.querySelector(s), money=n=>n==null?'–':'$'+Math.round(n).toLocaleString();
-Promise.all([fetch('comps.json?v=1797526658').then(r=>r.json()),
-             fetch('intel.json?v=1797526658').then(r=>r.json()).catch(()=>({}))])
+Promise.all([fetch('comps.json?v=1797526910').then(r=>r.json()),
+             fetch('intel.json?v=1797526910').then(r=>r.json()).catch(()=>({}))])
   .then(([d,i])=>{D=d;I=i;init();})
   .catch(e=>{$('#meta').innerHTML="<span class='down'>The comps feed didn't load.</span> "
     +"Reload the page, or open a model page from the <a href='./'>board</a> for its tape.";
