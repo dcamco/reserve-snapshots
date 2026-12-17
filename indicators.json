@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "doctrine": "regime overlay \u2014 remaining-12/24 is the trade screen; not a second analog; not EXIT_60",
   "tape": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "universe": "ingested listings (BaT + other houses in car.db) \u2014 not all of BaT",
     "sell_through": {
       "definition": "hack_scan.sell_through / serve.sell_through: sold/(sold+no_sale), category=road",
       "history_rule": "sparklines/history: months 2018-01+ with n\u226510; headline month/T12m use full tape",
       "month": {
-        "sold": 485,
-        "no_sale": 200,
-        "n": 685,
-        "rate": 0.708029197080292
+        "sold": 469,
+        "no_sale": 191,
+        "n": 660,
+        "rate": 0.7106060606060606
       },
       "t12": {
-        "sold": 6581,
-        "no_sale": 1634,
-        "n": 8215,
-        "rate": 0.801095556908095
+        "sold": 6569,
+        "no_sale": 1630,
+        "n": 8199,
+        "rate": 0.801195267715575
       },
       "monthly_history": [
         {
@@ -1716,18 +1716,18 @@
           ]
         },
         "trophy": {
-          "sold": 433,
+          "sold": 431,
           "no_sale": 136,
-          "n": 569,
-          "rate": 0.7609841827768014,
-          "rnm": 0.23901581722319865
+          "n": 567,
+          "rate": 0.7601410934744268,
+          "rnm": 0.23985890652557318
         },
         "driver": {
-          "sold": 875,
+          "sold": 874,
           "no_sale": 171,
-          "n": 1046,
-          "rate": 0.8365200764818356,
-          "rnm": 0.16347992351816443
+          "n": 1045,
+          "rate": 0.8363636363636363,
+          "rnm": 0.1636363636363637
         },
         "spread_pts": 7.6
       },
@@ -1770,11 +1770,11 @@
           "rnm": 0.23872679045092837
         },
         "driver": {
-          "sold": 741,
+          "sold": 742,
           "no_sale": 170,
-          "n": 911,
-          "rate": 0.8133918770581778,
-          "rnm": 0.18660812294182216
+          "n": 912,
+          "rate": 0.8135964912280702,
+          "rnm": 0.1864035087719298
         },
         "spread_pts": 5.2
       },
@@ -1813,8 +1813,8 @@
           "nissan-300zx"
         ],
         "skipped": [],
-        "clean": -0.020220810047930415,
-        "mixed": -0.02092265000591531
+        "clean": -0.02058289678235714,
+        "mixed": -0.021348185515511764
       },
       "trophy": {
         "label": "Trophy (basket car_ids, all trans)",
@@ -1842,8 +1842,8 @@
           "porsche-993"
         ],
         "skipped": [],
-        "clean": 0.04645765576357275,
-        "mixed": 0.0451087411717872
+        "clean": 0.04650180703125484,
+        "mixed": 0.045136806782058336
       },
       "modern_exotic": {
         "label": "Modern-exotic",
@@ -1867,7 +1867,7 @@
       }
     },
     "bid_depth": {
-      "n_samples": 64725,
+      "n_samples": 62685,
       "median_n_bids": 6,
       "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
@@ -1976,20 +1976,20 @@
         }
       ],
       "ratio": 1.25,
-      "n_tracked": 178,
-      "n_facets_on_tape": 588,
+      "n_tracked": 176,
+      "n_facets_on_tape": 587,
       "grain": "car_id+transmission+sub_variant",
       "min_90d": 3,
       "min_t12": 5,
       "n_listed": 9
     },
     "manual_share": {
-      "raw_share": 0.6093916755602988,
-      "n_solds": 6559,
-      "n_manual": 3997,
+      "raw_share": 0.6095921796242554,
+      "n_solds": 6547,
+      "n_manual": 3991,
       "n_dual_books": 56,
-      "same_book_pooled": 0.6061894637373022,
-      "same_book_median": 0.6396103896103896,
+      "same_book_pooled": 0.606010411736867,
+      "same_book_median": 0.647450110864745,
       "dual_car_ids": [
         "acura-nsx",
         "alfa-4c",
@@ -2056,22 +2056,22 @@
       "months": 18
     },
     "weekly": {
-      "ns_rate": 0.27692307692307694,
-      "reserve_gap": 0.2571428571428571,
-      "n_resolved": 130,
-      "n_nosale": 36,
-      "n_sold": 94,
+      "ns_rate": 0.2803738317757009,
+      "reserve_gap": 0.27586206896551724,
+      "n_resolved": 107,
+      "n_nosale": 30,
+      "n_sold": 77,
       "days": 7,
       "source": "weekly_read.stall_metrics",
       "prior_ns_rate": 0.25190839694656486,
-      "prior_reserve_gap": 0.3333333333333333
+      "prior_reserve_gap": 0.34375
     },
     "manual_premium": {
-      "manual_median": 54500.0,
+      "manual_median": 54003.0,
       "auto_median": 57000.0,
-      "n_manual": 3547,
-      "n_auto": 2218,
-      "naive_premium": -0.04385964912280704,
+      "n_manual": 3541,
+      "n_auto": 2214,
+      "naive_premium": -0.05257894736842106,
       "naive_label": "mix, not premium",
       "same_book_premium": 0.5058534923063811,
       "same_book_premium_pct": 50.58534923063811,
@@ -2086,49 +2086,49 @@
         "tier": "blue_chip",
         "index_30d": 98,
         "index_30d_real": 97,
-        "prior_90d": 122,
+        "prior_90d": 120,
         "n_now": 21,
-        "n_prior": 75
+        "n_prior": 73
       },
       {
         "tier": "air_cooled",
         "index_30d": 97,
         "index_30d_real": 97,
-        "prior_90d": 109,
+        "prior_90d": 110,
         "n_now": 37,
-        "n_prior": 173
+        "n_prior": 172
       },
       {
         "tier": "driver_exotic",
-        "index_30d": 101,
-        "index_30d_real": 101,
+        "index_30d": 100,
+        "index_30d_real": 99,
         "prior_90d": 114,
-        "n_now": 43,
+        "n_now": 40,
         "n_prior": 188
       },
       {
         "tier": "jdm",
-        "index_30d": 104,
-        "index_30d_real": 102,
+        "index_30d": 101,
+        "index_30d_real": 99,
         "prior_90d": 120,
-        "n_now": 27,
-        "n_prior": 103
+        "n_now": 26,
+        "n_prior": 101
       },
       {
         "tier": "donor_auto",
         "index_30d": 121,
         "index_30d_real": 120,
-        "prior_90d": 111,
+        "prior_90d": 114,
         "n_now": 11,
-        "n_prior": 37
+        "n_prior": 36
       },
       {
         "tier": "modern_value",
         "index_30d": 106,
         "index_30d_real": 102,
         "prior_90d": 112,
-        "n_now": 161,
-        "n_prior": 594
+        "n_now": 157,
+        "n_prior": 589
       },
       {
         "tier": "ech_hack",
@@ -2136,7 +2136,7 @@
         "index_30d_real": 100,
         "prior_90d": 112,
         "n_now": 18,
-        "n_prior": 35
+        "n_prior": 34
       }
     ],
     "price_bands": [
@@ -2145,39 +2145,39 @@
         "label": "under $50k",
         "lo": 0,
         "hi": 50000,
-        "sold": 3138,
-        "no_sale": 797,
-        "n": 3935,
-        "rate": 0.7974587039390089,
+        "sold": 3137,
+        "no_sale": 794,
+        "n": 3931,
+        "rate": 0.7980157720681761,
         "median": 25500.0,
         "median_t12": 25500.0,
-        "n_t12_sold": 3138,
-        "median_prior_t12": 25011.0,
-        "n_prior_sold": 2949,
-        "yoy": 0.019551397385150437,
+        "n_t12_sold": 3137,
+        "median_prior_t12": 25038.5,
+        "n_prior_sold": 2950,
+        "yoy": 0.01843161531241888,
         "median_90d": 26250.0,
-        "n_90d_sold": 798,
+        "n_90d_sold": 786,
         "vs_t12": 0.02941176470588225,
         "k_yoy": {
-          "n_now": 3935,
-          "n_base": 3628,
-          "share_now": 0.48282208588957054,
-          "share_base": 0.5400416790711521,
-          "rate_now": 0.7974587039390089,
-          "rate_base": 0.8125689084895259,
-          "share_chg_pts": -5.7,
-          "rate_chg_pts": -1.5,
+          "n_now": 3931,
+          "n_base": 3623,
+          "share_now": 0.4832800590115564,
+          "share_base": 0.5395383469843633,
+          "rate_now": 0.7980157720681761,
+          "rate_base": 0.8120342257797405,
+          "share_chg_pts": -5.6,
+          "rate_chg_pts": -1.4,
           "thin": false
         },
         "k_90d": {
-          "n_now": 1082,
-          "n_base": 3935,
-          "share_now": 0.46140724946695094,
-          "share_base": 0.48282208588957054,
-          "rate_now": 0.7375231053604436,
-          "rate_base": 0.7974587039390089,
-          "share_chg_pts": -2.1,
-          "rate_chg_pts": -6.0,
+          "n_now": 1066,
+          "n_base": 3931,
+          "share_now": 0.4614718614718615,
+          "share_base": 0.4832800590115564,
+          "rate_now": 0.7373358348968105,
+          "rate_base": 0.7980157720681761,
+          "share_chg_pts": -2.2,
+          "rate_chg_pts": -6.1,
           "thin": false
         }
       },
@@ -2186,39 +2186,39 @@
         "label": "$50\u2013100k",
         "lo": 50000,
         "hi": 100000,
-        "sold": 1522,
+        "sold": 1518,
         "no_sale": 365,
-        "n": 1887,
-        "rate": 0.8065712771595125,
-        "median": 70000.0,
-        "median_t12": 70000.0,
-        "n_t12_sold": 1522,
+        "n": 1883,
+        "rate": 0.8061603823685608,
+        "median": 70375.0,
+        "median_t12": 70375.0,
+        "n_t12_sold": 1518,
         "median_prior_t12": 70500.0,
-        "n_prior_sold": 1336,
-        "yoy": -0.007092198581560294,
-        "median_90d": 69250.5,
-        "n_90d_sold": 398,
-        "vs_t12": -0.010707142857142804,
+        "n_prior_sold": 1337,
+        "yoy": -0.0017730496453900457,
+        "median_90d": 69000.0,
+        "n_90d_sold": 393,
+        "vs_t12": -0.019538188277087087,
         "k_yoy": {
-          "n_now": 1887,
-          "n_base": 1638,
-          "share_now": 0.23153374233128834,
-          "share_base": 0.24382256623995235,
-          "rate_now": 0.8065712771595125,
-          "rate_base": 0.8131868131868132,
+          "n_now": 1883,
+          "n_base": 1637,
+          "share_now": 0.2314974182444062,
+          "share_base": 0.24378257632166792,
+          "rate_now": 0.8061603823685608,
+          "rate_base": 0.8130726939523518,
           "share_chg_pts": -1.2,
           "rate_chg_pts": -0.7,
           "thin": false
         },
         "k_90d": {
-          "n_now": 529,
-          "n_base": 1887,
-          "share_now": 0.2255863539445629,
-          "share_base": 0.23153374233128834,
-          "rate_now": 0.7523629489603024,
-          "rate_base": 0.8065712771595125,
+          "n_now": 522,
+          "n_base": 1883,
+          "share_now": 0.22597402597402597,
+          "share_base": 0.2314974182444062,
+          "rate_now": 0.7528735632183908,
+          "rate_base": 0.8061603823685608,
           "share_chg_pts": -0.6,
-          "rate_chg_pts": -5.4,
+          "rate_chg_pts": -5.3,
           "thin": false
         }
       },
@@ -2227,39 +2227,39 @@
         "label": "$100\u2013250k",
         "lo": 100000,
         "hi": 250000,
-        "sold": 1396,
-        "no_sale": 308,
-        "n": 1704,
-        "rate": 0.8192488262910798,
+        "sold": 1389,
+        "no_sale": 307,
+        "n": 1696,
+        "rate": 0.8189858490566038,
         "median": 145000.0,
         "median_t12": 145000.0,
-        "n_t12_sold": 1396,
-        "median_prior_t12": 136000.0,
-        "n_prior_sold": 943,
-        "yoy": 0.06617647058823528,
+        "n_t12_sold": 1389,
+        "median_prior_t12": 136748.5,
+        "n_prior_sold": 940,
+        "yoy": 0.06034069843544909,
         "median_90d": 147000.0,
-        "n_90d_sold": 381,
+        "n_90d_sold": 375,
         "vs_t12": 0.01379310344827589,
         "k_yoy": {
-          "n_now": 1704,
-          "n_base": 1182,
-          "share_now": 0.209079754601227,
-          "share_base": 0.17594522179220007,
-          "rate_now": 0.8192488262910798,
-          "rate_base": 0.7918781725888325,
-          "share_chg_pts": 3.3,
+          "n_now": 1696,
+          "n_base": 1186,
+          "share_now": 0.20850749938529628,
+          "share_base": 0.17661950856291883,
+          "rate_now": 0.8189858490566038,
+          "rate_base": 0.7917369308600337,
+          "share_chg_pts": 3.2,
           "rate_chg_pts": 2.7,
           "thin": false
         },
         "k_90d": {
-          "n_now": 512,
-          "n_base": 1704,
-          "share_now": 0.2183368869936034,
-          "share_base": 0.209079754601227,
-          "rate_now": 0.744140625,
-          "rate_base": 0.8192488262910798,
-          "share_chg_pts": 0.9,
-          "rate_chg_pts": -7.5,
+          "n_now": 505,
+          "n_base": 1696,
+          "share_now": 0.21861471861471862,
+          "share_base": 0.20850749938529628,
+          "rate_now": 0.7425742574257426,
+          "rate_base": 0.8189858490566038,
+          "share_chg_pts": 1.0,
+          "rate_chg_pts": -7.6,
           "thin": false
         }
       },
@@ -2276,31 +2276,31 @@
         "median_t12": 365000.0,
         "n_t12_sold": 503,
         "median_prior_t12": 353000.0,
-        "n_prior_sold": 216,
+        "n_prior_sold": 215,
         "yoy": 0.03399433427762033,
         "median_90d": 375000.0,
-        "n_90d_sold": 153,
+        "n_90d_sold": 151,
         "vs_t12": 0.027397260273972712,
         "k_yoy": {
           "n_now": 624,
-          "n_base": 270,
-          "share_now": 0.07656441717791411,
-          "share_base": 0.04019053289669545,
+          "n_base": 269,
+          "share_now": 0.07671502335874109,
+          "share_base": 0.04005956813104989,
           "rate_now": 0.8060897435897436,
-          "rate_base": 0.8,
-          "share_chg_pts": 3.6,
-          "rate_chg_pts": 0.6,
+          "rate_base": 0.7992565055762082,
+          "share_chg_pts": 3.7,
+          "rate_chg_pts": 0.7,
           "thin": false
         },
         "k_90d": {
-          "n_now": 222,
+          "n_now": 217,
           "n_base": 624,
-          "share_now": 0.09466950959488273,
-          "share_base": 0.07656441717791411,
-          "rate_now": 0.6891891891891891,
+          "share_now": 0.09393939393939393,
+          "share_base": 0.07671502335874109,
+          "rate_now": 0.695852534562212,
           "rate_base": 0.8060897435897436,
-          "share_chg_pts": 1.8,
-          "rate_chg_pts": -11.7,
+          "share_chg_pts": 1.7,
+          "rate_chg_pts": -11.0,
           "thin": false
         }
       }
@@ -2327,9 +2327,9 @@
         "somo"
       ],
       "min_band_n": 8,
-      "n_t12": 8150,
-      "n_prior_t12": 6718,
-      "n_90d": 2345
+      "n_t12": 8134,
+      "n_prior_t12": 6715,
+      "n_90d": 2310
     },
     "price_bands_note": "This universe is enthusiast cars on ingested tape, not Hagerty's ~$26k median market. K-shape = each price band's share of resolved lots and its sell-through, T12m vs prior T12m and 90d vs T12m, on a constant-source panel (only houses with resolved lots in both windows). Within-band median YoY is kept as context, not the instrument: fixed bands pin it near zero by construction.",
     "floors": {
@@ -4008,6 +4008,19 @@
         "source": "ingested-tape",
         "extra": {
           "n_samples": 64725,
+          "median_n_bids": 6,
+          "median_n_bidders": 5,
+          "source": "lot_stats (endgame snapshots)"
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 5.0,
+        "n": 62685,
+        "unit": "count",
+        "source": "ingested-tape",
+        "extra": {
+          "n_samples": 62685,
           "median_n_bids": 6,
           "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
@@ -5782,6 +5795,14 @@
         "unit": "count",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 9.0,
+        "n": 176,
+        "unit": "count",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.driver_rnm_t12": [
@@ -7226,6 +7247,20 @@
           "rate": 0.8365200764818356,
           "rnm": 0.16347992351816443
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.1636363636363637,
+        "n": 1045,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "sold": 874,
+          "no_sale": 171,
+          "n": 1045,
+          "rate": 0.8363636363636363,
+          "rnm": 0.1636363636363637
+        }
       }
     ],
     "tape.flipper_share": [
@@ -8047,6 +8082,14 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 0.07637405100695549,
+        "n": 43994,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 0.07637405100695549,
         "n": 43994,
         "unit": "fraction",
@@ -9967,6 +10010,24 @@
           "rate_chg_pts": -7.5,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 1.0,
+        "n": 505,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 505,
+          "n_base": 1696,
+          "share_now": 0.21861471861471862,
+          "share_base": 0.20850749938529628,
+          "rate_now": 0.7425742574257426,
+          "rate_base": 0.8189858490566038,
+          "share_chg_pts": 1.0,
+          "rate_chg_pts": -7.6,
+          "thin": false
+        }
       }
     ],
     "tape.k_share_100_250k_yoy_pts": [
@@ -11879,6 +11940,24 @@
           "rate_now": 0.8192488262910798,
           "rate_base": 0.7918781725888325,
           "share_chg_pts": 3.3,
+          "rate_chg_pts": 2.7,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 3.2,
+        "n": 1696,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 1696,
+          "n_base": 1186,
+          "share_now": 0.20850749938529628,
+          "share_base": 0.17661950856291883,
+          "rate_now": 0.8189858490566038,
+          "rate_base": 0.7917369308600337,
+          "share_chg_pts": 3.2,
           "rate_chg_pts": 2.7,
           "thin": false
         }
@@ -13797,6 +13876,24 @@
           "rate_chg_pts": -5.4,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.6,
+        "n": 522,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 522,
+          "n_base": 1883,
+          "share_now": 0.22597402597402597,
+          "share_base": 0.2314974182444062,
+          "rate_now": 0.7528735632183908,
+          "rate_base": 0.8061603823685608,
+          "share_chg_pts": -0.6,
+          "rate_chg_pts": -5.3,
+          "thin": false
+        }
       }
     ],
     "tape.k_share_50_100k_yoy_pts": [
@@ -15708,6 +15805,24 @@
           "share_base": 0.24382256623995235,
           "rate_now": 0.8065712771595125,
           "rate_base": 0.8131868131868132,
+          "share_chg_pts": -1.2,
+          "rate_chg_pts": -0.7,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -1.2,
+        "n": 1883,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 1883,
+          "n_base": 1637,
+          "share_now": 0.2314974182444062,
+          "share_base": 0.24378257632166792,
+          "rate_now": 0.8061603823685608,
+          "rate_base": 0.8130726939523518,
           "share_chg_pts": -1.2,
           "rate_chg_pts": -0.7,
           "thin": false
@@ -17627,6 +17742,24 @@
           "rate_chg_pts": -11.7,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 1.7,
+        "n": 217,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 217,
+          "n_base": 624,
+          "share_now": 0.09393939393939393,
+          "share_base": 0.07671502335874109,
+          "rate_now": 0.695852534562212,
+          "rate_base": 0.8060897435897436,
+          "share_chg_pts": 1.7,
+          "rate_chg_pts": -11.0,
+          "thin": false
+        }
       }
     ],
     "tape.k_share_gt_250k_yoy_pts": [
@@ -19540,6 +19673,24 @@
           "rate_base": 0.8,
           "share_chg_pts": 3.6,
           "rate_chg_pts": 0.6,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 3.7,
+        "n": 624,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 624,
+          "n_base": 269,
+          "share_now": 0.07671502335874109,
+          "share_base": 0.04005956813104989,
+          "rate_now": 0.8060897435897436,
+          "rate_base": 0.7992565055762082,
+          "share_chg_pts": 3.7,
+          "rate_chg_pts": 0.7,
           "thin": false
         }
       }
@@ -21457,6 +21608,24 @@
           "rate_chg_pts": -6.0,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -2.2,
+        "n": 1066,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 1066,
+          "n_base": 3931,
+          "share_now": 0.4614718614718615,
+          "share_base": 0.4832800590115564,
+          "rate_now": 0.7373358348968105,
+          "rate_base": 0.7980157720681761,
+          "share_chg_pts": -2.2,
+          "rate_chg_pts": -6.1,
+          "thin": false
+        }
       }
     ],
     "tape.k_share_lt_50k_yoy_pts": [
@@ -23370,6 +23539,24 @@
           "rate_base": 0.8125689084895259,
           "share_chg_pts": -5.7,
           "rate_chg_pts": -1.5,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -5.6,
+        "n": 3931,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 3931,
+          "n_base": 3623,
+          "share_now": 0.4832800590115564,
+          "share_base": 0.5395383469843633,
+          "rate_now": 0.7980157720681761,
+          "rate_base": 0.8120342257797405,
+          "share_chg_pts": -5.6,
+          "rate_chg_pts": -1.4,
           "thin": false
         }
       }
@@ -25287,6 +25474,24 @@
           "rate_chg_pts": -7.5,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -7.6,
+        "n": 505,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 505,
+          "n_base": 1696,
+          "share_now": 0.21861471861471862,
+          "share_base": 0.20850749938529628,
+          "rate_now": 0.7425742574257426,
+          "rate_base": 0.8189858490566038,
+          "share_chg_pts": 1.0,
+          "rate_chg_pts": -7.6,
+          "thin": false
+        }
       }
     ],
     "tape.k_st_100_250k_yoy_pts": [
@@ -27199,6 +27404,24 @@
           "rate_now": 0.8192488262910798,
           "rate_base": 0.7918781725888325,
           "share_chg_pts": 3.3,
+          "rate_chg_pts": 2.7,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 2.7,
+        "n": 1696,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 1696,
+          "n_base": 1186,
+          "share_now": 0.20850749938529628,
+          "share_base": 0.17661950856291883,
+          "rate_now": 0.8189858490566038,
+          "rate_base": 0.7917369308600337,
+          "share_chg_pts": 3.2,
           "rate_chg_pts": 2.7,
           "thin": false
         }
@@ -29117,6 +29340,24 @@
           "rate_chg_pts": -5.4,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -5.3,
+        "n": 522,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 522,
+          "n_base": 1883,
+          "share_now": 0.22597402597402597,
+          "share_base": 0.2314974182444062,
+          "rate_now": 0.7528735632183908,
+          "rate_base": 0.8061603823685608,
+          "share_chg_pts": -0.6,
+          "rate_chg_pts": -5.3,
+          "thin": false
+        }
       }
     ],
     "tape.k_st_50_100k_yoy_pts": [
@@ -31028,6 +31269,24 @@
           "share_base": 0.24382256623995235,
           "rate_now": 0.8065712771595125,
           "rate_base": 0.8131868131868132,
+          "share_chg_pts": -1.2,
+          "rate_chg_pts": -0.7,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.7,
+        "n": 1883,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 1883,
+          "n_base": 1637,
+          "share_now": 0.2314974182444062,
+          "share_base": 0.24378257632166792,
+          "rate_now": 0.8061603823685608,
+          "rate_base": 0.8130726939523518,
           "share_chg_pts": -1.2,
           "rate_chg_pts": -0.7,
           "thin": false
@@ -32947,6 +33206,24 @@
           "rate_chg_pts": -11.7,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -11.0,
+        "n": 217,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 217,
+          "n_base": 624,
+          "share_now": 0.09393939393939393,
+          "share_base": 0.07671502335874109,
+          "rate_now": 0.695852534562212,
+          "rate_base": 0.8060897435897436,
+          "share_chg_pts": 1.7,
+          "rate_chg_pts": -11.0,
+          "thin": false
+        }
       }
     ],
     "tape.k_st_gt_250k_yoy_pts": [
@@ -34860,6 +35137,24 @@
           "rate_base": 0.8,
           "share_chg_pts": 3.6,
           "rate_chg_pts": 0.6,
+          "thin": false
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.7,
+        "n": 624,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 624,
+          "n_base": 269,
+          "share_now": 0.07671502335874109,
+          "share_base": 0.04005956813104989,
+          "rate_now": 0.8060897435897436,
+          "rate_base": 0.7992565055762082,
+          "share_chg_pts": 3.7,
+          "rate_chg_pts": 0.7,
           "thin": false
         }
       }
@@ -36777,6 +37072,24 @@
           "rate_chg_pts": -6.0,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -6.1,
+        "n": 1066,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 1066,
+          "n_base": 3931,
+          "share_now": 0.4614718614718615,
+          "share_base": 0.4832800590115564,
+          "rate_now": 0.7373358348968105,
+          "rate_base": 0.7980157720681761,
+          "share_chg_pts": -2.2,
+          "rate_chg_pts": -6.1,
+          "thin": false
+        }
       }
     ],
     "tape.k_st_lt_50k_yoy_pts": [
@@ -38692,6 +39005,24 @@
           "rate_chg_pts": -1.5,
           "thin": false
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -1.4,
+        "n": 3931,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "n_now": 3931,
+          "n_base": 3623,
+          "share_now": 0.4832800590115564,
+          "share_base": 0.5395383469843633,
+          "rate_now": 0.7980157720681761,
+          "rate_base": 0.8120342257797405,
+          "share_chg_pts": -5.6,
+          "rate_chg_pts": -1.4,
+          "thin": false
+        }
       }
     ],
     "tape.manual_premium_naive": [
@@ -39518,6 +39849,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.05257894736842106,
+        "n": 3541,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.manual_premium_samebook_pct": [
@@ -40339,6 +40678,14 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 50.58534923063811,
+        "n": 32,
+        "unit": "percent",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 50.58534923063811,
         "n": 32,
         "unit": "percent",
@@ -41170,6 +41517,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.6095921796242554,
+        "n": 6547,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.manual_share_samebook": [
@@ -41992,6 +42347,14 @@
       {
         "as_of": "2026-12-16",
         "value": 0.6061894637373022,
+        "n": 56,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.606010411736867,
         "n": 56,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -43766,6 +44129,14 @@
         "unit": "usd",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 145000.0,
+        "n": 1389,
+        "unit": "usd",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.med_band_100_250k_90d_vs_t12": [
@@ -45533,6 +45904,14 @@
         "as_of": "2026-12-16",
         "value": 0.01379310344827589,
         "n": 381,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.01379310344827589,
+        "n": 375,
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
@@ -47306,6 +47685,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.06034069843544909,
+        "n": 1389,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.med_band_50_100k": [
@@ -49073,6 +49460,14 @@
         "as_of": "2026-12-16",
         "value": 70000.0,
         "n": 1522,
+        "unit": "usd",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 70375.0,
+        "n": 1518,
         "unit": "usd",
         "source": "ingested-tape",
         "extra": null
@@ -50846,6 +51241,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.019538188277087087,
+        "n": 393,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.med_band_50_100k_yoy": [
@@ -52616,6 +53019,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.0017730496453900457,
+        "n": 1518,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.med_band_gt_250k": [
@@ -54381,6 +54792,14 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 365000.0,
+        "n": 503,
+        "unit": "usd",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 365000.0,
         "n": 503,
         "unit": "usd",
@@ -56156,6 +56575,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.027397260273972712,
+        "n": 151,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.med_band_gt_250k_yoy": [
@@ -57921,6 +58348,14 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 0.03399433427762033,
+        "n": 503,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 0.03399433427762033,
         "n": 503,
         "unit": "fraction",
@@ -59696,6 +60131,14 @@
         "unit": "usd",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 25500.0,
+        "n": 3137,
+        "unit": "usd",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.med_band_lt_50k_90d_vs_t12": [
@@ -61463,6 +61906,14 @@
         "as_of": "2026-12-16",
         "value": 0.02941176470588225,
         "n": 798,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.02941176470588225,
+        "n": 786,
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
@@ -63236,6 +63687,14 @@
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.01843161531241888,
+        "n": 3137,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
       }
     ],
     "tape.rcagr_air_cooled_clean": [
@@ -64886,6 +65345,22 @@
           ],
           "skipped": []
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.04650180703125484,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "car_ids": [
+            "porsche-911sc",
+            "porsche-32-carrera",
+            "porsche-964",
+            "porsche-993"
+          ],
+          "skipped": []
+        }
       }
     ],
     "tape.rcagr_air_cooled_mixed": [
@@ -65708,6 +66183,14 @@
       {
         "as_of": "2026-12-16",
         "value": 0.0451087411717872,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.045136806782058336,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -68186,6 +68669,30 @@
           ],
           "skipped": []
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.026156707267186885,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "car_ids": [
+            "ferrari-458",
+            "ferrari-599",
+            "ferrari-f430",
+            "lamborghini-gallardo",
+            "audi-r8",
+            "porsche-991-gt3",
+            "mclaren-12c",
+            "lamborghini-murcielago",
+            "ford-gt",
+            "lamborghini-huracan",
+            "lamborghini-aventador",
+            "mclaren-720s"
+          ],
+          "skipped": []
+        }
       }
     ],
     "tape.rcagr_modern_exotic_mixed": [
@@ -69007,6 +69514,14 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 0.022149996638651803,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 0.022149996638651803,
         "n": null,
         "unit": "fraction",
@@ -71177,6 +71692,27 @@
           ],
           "skipped": []
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.0543744614459587,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "car_ids": [
+            "ferrari-355",
+            "ferrari-550",
+            "ferrari-599",
+            "ferrari-testarossa",
+            "ferrari-458",
+            "ferrari-360",
+            "ferrari-f430",
+            "porsche-996-gt3",
+            "porsche-991-gt3"
+          ],
+          "skipped": []
+        }
       }
     ],
     "tape.rcagr_trophy_mixed": [
@@ -71998,6 +72534,14 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 0.05366613623223082,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 0.05366613623223082,
         "n": null,
         "unit": "fraction",
@@ -75095,6 +75639,36 @@
           ],
           "skipped": []
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.02058289678235714,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "car_ids": [
+            "honda-s2000",
+            "honda-s2000-ap1",
+            "bmw-e46-m3",
+            "bmw-e39-m5",
+            "porsche-996-turbo",
+            "porsche-996-gt3",
+            "porsche-986-boxster",
+            "acura-nsx",
+            "mazda-rx7-fd",
+            "nissan-skyline-gtr",
+            "toyota-supra-mk4",
+            "ferrari-360",
+            "ferrari-355",
+            "dodge-viper",
+            "chevrolet-c5-corvette",
+            "maserati-4200",
+            "bmw-m-coupe",
+            "nissan-300zx"
+          ],
+          "skipped": []
+        }
       }
     ],
     "tape.rcagr_y2k_analog_mixed": [
@@ -75917,6 +76491,14 @@
       {
         "as_of": "2026-12-16",
         "value": -0.02092265000591531,
+        "n": null,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": -0.021348185515511764,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -83328,6 +83910,54 @@
             "thin": false
           }
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.8189858490566038,
+        "n": 1696,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "key": "100_250k",
+          "label": "$100\u2013250k",
+          "lo": 100000,
+          "hi": 250000,
+          "sold": 1389,
+          "no_sale": 307,
+          "n": 1696,
+          "rate": 0.8189858490566038,
+          "median": 145000.0,
+          "median_t12": 145000.0,
+          "n_t12_sold": 1389,
+          "median_prior_t12": 136748.5,
+          "n_prior_sold": 940,
+          "yoy": 0.06034069843544909,
+          "median_90d": 147000.0,
+          "n_90d_sold": 375,
+          "vs_t12": 0.01379310344827589,
+          "k_yoy": {
+            "n_now": 1696,
+            "n_base": 1186,
+            "share_now": 0.20850749938529628,
+            "share_base": 0.17661950856291883,
+            "rate_now": 0.8189858490566038,
+            "rate_base": 0.7917369308600337,
+            "share_chg_pts": 3.2,
+            "rate_chg_pts": 2.7,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 505,
+            "n_base": 1696,
+            "share_now": 0.21861471861471862,
+            "share_base": 0.20850749938529628,
+            "rate_now": 0.7425742574257426,
+            "rate_base": 0.8189858490566038,
+            "share_chg_pts": 1.0,
+            "rate_chg_pts": -7.6,
+            "thin": false
+          }
+        }
       }
     ],
     "tape.st_band_50_100k": [
@@ -90732,6 +91362,54 @@
             "rate_base": 0.8065712771595125,
             "share_chg_pts": -0.6,
             "rate_chg_pts": -5.4,
+            "thin": false
+          }
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.8061603823685608,
+        "n": 1883,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "key": "50_100k",
+          "label": "$50\u2013100k",
+          "lo": 50000,
+          "hi": 100000,
+          "sold": 1518,
+          "no_sale": 365,
+          "n": 1883,
+          "rate": 0.8061603823685608,
+          "median": 70375.0,
+          "median_t12": 70375.0,
+          "n_t12_sold": 1518,
+          "median_prior_t12": 70500.0,
+          "n_prior_sold": 1337,
+          "yoy": -0.0017730496453900457,
+          "median_90d": 69000.0,
+          "n_90d_sold": 393,
+          "vs_t12": -0.019538188277087087,
+          "k_yoy": {
+            "n_now": 1883,
+            "n_base": 1637,
+            "share_now": 0.2314974182444062,
+            "share_base": 0.24378257632166792,
+            "rate_now": 0.8061603823685608,
+            "rate_base": 0.8130726939523518,
+            "share_chg_pts": -1.2,
+            "rate_chg_pts": -0.7,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 522,
+            "n_base": 1883,
+            "share_now": 0.22597402597402597,
+            "share_base": 0.2314974182444062,
+            "rate_now": 0.7528735632183908,
+            "rate_base": 0.8061603823685608,
+            "share_chg_pts": -0.6,
+            "rate_chg_pts": -5.3,
             "thin": false
           }
         }
@@ -98142,6 +98820,54 @@
             "thin": false
           }
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.8060897435897436,
+        "n": 624,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "key": "gt_250k",
+          "label": "over $250k",
+          "lo": 250000,
+          "hi": null,
+          "sold": 503,
+          "no_sale": 121,
+          "n": 624,
+          "rate": 0.8060897435897436,
+          "median": 365000.0,
+          "median_t12": 365000.0,
+          "n_t12_sold": 503,
+          "median_prior_t12": 353000.0,
+          "n_prior_sold": 215,
+          "yoy": 0.03399433427762033,
+          "median_90d": 375000.0,
+          "n_90d_sold": 151,
+          "vs_t12": 0.027397260273972712,
+          "k_yoy": {
+            "n_now": 624,
+            "n_base": 269,
+            "share_now": 0.07671502335874109,
+            "share_base": 0.04005956813104989,
+            "rate_now": 0.8060897435897436,
+            "rate_base": 0.7992565055762082,
+            "share_chg_pts": 3.7,
+            "rate_chg_pts": 0.7,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 217,
+            "n_base": 624,
+            "share_now": 0.09393939393939393,
+            "share_base": 0.07671502335874109,
+            "rate_now": 0.695852534562212,
+            "rate_base": 0.8060897435897436,
+            "share_chg_pts": 1.7,
+            "rate_chg_pts": -11.0,
+            "thin": false
+          }
+        }
       }
     ],
     "tape.st_band_lt_50k": [
@@ -105549,6 +106275,54 @@
             "thin": false
           }
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.7980157720681761,
+        "n": 3931,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "key": "lt_50k",
+          "label": "under $50k",
+          "lo": 0,
+          "hi": 50000,
+          "sold": 3137,
+          "no_sale": 794,
+          "n": 3931,
+          "rate": 0.7980157720681761,
+          "median": 25500.0,
+          "median_t12": 25500.0,
+          "n_t12_sold": 3137,
+          "median_prior_t12": 25038.5,
+          "n_prior_sold": 2950,
+          "yoy": 0.01843161531241888,
+          "median_90d": 26250.0,
+          "n_90d_sold": 786,
+          "vs_t12": 0.02941176470588225,
+          "k_yoy": {
+            "n_now": 3931,
+            "n_base": 3623,
+            "share_now": 0.4832800590115564,
+            "share_base": 0.5395383469843633,
+            "rate_now": 0.7980157720681761,
+            "rate_base": 0.8120342257797405,
+            "share_chg_pts": -5.6,
+            "rate_chg_pts": -1.4,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 1066,
+            "n_base": 3931,
+            "share_now": 0.4614718614718615,
+            "share_base": 0.4832800590115564,
+            "rate_now": 0.7373358348968105,
+            "rate_base": 0.7980157720681761,
+            "share_chg_pts": -2.2,
+            "rate_chg_pts": -6.1,
+            "thin": false
+          }
+        }
       }
     ],
     "tape.st_month": [
@@ -108403,6 +109177,19 @@
           "no_sale": 200,
           "n": 685,
           "rate": 0.708029197080292
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.7106060606060606,
+        "n": 660,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "sold": 469,
+          "no_sale": 191,
+          "n": 660,
+          "rate": 0.7106060606060606
         }
       }
     ],
@@ -111657,6 +112444,19 @@
           "n": 8215,
           "rate": 0.801095556908095
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.801195267715575,
+        "n": 8199,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "sold": 6569,
+          "no_sale": 1630,
+          "n": 8199,
+          "rate": 0.801195267715575
+        }
       }
     ],
     "tape.tier_air_cooled_30d": [
@@ -114696,6 +115496,21 @@
           "prior_90d": 109,
           "n_now": 37,
           "n_prior": 173
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 97.0,
+        "n": 37,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "air_cooled",
+          "index_30d": 97,
+          "index_30d_real": 97,
+          "prior_90d": 110,
+          "n_now": 37,
+          "n_prior": 172
         }
       }
     ],
@@ -117737,6 +118552,21 @@
           "n_now": 21,
           "n_prior": 75
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 98.0,
+        "n": 21,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "blue_chip",
+          "index_30d": 98,
+          "index_30d_real": 97,
+          "prior_90d": 120,
+          "n_now": 21,
+          "n_prior": 73
+        }
       }
     ],
     "tape.tier_donor_auto_30d": [
@@ -120777,6 +121607,21 @@
           "n_now": 11,
           "n_prior": 37
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 121.0,
+        "n": 11,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "donor_auto",
+          "index_30d": 121,
+          "index_30d_real": 120,
+          "prior_90d": 114,
+          "n_now": 11,
+          "n_prior": 36
+        }
       }
     ],
     "tape.tier_driver_exotic_30d": [
@@ -123815,6 +124660,21 @@
           "index_30d_real": 101,
           "prior_90d": 114,
           "n_now": 43,
+          "n_prior": 188
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 100.0,
+        "n": 40,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "driver_exotic",
+          "index_30d": 100,
+          "index_30d_real": 99,
+          "prior_90d": 114,
+          "n_now": 40,
           "n_prior": 188
         }
       }
@@ -126857,6 +127717,21 @@
           "n_now": 18,
           "n_prior": 35
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 102.0,
+        "n": 18,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "ech_hack",
+          "index_30d": 102,
+          "index_30d_real": 100,
+          "prior_90d": 112,
+          "n_now": 18,
+          "n_prior": 34
+        }
       }
     ],
     "tape.tier_jdm_30d": [
@@ -129896,6 +130771,21 @@
           "prior_90d": 120,
           "n_now": 27,
           "n_prior": 103
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 101.0,
+        "n": 26,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "jdm",
+          "index_30d": 101,
+          "index_30d_real": 99,
+          "prior_90d": 120,
+          "n_now": 26,
+          "n_prior": 101
         }
       }
     ],
@@ -132937,6 +133827,21 @@
           "n_now": 161,
           "n_prior": 594
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 106.0,
+        "n": 157,
+        "unit": "index",
+        "source": "ingested-tape",
+        "extra": {
+          "tier": "modern_value",
+          "index_30d": 106,
+          "index_30d_real": 102,
+          "prior_90d": 112,
+          "n_now": 157,
+          "n_prior": 589
+        }
       }
     ],
     "tape.trophy_driver_spread_pts": [
@@ -133962,6 +134867,16 @@
       },
       {
         "as_of": "2026-12-16",
+        "value": 7.6,
+        "n": null,
+        "unit": "points",
+        "source": "ingested-tape",
+        "extra": {
+          "vs_prior": 2.4
+        }
+      },
+      {
+        "as_of": "2026-12-17",
         "value": 7.6,
         "n": null,
         "unit": "points",
@@ -135413,6 +136328,20 @@
           "rate": 0.7609841827768014,
           "rnm": 0.23901581722319865
         }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.23985890652557318,
+        "n": 567,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "sold": 431,
+          "no_sale": 136,
+          "n": 567,
+          "rate": 0.7601410934744268,
+          "rnm": 0.23985890652557318
+        }
       }
     ],
     "tape.weekly_reserve_gap": [
@@ -136236,6 +137165,14 @@
         "as_of": "2026-12-16",
         "value": 0.2571428571428571,
         "n": 130,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": null
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.27586206896551724,
+        "n": 107,
         "unit": "fraction",
         "source": "ingested-tape",
         "extra": null
@@ -138094,6 +139031,24 @@
           "source": "weekly_read.stall_metrics",
           "prior_ns_rate": 0.25190839694656486,
           "prior_reserve_gap": 0.3333333333333333
+        }
+      },
+      {
+        "as_of": "2026-12-17",
+        "value": 0.2803738317757009,
+        "n": 107,
+        "unit": "fraction",
+        "source": "ingested-tape",
+        "extra": {
+          "ns_rate": 0.2803738317757009,
+          "reserve_gap": 0.27586206896551724,
+          "n_resolved": 107,
+          "n_nosale": 30,
+          "n_sold": 77,
+          "days": 7,
+          "source": "weekly_read.stall_metrics",
+          "prior_ns_rate": 0.25190839694656486,
+          "prior_reserve_gap": 0.34375
         }
       }
     ]
