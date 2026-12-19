@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T08:05:49.378471-06:00",
+ "generated_at": "2026-12-19T08:07:40.175306-06:00",
  "last_activity": "2026-12-19",
  "tickets": [
   {
@@ -87,7 +87,7 @@
    "title": "23k-Mile 2001 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-125/",
    "bid": 64000,
-   "time_left": "2d 6h",
+   "time_left": "2d 5h",
    "close_at": "2026-12-21T14:06:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
@@ -97,9 +97,9 @@
    "title": "23k-Mile 2001 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/de/listing/2001-ferrari-360-spider-125/",
    "bid": 64000,
-   "time_left": "2d 6h",
+   "time_left": "2d 5h",
    "close_at": "2026-12-21T14:06:00-06:00",
-   "status": "ticketed (awaiting lock)",
+   "status": "LOCKED",
    "ticketed_at": "2026-12-19",
    "ended_at": null
   },
