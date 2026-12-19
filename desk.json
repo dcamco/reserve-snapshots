@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T08:07:40.175306-06:00",
+ "generated_at": "2026-12-19T08:10:23.853689-06:00",
  "last_activity": "2026-12-19",
  "tickets": [
   {
@@ -179,7 +179,7 @@
    "bid": 181000,
    "time_left": "3d 4h",
    "close_at": "2026-12-22T12:40:00-06:00",
-   "status": "ticketed (awaiting lock)",
+   "status": "LOCKED",
    "ticketed_at": "2026-12-19",
    "ended_at": null
   },
