@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T19:53:01.573343-06:00",
- "bid_at": 1797731545.230576,
+ "generated_at": "2026-12-19T20:51:04.790480-06:00",
+ "bid_at": 1797735022.7296388,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -23,7 +23,7 @@
   {
    "title": "Original-Owner 2006 Porsche 911 Carrera Cabriolet 6-Speed",
    "url": "https://bringatrailer.com/listing/2006-porsche-911-carrera-cabriolet-77/",
-   "bid": 21911,
+   "bid": 25555,
    "end": 1797789660,
    "no_reserve": false,
    "watchers": null,
@@ -38,7 +38,7 @@
   {
    "title": "2002 Toyota Land Cruiser UZJ100",
    "url": "https://bringatrailer.com/listing/2002-toyota-land-cruiser-72/",
-   "bid": 4200,
+   "bid": 5000,
    "end": 1797789720,
    "no_reserve": false,
    "watchers": null,
@@ -83,7 +83,7 @@
   {
    "title": "1939 Matchless Model X Sports Tourist",
    "url": "https://bringatrailer.com/listing/1939-matchless-model-39-x-sports-twin/",
-   "bid": 27000,
+   "bid": 27500,
    "end": 1797789900,
    "no_reserve": false,
    "watchers": null,
@@ -173,7 +173,7 @@
   {
    "title": "2015 Porsche Cayenne Diesel",
    "url": "https://bringatrailer.com/listing/2015-porsche-cayenne-diesel-199/",
-   "bid": 5000,
+   "bid": 5100,
    "end": 1797790260,
    "no_reserve": false,
    "watchers": null,
@@ -218,7 +218,7 @@
   {
    "title": "2007 Audi A6 Avant 3.2 Quattro",
    "url": "https://bringatrailer.com/listing/2007-audi-a6-5/",
-   "bid": 6000,
+   "bid": 6100,
    "end": 1797790440,
    "no_reserve": true,
    "watchers": null,
@@ -233,7 +233,7 @@
   {
    "title": "4,200-Mile 2017 Jeep Wrangler Sport 6-Speed",
    "url": "https://bringatrailer.com/listing/2017-jeep-wrangler-75/",
-   "bid": 11750,
+   "bid": 12000,
    "end": 1797790500,
    "no_reserve": true,
    "watchers": null,
@@ -293,7 +293,7 @@
   {
    "title": "1974 Ducati 350 Mark 3",
    "url": "https://bringatrailer.com/listing/1974-ducati-350/",
-   "bid": 2400,
+   "bid": 2500,
    "end": 1797790740,
    "no_reserve": true,
    "watchers": null,
@@ -338,7 +338,7 @@
   {
    "title": "415-Powered 1969 Chevrolet Camaro Coupe",
    "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-670/",
-   "bid": 36750,
+   "bid": 37500,
    "end": 1797790920,
    "no_reserve": false,
    "watchers": null,
@@ -368,7 +368,7 @@
   {
    "title": "One-Owner, 14k-Mile 2008 Dodge Challenger SRT8 First Edition",
    "url": "https://bringatrailer.com/listing/2008-dodge-challenger-srt8-65/",
-   "bid": 14750,
+   "bid": 16000,
    "end": 1797791040,
    "no_reserve": false,
    "watchers": null,
@@ -413,7 +413,7 @@
   {
    "title": "1974 Mercedes-Benz 450SLC",
    "url": "https://bringatrailer.com/listing/1974-mercedes-benz-450slc-11/",
-   "bid": 2500,
+   "bid": 2600,
    "end": 1797791220,
    "no_reserve": true,
    "watchers": null,
@@ -431,52 +431,14 @@
    "bid": 10500,
    "end": 1797791280,
    "no_reserve": true,
-   "watchers": 562,
+   "watchers": null,
    "ref": 17500,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 60,
    "tracked": true,
    "car_id": "bmw-e46-m3",
-   "detail": {
-    "miles": 82000,
-    "gearbox": "smg",
-    "vin": "WBSBL93423JR24496",
-    "n_comps": 29,
-    "p_sold": 0.8,
-    "comps_est": 16780,
-    "ai_est": 17500,
-    "why": "SMG 82k with disclosed 2024 accident + 2025 damage, no big three; caps near segment bottom",
-    "pros": [
-     "Carbon Black/Cinnamon combo attractive; verified by known same-spec owner.",
-     "Original SMG praised for rev-matched downshifts by M3 owners.",
-     "82k miles reasonable baseline; not high-mileage distress territory."
-    ],
-    "cons": [
-     "Carfax damage unresolved; hood damage pre-existing but causation unconfirmed.",
-     "Big three maintenance deferred; estimated $3-6k cost risk.",
-     "Tires: ages mixed 2014-2016; oldest approaching replacement threshold.",
-     "Quick flip; short 3-week ownership suggests undisclosed mechanical concern."
-    ],
-    "warnings": [
-     "The listing mentions past damage, and the estimate was cut for it.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 5204,
-    "n_bids": 2,
-    "n_bidders": 2,
-    "bids": [
-     [
-      1797194656,
-      5
-     ],
-     [
-      1797195696,
-      10500
-     ]
-    ]
-   }
+   "detail": null
   },
   {
    "title": "1972 Honda CT70 Trail",
@@ -529,72 +491,14 @@
    "bid": 32000,
    "end": 1797791520,
    "no_reserve": false,
-   "watchers": 852,
+   "watchers": null,
    "ref": 49000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 65,
    "tracked": true,
    "car_id": "bmw-e39-m5",
-   "detail": {
-    "miles": 63000,
-    "gearbox": "manual",
-    "vin": "WBSDE93441BZ99484",
-    "n_comps": 126,
-    "p_sold": 0.9,
-    "comps_est": 45901,
-    "ai_est": 49000,
-    "why": "Low-mile black manual E39 with records; mileage-adjusted above high-mile tape median, muffler-delete minor",
-    "pros": [
-     "Manual 6-speed (rarity; most M5s automatic)",
-     "63k miles, 12-year garage tenure (time-capsule + provenance)",
-     "Clean title, service records, momentum in comps",
-     "Current bid 35% below $49k model median (upside)"
-    ],
-    "cons": [
-     "Tires 8-9.5 years old (safety risk; $1,500+ replacement due)",
-     "Oil change deferred 16 months (aged beyond spec)",
-     "Pre-purchase misfire codes never fully explained",
-     "Muffler delete non-original; docs incomplete; photos still pending"
-    ],
-    "warnings": [
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 6174,
-    "n_bids": 7,
-    "n_bidders": 3,
-    "bids": [
-     [
-      1797199449,
-      10000
-     ],
-     [
-      1797200014,
-      15000
-     ],
-     [
-      1797200035,
-      25000
-     ],
-     [
-      1797200141,
-      25555
-     ],
-     [
-      1797200207,
-      27000
-     ],
-     [
-      1797201273,
-      27500
-     ],
-     [
-      1797205377,
-      30000
-     ]
-    ]
-   }
+   "detail": null
   },
   {
    "title": "Coyote-Powered 1977 Ford Bronco",
@@ -629,7 +533,7 @@
   {
    "title": "Ex\u2013Bob McAdam, 265-Powered \u201927 Ford \u201cTubular T\u201d Roadster Pickup 3-Speed",
    "url": "https://bringatrailer.com/listing/1927-ford-model-t-97/",
-   "bid": 16500,
+   "bid": 22500,
    "end": 1797791700,
    "no_reserve": false,
    "watchers": null,
@@ -674,7 +578,7 @@
   {
    "title": "26-Years-Owned 1983 Porsche 944 5-Speed",
    "url": "https://bringatrailer.com/listing/1983-porsche-944-161/",
-   "bid": 3358,
+   "bid": 3499,
    "end": 1797791880,
    "no_reserve": true,
    "watchers": null,
@@ -704,7 +608,7 @@
   {
    "title": "1975 Chevrolet Corvette",
    "url": "https://bringatrailer.com/listing/1975-chevrolet-corvette-166/",
-   "bid": 5000,
+   "bid": 5250,
    "end": 1797792000,
    "no_reserve": true,
    "watchers": null,
@@ -827,64 +731,14 @@
    "bid": 31996,
    "end": 1797792600,
    "no_reserve": false,
-   "watchers": 937,
+   "watchers": null,
    "ref": 58000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 55,
    "tracked": true,
    "car_id": "porsche-996-turbo",
-   "detail": {
-    "miles": 51000,
-    "gearbox": "tiptronic",
-    "vin": "WP0AB29972S687142",
-    "n_comps": 17,
-    "p_sold": 0.8,
-    "comps_est": 56543,
-    "ai_est": 58000,
-    "why": "Low-mile tiptronic lifts above median; cracked splitter, aftermarket exhaust, thin records offset",
-    "pros": [
-     "Low miles (51k), Mezger engine, no IMS bearing",
-     "Clean Carfax, climate-controlled storage, fresh tires (2024)",
-     "Desirable Turbo spec: AWD, Xenon, Turbo Twist wheels"
-    ],
-    "cons": [
-     "Plastic coolant pipes unrepaired (undocumented); 996TT critical failure mode",
-     "Relist after failed prior sale; 45% below baseline repricing",
-     "Aftermarket exhaust (unknown brand), no factory exhaust, cats unclear",
-     "Undocumented idler pulleys, tensioners, brakes; expect $3-5k service soon"
-    ],
-    "warnings": [
-     "This car was listed before and did not sell.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 5794,
-    "n_bids": 5,
-    "n_bidders": 5,
-    "bids": [
-     [
-      1797197307,
-      2002
-     ],
-     [
-      1797197832,
-      10996
-     ],
-     [
-      1797460615,
-      11996
-     ],
-     [
-      1797555292,
-      12996
-     ],
-     [
-      1797565650,
-      19996
-     ]
-    ]
-   }
+   "detail": null
   },
   {
    "title": "Fuel-Injected 1968 Chevrolet Camaro Coupe",
@@ -922,66 +776,14 @@
    "bid": 60000,
    "end": 1797792780,
    "no_reserve": false,
-   "watchers": 582,
+   "watchers": null,
    "ref": 80826,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 74,
    "tracked": true,
    "car_id": "porsche-cayman-gt4",
-   "detail": {
-    "miles": 16000,
-    "gearbox": "auto",
-    "vin": "WP0ZZZ98ZKS299638",
-    "n_comps": 9,
-    "p_sold": 0.78,
-    "comps_est": 80826,
-    "ai_est": 80826,
-    "why": "Step-reprice to recent tape; 16k-mi prints ~$104k plus fresh PMNA engine/ZF gearbox lift toward median.",
-    "pros": [
-     "Championship-winning race history (2023 Sprint Challenge Am)",
-     "Very low mileage: 16,000 miles on 2019",
-     "New PMNA engine + recent major service"
-    ],
-    "cons": [
-     "Rebuilt title: cause unresolved, contradicts 'no damage' claim",
-     "Original engine failure unexplained; root cause unclear",
-     "Critical docs missing: underside photos, invoices, maintenance log"
-    ],
-    "warnings": [
-     "Branded title (rebuilt).",
-     "Recent sales run above our comps model, so its number may be low.",
-     "This car was listed before and did not sell.",
-     "The AI wanted to move the estimate further; we limited how far it could go.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 4403,
-    "n_bids": 5,
-    "n_bidders": 4,
-    "bids": [
-     [
-      1797209271,
-      10000
-     ],
-     [
-      1797213385,
-      20000
-     ],
-     [
-      1797222629,
-      40000
-     ],
-     [
-      1797228559,
-      42000
-     ],
-     [
-      1797444601,
-      60000
-     ]
-    ]
-   }
+   "detail": null
   },
   {
    "title": "1974 BMW R90/6 Project",
@@ -1064,93 +866,14 @@
    "bid": 91000,
    "end": 1797793440,
    "no_reserve": false,
-   "watchers": 1308,
+   "watchers": null,
    "ref": 100000,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 91,
    "tracked": true,
    "car_id": "bmw-e31",
-   "detail": {
-    "miles": 52000,
-    "gearbox": "manual",
-    "vin": "WBSEG9325RCD00045",
-    "n_comps": 14,
-    "p_sold": 0.7,
-    "comps_est": 94774,
-    "ai_est": 100000,
-    "why": "Rare 850CSi, premium color; dealer modernization/trust-discount cap it near comp baseline, above tape median",
-    "pros": [
-     "52k miles on V12 genuine rarity; manual transmission adds desirability",
-     "Service records since 2000; clean Carfax; visible work quality documented",
-     "Seller's 220+ BAT auctions and $25M sales history validates execution",
-     "Modernization (Dinan/Eisenmann/MK) well-known, reversible, tastefully integrated"
-    ],
-    "cons": [
-     "RELIST after failed prior sale\u2014prior market rejected this car",
-     "Modifications reduce originality appeal; interior wood removal divides collectors",
-     "Fails CA smog visual inspection; headers create ongoing compliance liability",
-     "Seller defensive on originality questions, not rehabilitating valid buyer doubts; 51% of t"
-    ],
-    "warnings": [
-     "This car was listed before and did not sell.",
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 12139,
-    "n_bids": 12,
-    "n_bidders": 8,
-    "bids": [
-     [
-      1797170325,
-      5000
-     ],
-     [
-      1797170367,
-      20000
-     ],
-     [
-      1797181494,
-      21000
-     ],
-     [
-      1797182524,
-      25000
-     ],
-     [
-      1797188599,
-      26000
-     ],
-     [
-      1797189259,
-      27000
-     ],
-     [
-      1797193701,
-      31994
-     ],
-     [
-      1797194303,
-      55000
-     ],
-     [
-      1797272020,
-      56031
-     ],
-     [
-      1797274041,
-      61994
-     ],
-     [
-      1797524989,
-      62500
-     ],
-     [
-      1797552499,
-      75000
-     ]
-    ]
-   }
+   "detail": null
   },
   {
    "title": "29k-Mile 2003 Jaguar S-Type R 4.2",
@@ -1185,7 +908,7 @@
   {
    "title": "2012 Toyota Tacoma TRD T/X Baja Series Access Cab 4\u00d74",
    "url": "https://bringatrailer.com/listing/2012-toyota-tacoma-40/",
-   "bid": 10000,
+   "bid": 10250,
    "end": 1797793620,
    "no_reserve": true,
    "watchers": null,
@@ -1245,7 +968,7 @@
   {
    "title": "2024 Toyota Tacoma SR5 Double Cab 4\u00d74",
    "url": "https://bringatrailer.com/listing/2024-toyota-tacoma-10/",
-   "bid": 12750,
+   "bid": 13333,
    "end": 1797793860,
    "no_reserve": false,
    "watchers": null,
@@ -1275,7 +998,7 @@
   {
    "title": "13k-Mile 2009 Hummer H3T",
    "url": "https://bringatrailer.com/listing/2009-hummer-h3t-19/",
-   "bid": 13583,
+   "bid": 15000,
    "end": 1797793980,
    "no_reserve": false,
    "watchers": null,
@@ -1308,87 +1031,14 @@
    "bid": 54217,
    "end": 1797794100,
    "no_reserve": false,
-   "watchers": 1058,
+   "watchers": null,
    "ref": 93500,
    "ref_src": "AI",
    "ref_conf": "B",
    "deal_pct": 58,
    "tracked": true,
    "car_id": "aston-vantage",
-   "detail": {
-    "miles": 11000,
-    "gearbox": "manual",
-    "vin": "SCFEBBAK5CGC16633",
-    "n_comps": 16,
-    "p_sold": 0.8,
-    "comps_est": 67733,
-    "ai_est": 93500,
-    "why": "11k-mi anchors to low-mileage recent tape (~$95-100k); undocumented service since 2019 trims dollars",
-    "pros": [
-     "Manual 6-speed avoids all Sportshift defects, recalls, jerky shift issues",
-     "11,000 miles on ultra-low-wear V8; facelift steering rack + brake updates (May 2012 build)",
-     "Clean Carfax; runs/drives (video); dealer holds title"
-    ],
-    "cons": [
-     "Zero maintenance records post-2019 (7 years); oil/coolant/clutch/transaxle fluid status un",
-     "Front tires dated 2011 (15 years old); immediate $1,000+ replacement, safety hazard\u2014rubber",
-     "Both door struts admittedly weakening; $1,500\u20132,500 repair likely; symmetric failure sugge",
-     "Seat leather wear contradicts 11k miles; VH-gen foam deterioration common, $2,000\u20134,000 up"
-    ],
-    "warnings": [
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 6040,
-    "n_bids": 11,
-    "n_bidders": 8,
-    "bids": [
-     [
-      1797209880,
-      20000
-     ],
-     [
-      1797210012,
-      25999
-     ],
-     [
-      1797210228,
-      26250
-     ],
-     [
-      1797210317,
-      27999
-     ],
-     [
-      1797211794,
-      37007
-     ],
-     [
-      1797212257,
-      40007
-     ],
-     [
-      1797212288,
-      41000
-     ],
-     [
-      1797212315,
-      45007
-     ],
-     [
-      1797223067,
-      52500
-     ],
-     [
-      1797253230,
-      53717
-     ],
-     [
-      1797565632,
-      54217
-     ]
-    ]
-   }
+   "detail": null
   }
  ]
 }
