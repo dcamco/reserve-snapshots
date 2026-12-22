@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T13:42:36.693045-06:00",
+ "generated_at": "2026-12-22T13:51:41.222590-06:00",
  "last_activity": "2026-12-19",
  "tickets": [
   {
    "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-124/",
    "bid": 125000,
-   "time_left": "23h 58m",
+   "time_left": "23h 49m",
    "close_at": "2026-12-23T13:41:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
@@ -17,28 +17,8 @@
    "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
    "url": "https://bringatrailer.com/de/listing/2001-ferrari-360-spider-124/",
    "bid": 56000,
-   "time_left": "23h 58m",
+   "time_left": "23h 49m",
    "close_at": "2026-12-23T13:41:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-19",
-   "ended_at": null
-  },
-  {
-   "title": "14k-Mile 2004 Ferrari 360 Modena 6-Speed",
-   "url": "https://bringatrailer.com/listing/2004-ferrari-360-modena-38/",
-   "bid": 175000,
-   "time_left": "7m",
-   "close_at": "2026-12-22T13:50:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-17",
-   "ended_at": null
-  },
-  {
-   "title": "14k-Mile 2004 Ferrari 360 Modena 6-Speed",
-   "url": "https://bringatrailer.com/de/listing/2004-ferrari-360-modena-38/",
-   "bid": 160000,
-   "time_left": "7m",
-   "close_at": "2026-12-22T13:50:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
    "ended_at": null
@@ -47,7 +27,7 @@
    "title": "1999 Ferrari 550 Maranello",
    "url": "https://bringatrailer.com/listing/1999-ferrari-550-maranello-68/",
    "bid": 110000,
-   "time_left": "23h 35m",
+   "time_left": "23h 26m",
    "close_at": "2026-12-23T13:18:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
@@ -57,7 +37,7 @@
    "title": "1999 Ferrari 550 Maranello",
    "url": "https://bringatrailer.com/de/listing/1999-ferrari-550-maranello-68/",
    "bid": 66666,
-   "time_left": "23h 35m",
+   "time_left": "23h 26m",
    "close_at": "2026-12-23T13:18:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
@@ -122,6 +102,26 @@
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
    "ended_at": null
+  },
+  {
+   "title": "14k-Mile 2004 Ferrari 360 Modena 6-Speed",
+   "url": "https://bringatrailer.com/listing/2004-ferrari-360-modena-38/",
+   "bid": 175000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-17",
+   "ended_at": "2026-12-22"
+  },
+  {
+   "title": "14k-Mile 2004 Ferrari 360 Modena 6-Speed",
+   "url": "https://bringatrailer.com/de/listing/2004-ferrari-360-modena-38/",
+   "bid": 160000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-19",
+   "ended_at": "2026-12-22"
   },
   {
    "title": "Euro 1997 Ferrari 550 Maranello",
