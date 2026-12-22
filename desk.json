@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T12:38:55.603678-06:00",
+ "generated_at": "2026-12-22T12:49:31.869006-06:00",
  "last_activity": "2026-12-19",
  "tickets": [
   {
    "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-124/",
    "bid": 125000,
-   "time_left": "1d 1h",
+   "time_left": "1d 0h",
    "close_at": "2026-12-23T13:41:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
@@ -17,7 +17,7 @@
    "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
    "url": "https://bringatrailer.com/de/listing/2001-ferrari-360-spider-124/",
    "bid": 56000,
-   "time_left": "1d 1h",
+   "time_left": "1d 0h",
    "close_at": "2026-12-23T13:41:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
@@ -27,7 +27,7 @@
    "title": "14k-Mile 2004 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/2004-ferrari-360-modena-38/",
    "bid": 175000,
-   "time_left": "1h 11m",
+   "time_left": "1h 0m",
    "close_at": "2026-12-22T13:50:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
@@ -37,7 +37,7 @@
    "title": "14k-Mile 2004 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/de/listing/2004-ferrari-360-modena-38/",
    "bid": 160000,
-   "time_left": "1h 11m",
+   "time_left": "1h 0m",
    "close_at": "2026-12-22T13:50:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
@@ -127,21 +127,21 @@
    "title": "Euro 1997 Ferrari 550 Maranello",
    "url": "https://bringatrailer.com/listing/1997-ferrari-550-maranello-47/",
    "bid": 181000,
-   "time_left": "1m",
-   "close_at": "2026-12-22T12:40:00-06:00",
+   "time_left": "ended",
+   "close_at": null,
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
-   "ended_at": null
+   "ended_at": "2026-12-22"
   },
   {
    "title": "Euro 1997 Ferrari 550 Maranello",
    "url": "https://bringatrailer.com/de/listing/1997-ferrari-550-maranello-47/",
    "bid": 181000,
-   "time_left": "1m",
-   "close_at": "2026-12-22T12:40:00-06:00",
+   "time_left": "ended",
+   "close_at": null,
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
-   "ended_at": null
+   "ended_at": "2026-12-22"
   },
   {
    "title": "23k-Mile 2001 Ferrari 360 Spider",
