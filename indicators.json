@@ -1867,9 +1867,9 @@
       }
     },
     "bid_depth": {
-      "n_samples": 63766,
-      "median_n_bids": 6.0,
-      "median_n_bidders": 5.0,
+      "n_samples": 63885,
+      "median_n_bids": 6,
+      "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
     },
     "boat_left": {
@@ -4070,13 +4070,13 @@
       {
         "as_of": "2026-12-22",
         "value": 5.0,
-        "n": 63766,
+        "n": 63885,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 63766,
-          "median_n_bids": 6.0,
-          "median_n_bidders": 5.0,
+          "n_samples": 63885,
+          "median_n_bids": 6,
+          "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
         }
       }
