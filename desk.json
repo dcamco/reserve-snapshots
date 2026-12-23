@@ -1,28 +1,8 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T13:40:11.200287-06:00",
+ "generated_at": "2026-12-23T13:50:52.204772-06:00",
  "last_activity": "2026-12-23",
  "tickets": [
-  {
-   "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-124/",
-   "bid": 175000,
-   "time_left": "0m",
-   "close_at": "2026-12-23T13:41:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-17",
-   "ended_at": null
-  },
-  {
-   "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
-   "url": "https://bringatrailer.com/de/listing/2001-ferrari-360-spider-124/",
-   "bid": 56000,
-   "time_left": "0m",
-   "close_at": "2026-12-23T13:41:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-19",
-   "ended_at": null
-  },
   {
    "title": "1999 Ferrari 456M GT 6-Speed",
    "url": "https://bringatrailer.com/listing/1999-ferrari-456m-gt-8/",
@@ -47,7 +27,7 @@
    "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/2002-ferrari-360-modena-30/",
    "bid": 100001,
-   "time_left": "22h 24m",
+   "time_left": "22h 14m",
    "close_at": "2026-12-24T12:05:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-17",
@@ -57,7 +37,7 @@
    "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/de/listing/2002-ferrari-360-modena-30/",
    "bid": 100001,
-   "time_left": "22h 24m",
+   "time_left": "22h 14m",
    "close_at": "2026-12-24T12:05:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
@@ -102,6 +82,26 @@
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
    "ended_at": null
+  },
+  {
+   "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-124/",
+   "bid": 175000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-17",
+   "ended_at": "2026-12-23"
+  },
+  {
+   "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
+   "url": "https://bringatrailer.com/de/listing/2001-ferrari-360-spider-124/",
+   "bid": 56000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-19",
+   "ended_at": "2026-12-23"
   },
   {
    "title": "1999 Ferrari 550 Maranello",
