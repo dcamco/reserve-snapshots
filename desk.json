@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T12:03:06.507890-06:00",
+ "generated_at": "2026-12-24T12:10:31.661828-06:00",
  "last_activity": "2026-12-24",
  "tickets": [
   {
@@ -21,26 +21,6 @@
    "close_at": "2026-12-29T14:24:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-23",
-   "ended_at": null
-  },
-  {
-   "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
-   "url": "https://bringatrailer.com/listing/2002-ferrari-360-modena-30/",
-   "bid": 125000,
-   "time_left": "1m",
-   "close_at": "2026-12-24T12:05:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-17",
-   "ended_at": null
-  },
-  {
-   "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
-   "url": "https://bringatrailer.com/de/listing/2002-ferrari-360-modena-30/",
-   "bid": 100001,
-   "time_left": "1m",
-   "close_at": "2026-12-24T12:05:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-19",
    "ended_at": null
   },
   {
@@ -102,6 +82,26 @@
    "status": "LOCKED",
    "ticketed_at": "2026-12-24",
    "ended_at": null
+  },
+  {
+   "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
+   "url": "https://bringatrailer.com/listing/2002-ferrari-360-modena-30/",
+   "bid": 125000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-17",
+   "ended_at": "2026-12-24"
+  },
+  {
+   "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
+   "url": "https://bringatrailer.com/de/listing/2002-ferrari-360-modena-30/",
+   "bid": 100001,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-19",
+   "ended_at": "2026-12-24"
   },
   {
    "title": "11k-Mile 2001 Ferrari 360 Spider 6-Speed",
