@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T21:51:30.618283-06:00",
- "bid_at": 1798084247.542656,
+ "generated_at": "2026-12-23T22:51:18.724565-06:00",
+ "bid_at": 1798087837.8226292,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -11,7 +11,7 @@
    "bid": 178000,
    "end": 1798135200,
    "no_reserve": false,
-   "watchers": 1711,
+   "watchers": 1741,
    "ref": 236114,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -34,7 +34,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 14575,
+    "views": 14942,
     "n_bids": 7,
     "n_bidders": 7,
     "bids": [
@@ -135,7 +135,7 @@
    "bid": 127000,
    "end": 1798135500,
    "no_reserve": true,
-   "watchers": 855,
+   "watchers": 866,
    "ref": 190866,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -159,7 +159,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5794,
+    "views": 5979,
     "n_bids": 1,
     "n_bidders": 1,
     "bids": [
@@ -176,7 +176,7 @@
    "bid": 123456,
    "end": 1798135500,
    "no_reserve": false,
-   "watchers": 981,
+   "watchers": 993,
    "ref": 255000,
    "ref_src": "desk",
    "ref_conf": "A",
@@ -205,7 +205,7 @@
      "buy_if": "Hammer <= $225k AND seller states in-thread why the June winner sold it back within 6 months (no undisclosed issue); otherwise NONE. Not a Drew target: F1 360 already owned, 550 is the aim.",
      "locked_at": "2026-12-17T11:11:11-06:00"
     },
-    "views": 4165,
+    "views": 4274,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -257,7 +257,7 @@
   {
    "title": "1967 Shelby Mustang GT350 Fastback",
    "url": "https://bringatrailer.com/listing/1967-shelby-mustang-gt350-26/",
-   "bid": 95000,
+   "bid": 100000,
    "end": 1798135680,
    "no_reserve": false,
    "watchers": null,
@@ -287,7 +287,7 @@
   {
    "title": "1971 Mercedes-Benz 280SE 3.5 Coupe",
    "url": "https://bringatrailer.com/listing/1971-mercedes-benz-280se-3-5-coupe-53/",
-   "bid": 85000,
+   "bid": 87000,
    "end": 1798135800,
    "no_reserve": false,
    "watchers": null,
@@ -410,7 +410,7 @@
    "bid": 111111,
    "end": 1798136280,
    "no_reserve": false,
-   "watchers": 831,
+   "watchers": 836,
    "ref": 142000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -432,7 +432,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3490,
+    "views": 3555,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -484,14 +484,14 @@
   {
    "title": "2017 Mercedes-Benz G550",
    "url": "https://bringatrailer.com/listing/2017-mercedes-benz-g550-25/",
-   "bid": 33000,
+   "bid": 35000,
    "end": 1798136460,
    "no_reserve": false,
-   "watchers": 518,
+   "watchers": 532,
    "ref": 60510,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 55,
+   "deal_pct": 58,
    "tracked": true,
    "car_id": "mercedes-w463-g",
    "detail": {
@@ -512,7 +512,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3110,
+    "views": 3237,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -654,7 +654,7 @@
    "bid": 110000,
    "end": 1798136820,
    "no_reserve": true,
-   "watchers": 1296,
+   "watchers": 1303,
    "ref": 165000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -679,7 +679,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6105,
+    "views": 6214,
     "n_bids": 11,
     "n_bidders": 9,
     "bids": [
@@ -748,7 +748,7 @@
   {
    "title": "1976 Pontiac Firebird Formula 400 4-Speed",
    "url": "https://bringatrailer.com/listing/1976-pontiac-firebird-21/",
-   "bid": 9000,
+   "bid": 10250,
    "end": 1798137180,
    "no_reserve": false,
    "watchers": null,
@@ -856,7 +856,7 @@
    "bid": 130069,
    "end": 1798137660,
    "no_reserve": false,
-   "watchers": 966,
+   "watchers": 978,
    "ref": 252000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -878,7 +878,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6698,
+    "views": 6841,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -933,7 +933,7 @@
    "bid": 55500,
    "end": 1798137840,
    "no_reserve": false,
-   "watchers": 668,
+   "watchers": 673,
    "ref": 74000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -956,7 +956,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4271,
+    "views": 4329,
     "n_bids": 5,
     "n_bidders": 4,
     "bids": [
@@ -1091,7 +1091,7 @@
   {
    "title": "2008 Porsche Cayenne S",
    "url": "https://bringatrailer.com/listing/2008-porsche-cayenne-s-84/",
-   "bid": 3000,
+   "bid": 3800,
    "end": 1798138380,
    "no_reserve": true,
    "watchers": null,
@@ -1196,7 +1196,7 @@
   {
    "title": "38k-Mile 2015 Mercedes-AMG E63 4MATIC Wagon",
    "url": "https://bringatrailer.com/listing/2015-mercedes-benz-e63-amg-wagon/",
-   "bid": 38888,
+   "bid": 40000,
    "end": 1798138740,
    "no_reserve": true,
    "watchers": null,
@@ -1241,7 +1241,7 @@
   {
    "title": "2005 GMC Yukon Denali",
    "url": "https://bringatrailer.com/listing/2005-gmc-yukon-21-2/",
-   "bid": 4000,
+   "bid": 4100,
    "end": 1798138980,
    "no_reserve": true,
    "watchers": null,
@@ -1361,14 +1361,14 @@
   {
    "title": "Two-Decades-Owned 1995 Land Rover Range Rover County Classic SWB",
    "url": "https://bringatrailer.com/listing/1995-land-rover-range-rover-county-classic-51/",
-   "bid": 7900,
+   "bid": 8000,
    "end": 1798139460,
    "no_reserve": false,
-   "watchers": 482,
+   "watchers": 488,
    "ref": 26100,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 30,
+   "deal_pct": 31,
    "tracked": true,
    "car_id": "range-rover-classic",
    "detail": {
@@ -1388,7 +1388,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3762,
+    "views": 3864,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -1688,7 +1688,7 @@
    "bid": 36000,
    "end": 1798140480,
    "no_reserve": false,
-   "watchers": 689,
+   "watchers": 694,
    "ref": 46500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1711,7 +1711,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3655,
+    "views": 3683,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -1913,7 +1913,7 @@
   {
    "title": "47k-Mile 1989 Mercedes-Benz 560SEC",
    "url": "https://bringatrailer.com/listing/1989-mercedes-benz-560sec-65/",
-   "bid": 18000,
+   "bid": 20000,
    "end": 1798141200,
    "no_reserve": false,
    "watchers": null,
@@ -1946,7 +1946,7 @@
    "bid": 4000,
    "end": 1798141380,
    "no_reserve": true,
-   "watchers": 446,
+   "watchers": 448,
    "ref": 7600,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1969,7 +1969,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4124,
+    "views": 4186,
     "n_bids": 1,
     "n_bidders": 1,
     "bids": [
@@ -2013,7 +2013,7 @@
   {
    "title": "6.4L Hemi\u2013Powered 2012 Jeep Wrangler Unlimited Sport",
    "url": "https://bringatrailer.com/listing/2012-jeep-wrangler-unlimited-52/",
-   "bid": 8850,
+   "bid": 9200,
    "end": 1798141500,
    "no_reserve": false,
    "watchers": null,
@@ -2088,14 +2088,14 @@
   {
    "title": "Modified 1993 Toyota Supra Turbo 6-Speed",
    "url": "https://bringatrailer.com/listing/1993-toyota-supra-200/",
-   "bid": 42250,
+   "bid": 45555,
    "end": 1798141800,
    "no_reserve": false,
-   "watchers": 707,
+   "watchers": 710,
    "ref": 71126,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 59,
+   "deal_pct": 64,
    "tracked": true,
    "car_id": "toyota-supra-mk4",
    "detail": {
@@ -2116,7 +2116,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6939,
+    "views": 7066,
     "n_bids": 6,
     "n_bidders": 6,
     "bids": [
@@ -2165,14 +2165,14 @@
   {
    "title": "Supercharged 29k-Mile 2020 Audi R8 V10 Performance Coupe",
    "url": "https://bringatrailer.com/listing/2020-audi-r8-v10-performance-coupe-9/",
-   "bid": 69969,
+   "bid": 70969,
    "end": 1798141920,
    "no_reserve": true,
-   "watchers": 981,
+   "watchers": 993,
    "ref": 74000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 95,
+   "deal_pct": 96,
    "tracked": true,
    "car_id": "audi-r8-4s",
    "detail": {
@@ -2193,7 +2193,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6472,
+    "views": 6645,
     "n_bids": 9,
     "n_bidders": 7,
     "bids": [
@@ -2299,7 +2299,7 @@
   {
    "title": "1994 Ford Ranger XLT SuperCab 4.0L",
    "url": "https://bringatrailer.com/listing/1994-ford-ranger-21/",
-   "bid": 2800,
+   "bid": 3000,
    "end": 1798142220,
    "no_reserve": true,
    "watchers": null,
@@ -2314,7 +2314,7 @@
   {
    "title": "1969 Chevrolet Camaro Z/28 4-Speed",
    "url": "https://bringatrailer.com/listing/1969-chevrolet-camaro-z-28-317/",
-   "bid": 72500,
+   "bid": 73000,
    "end": 1798142280,
    "no_reserve": false,
    "watchers": null,
@@ -2347,7 +2347,7 @@
    "bid": 65000,
    "end": 1798142400,
    "no_reserve": false,
-   "watchers": 1174,
+   "watchers": 1177,
    "ref": 102000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2369,7 +2369,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5318,
+    "views": 5422,
     "n_bids": 5,
     "n_bidders": 5,
     "bids": [
@@ -2519,7 +2519,7 @@
   {
    "title": "2,400-Mile 2023 BMW M8 Competition Convertible",
    "url": "https://bringatrailer.com/listing/2023-bmw-m8-competition-16/",
-   "bid": 68000,
+   "bid": 68500,
    "end": 1798143000,
    "no_reserve": false,
    "watchers": null,
@@ -2680,7 +2680,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4546,
+    "views": 4581,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -2848,7 +2848,7 @@
   {
    "title": "2021 Mercedes-Benz GLC300",
    "url": "https://bringatrailer.com/listing/2021-mercedes-benz-glc300/",
-   "bid": 8200,
+   "bid": 8300,
    "end": 1798144200,
    "no_reserve": true,
    "watchers": null,
@@ -3028,7 +3028,7 @@
   {
    "title": "23k-Mile 2018 BMW M3 Competition Package 6-Speed",
    "url": "https://bringatrailer.com/listing/2018-bmw-m3-62/",
-   "bid": 42500,
+   "bid": 50000,
    "end": 1798144920,
    "no_reserve": false,
    "watchers": null,
@@ -3046,7 +3046,7 @@
    "bid": 155000,
    "end": 1798144980,
    "no_reserve": false,
-   "watchers": 647,
+   "watchers": 652,
    "ref": 238000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -3070,7 +3070,7 @@
      "This car was listed before and did not sell."
     ],
     "desk": null,
-    "views": 4231,
+    "views": 4295,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
