@@ -46,7 +46,7 @@ a { color:var(--ink); text-decoration:none } a:active, a:hover { color:var(--acc
 </style></head><body>
 <div class='pages'><a id='boardtab' href='./'>Board</a><a class='here' aria-current='page' href='live.html'>Live 24h</a><a href='comps.html'>Comps</a><a href='indicators.html'>Indicators</a></div><script>try{var v=localStorage.getItem('rsv_view'),b=document.getElementById('boardtab');if(v&&b&&/^(index|drew|ech)\.html$/.test(v))b.href=v}catch(e){}</script>
 <h1>Live Auction Board</h1>
-<div class="sub">BaT lots ending within 24h · generated 12/24 15:01 CST · edge = how far the bid sits below the model ref, (ref − bid) ÷ ref, hammer-to-hammer, fees excluded · ★ = ref confidence</div>
+<div class="sub">BaT lots ending within 24h · generated 12/24 16:00 CST · edge = how far the bid sits below the model ref, (ref − bid) ÷ ref, hammer-to-hammer, fees excluded · ★ = ref confidence</div>
 <div class="bar">
 <button data-f="nr" aria-pressed="false">No reserve</button>
 <button data-f="trk" aria-pressed="false">Tracked</button>
@@ -62,9 +62,7 @@ a { color:var(--ink); text-decoration:none } a:active, a:hover { color:var(--acc
 <div class="twrap"><table id="b">
 <thead><tr><th data-k="end">Ends</th><th data-k="t">Lot</th><th data-k="bid" class="num">Bid</th>
 <th class="num">Ref</th><th data-k="deal" class="num">Edge</th><th class="num">Watchers</th></tr></thead>
-<tbody><tr data-end="1798146111" data-bid="8300" data-deal="999" data-nr="1" data-trk="0" data-t="2009 mercedes-benz s550 4matic"><td class="cd" data-end="1798146111">—</td><td class="tt"><a href="https://bringatrailer.com/listing/2010-mercedes-benz-s550-45/" target="_blank" rel="noopener">2009 Mercedes-Benz S550 4MATIC</a> <span class=nr>NR</span></td><td class="num" data-l="Bid">$8,300</td><td class="num rf" data-l="Ref"></td><td class="num dl " data-l="Edge"></td><td class="num wc" data-l="watchers"></td></tr>
-<tr data-end="1798146144" data-bid="234000" data-deal="98" data-nr="0" data-trk="1" data-t="2014 lamborghini aventador lp700-4 coupe"><td class="cd" data-end="1798146144">—</td><td class="tt"><a href="https://bringatrailer.com/listing/2014-lamborghini-aventador-lp700-4-coupe-4/" target="_blank" rel="noopener">2014 Lamborghini Aventador LP700-4 Coupe</a></td><td class="num" data-l="Bid">$234,000</td><td class="num rf" data-l="Ref">$238,000<span class="src"> AI ★★</span></td><td class="num dl " data-l="Edge">+2%</td><td class="num wc" data-l="watchers">730</td></tr>
-<tr data-end="1798146157" data-bid="39999" data-deal="999" data-nr="0" data-trk="0" data-t="subaru-powered porsche 356 coupe replica by jps motorsports"><td class="cd" data-end="1798146157">—</td><td class="tt"><a href="https://bringatrailer.com/listing/2004-jps-motorsports-356-replica/" target="_blank" rel="noopener">Subaru-Powered Porsche 356 Coupe Replica by JPS Motorsports</a></td><td class="num" data-l="Bid">$39,999</td><td class="num rf" data-l="Ref"></td><td class="num dl " data-l="Edge"></td><td class="num wc" data-l="watchers"></td></tr></tbody></table></div>
+<tbody></tbody></table></div>
 <script>
 function tick(){var n=Date.now()/1000;document.querySelectorAll('td.cd').forEach(function(c){
 var e=+c.dataset.end,s=e-n;if(s<=0){c.textContent='ended';return}
@@ -86,7 +84,7 @@ r.style.display=ok?'':'none';});}
 document.querySelectorAll('.bar button[data-f]').forEach(function(btn){btn.onclick=function(){
 btn.setAttribute('aria-pressed',btn.classList.toggle('on'));applyF();};});
 // refresh + staleness
-var GEN=1798146099;
+var GEN=1798149652;
 // Bids are frozen at publish while the countdowns tick, so say how old they are, loudly once stale.
 function age(){var m=Math.round((Date.now()/1000-GEN)/60),b=document.getElementById('rfsh'),
 t=m<1?'now':m<60?m+'m':Math.floor(m/60)+'h '+(m%60)+'m';
