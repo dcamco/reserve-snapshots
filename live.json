@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T17:51:18.779430-06:00",
- "bid_at": 1798069843.026405,
+ "generated_at": "2026-12-23T18:51:15.816541-06:00",
+ "bid_at": 1798073436.038929,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -11,7 +11,7 @@
    "bid": 176000,
    "end": 1798135200,
    "no_reserve": false,
-   "watchers": 1594,
+   "watchers": 1623,
    "ref": 236114,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -34,7 +34,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 13182,
+    "views": 13517,
     "n_bids": 7,
     "n_bidders": 7,
     "bids": [
@@ -87,7 +87,7 @@
   {
    "title": "21k-Mile 2015 Bentley Continental GT V8 S Convertible",
    "url": "https://bringatrailer.com/listing/2015-bentley-continental-gt-v8-s-convertible-9/",
-   "bid": 46666,
+   "bid": 50000,
    "end": 1798135320,
    "no_reserve": false,
    "watchers": null,
@@ -135,7 +135,7 @@
    "bid": 127000,
    "end": 1798135500,
    "no_reserve": true,
-   "watchers": 839,
+   "watchers": 844,
    "ref": 190866,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -159,7 +159,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5440,
+    "views": 5537,
     "n_bids": 1,
     "n_bidders": 1,
     "bids": [
@@ -173,14 +173,14 @@
   {
    "title": "22k-Mile 2002 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/2002-ferrari-360-modena-30/",
-   "bid": 102000,
+   "bid": 123456,
    "end": 1798135500,
    "no_reserve": false,
-   "watchers": 947,
+   "watchers": 962,
    "ref": 255000,
    "ref_src": "desk",
    "ref_conf": "A",
-   "deal_pct": 40,
+   "deal_pct": 48,
    "tracked": true,
    "car_id": "ferrari-360",
    "detail": {
@@ -205,7 +205,7 @@
      "buy_if": "Hammer <= $225k AND seller states in-thread why the June winner sold it back within 6 months (no undisclosed issue); otherwise NONE. Not a Drew target: F1 360 already owned, 550 is the aim.",
      "locked_at": "2026-12-17T11:11:11-06:00"
     },
-    "views": 3740,
+    "views": 3961,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -227,7 +227,7 @@
   {
    "title": "25-Years-Owned 1997 Toyota 4Runner SR5 4WD",
    "url": "https://bringatrailer.com/listing/1997-toyota-4runner-155/",
-   "bid": 2800,
+   "bid": 3500,
    "end": 1798135560,
    "no_reserve": true,
    "watchers": null,
@@ -272,7 +272,7 @@
   {
    "title": "38k-Mile 2011 Porsche Panamera 4S",
    "url": "https://bringatrailer.com/listing/2011-porsche-panamera-4s-24/",
-   "bid": 10250,
+   "bid": 12000,
    "end": 1798135740,
    "no_reserve": false,
    "watchers": null,
@@ -302,7 +302,7 @@
   {
    "title": "1994 Ford F-250 XLT SuperCab Turbo Diesel 4\u00d74",
    "url": "https://bringatrailer.com/listing/1994-ford-f-250-109/",
-   "bid": 13000,
+   "bid": 13500,
    "end": 1798135860,
    "no_reserve": false,
    "watchers": null,
@@ -410,7 +410,7 @@
    "bid": 111111,
    "end": 1798136280,
    "no_reserve": false,
-   "watchers": 813,
+   "watchers": 817,
    "ref": 142000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -432,7 +432,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3288,
+    "views": 3328,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -487,7 +487,7 @@
    "bid": 33000,
    "end": 1798136460,
    "no_reserve": false,
-   "watchers": 494,
+   "watchers": 503,
    "ref": 60510,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -512,7 +512,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 2879,
+    "views": 2931,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -541,7 +541,7 @@
    "bid": 37000,
    "end": 1798136520,
    "no_reserve": false,
-   "watchers": 935,
+   "watchers": 946,
    "ref": 63000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -565,7 +565,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4922,
+    "views": 5107,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -636,7 +636,7 @@
   {
    "title": "1951 Willys M38",
    "url": "https://bringatrailer.com/listing/1951-willys-m38-8/",
-   "bid": 7250,
+   "bid": 8000,
    "end": 1798136760,
    "no_reserve": true,
    "watchers": null,
@@ -763,7 +763,7 @@
   {
    "title": "2021 Mercedes-Benz Sprinter 4500 Mobile Kitchen",
    "url": "https://bringatrailer.com/listing/2021-mercedes-benz-sprinter-54/",
-   "bid": 4500,
+   "bid": 5000,
    "end": 1798137240,
    "no_reserve": false,
    "watchers": null,
@@ -793,7 +793,7 @@
   {
    "title": "Diesel-Powered 1989 Toyota 4Runner SR5 4\u00d74 5-Speed",
    "url": "https://bringatrailer.com/listing/1989-toyota-4runner-77/",
-   "bid": 2809,
+   "bid": 2910,
    "end": 1798137360,
    "no_reserve": false,
    "watchers": null,
@@ -856,7 +856,7 @@
    "bid": 130069,
    "end": 1798137660,
    "no_reserve": false,
-   "watchers": 945,
+   "watchers": 951,
    "ref": 252000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -878,7 +878,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6350,
+    "views": 6443,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -933,7 +933,7 @@
    "bid": 55500,
    "end": 1798137840,
    "no_reserve": false,
-   "watchers": 646,
+   "watchers": 653,
    "ref": 74000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -956,7 +956,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4086,
+    "views": 4155,
     "n_bids": 5,
     "n_bidders": 4,
     "bids": [
@@ -1076,7 +1076,7 @@
   {
    "title": "1957 Chevrolet Bel Air 2-Door Hardtop",
    "url": "https://bringatrailer.com/listing/1957-chevrolet-bel-air-409/",
-   "bid": 26000,
+   "bid": 30000,
    "end": 1798138320,
    "no_reserve": false,
    "watchers": null,
@@ -1166,7 +1166,7 @@
   {
    "title": "9k-Kilometer 1989 Jeep Wrangler 4.2 5-Speed",
    "url": "https://bringatrailer.com/listing/1989-jeep-wrangler-92/",
-   "bid": 13325,
+   "bid": 14000,
    "end": 1798138680,
    "no_reserve": false,
    "watchers": null,
@@ -1361,14 +1361,14 @@
   {
    "title": "Two-Decades-Owned 1995 Land Rover Range Rover County Classic SWB",
    "url": "https://bringatrailer.com/listing/1995-land-rover-range-rover-county-classic-51/",
-   "bid": 7400,
+   "bid": 7500,
    "end": 1798139460,
    "no_reserve": false,
    "watchers": 474,
    "ref": 26100,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 28,
+   "deal_pct": 29,
    "tracked": true,
    "car_id": "range-rover-classic",
    "detail": {
@@ -1507,7 +1507,7 @@
    "bid": 35000,
    "end": 1798139940,
    "no_reserve": false,
-   "watchers": 777,
+   "watchers": 783,
    "ref": 48147,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1532,7 +1532,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3532,
+    "views": 3552,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -1565,7 +1565,7 @@
   {
    "title": "1972 Chevrolet K5 Blazer 4\u00d74 Pickup Conversion",
    "url": "https://bringatrailer.com/listing/1972-chevrolet-k5-blazer-199/",
-   "bid": 23000,
+   "bid": 24000,
    "end": 1798140060,
    "no_reserve": false,
    "watchers": null,
@@ -1640,7 +1640,7 @@
   {
    "title": "48k-Mile 1989 Mercedes-Benz 560SL",
    "url": "https://bringatrailer.com/listing/1989-mercedes-benz-560sl-r107-6001/",
-   "bid": 14000,
+   "bid": 15000,
    "end": 1798140300,
    "no_reserve": true,
    "watchers": null,
@@ -1688,7 +1688,7 @@
    "bid": 36000,
    "end": 1798140480,
    "no_reserve": false,
-   "watchers": 680,
+   "watchers": 683,
    "ref": 46500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1711,7 +1711,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3532,
+    "views": 3553,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -1946,7 +1946,7 @@
    "bid": 4000,
    "end": 1798141380,
    "no_reserve": true,
-   "watchers": 441,
+   "watchers": 443,
    "ref": 7600,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1969,7 +1969,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3953,
+    "views": 3990,
     "n_bids": 1,
     "n_bidders": 1,
     "bids": [
@@ -2013,7 +2013,7 @@
   {
    "title": "6.4L Hemi\u2013Powered 2012 Jeep Wrangler Unlimited Sport",
    "url": "https://bringatrailer.com/listing/2012-jeep-wrangler-unlimited-52/",
-   "bid": 8500,
+   "bid": 8850,
    "end": 1798141500,
    "no_reserve": false,
    "watchers": null,
@@ -2168,7 +2168,7 @@
    "bid": 69969,
    "end": 1798141920,
    "no_reserve": true,
-   "watchers": 946,
+   "watchers": 954,
    "ref": 74000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2193,7 +2193,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6172,
+    "views": 6232,
     "n_bids": 9,
     "n_bidders": 7,
     "bids": [
@@ -2269,7 +2269,7 @@
   {
    "title": "1979 International Scout Traveler",
    "url": "https://bringatrailer.com/listing/1979-international-harvester-scout-ii-traveler-21/",
-   "bid": 10500,
+   "bid": 17000,
    "end": 1798142100,
    "no_reserve": false,
    "watchers": null,
@@ -2399,7 +2399,7 @@
   {
    "title": "2005 Maybach 57",
    "url": "https://bringatrailer.com/listing/2005-maybach-57-13/",
-   "bid": 14999,
+   "bid": 16000,
    "end": 1798142460,
    "no_reserve": false,
    "watchers": null,
@@ -2624,7 +2624,7 @@
   {
    "title": "2023 Lexus LC500 Convertible",
    "url": "https://bringatrailer.com/listing/2023-lexus-lc500-9/",
-   "bid": 90000,
+   "bid": 95000,
    "end": 1798143420,
    "no_reserve": false,
    "watchers": null,
@@ -2657,7 +2657,7 @@
    "bid": 27250,
    "end": 1798143540,
    "no_reserve": false,
-   "watchers": 826,
+   "watchers": 830,
    "ref": 53310,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2680,7 +2680,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4404,
+    "views": 4438,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -2803,7 +2803,7 @@
   {
    "title": "2007 Volkswagen New Beetle 5-Speed Ute Conversion",
    "url": "https://bringatrailer.com/listing/2007-volkswagen-new-beetle-11/",
-   "bid": 8000,
+   "bid": 8500,
    "end": 1798144020,
    "no_reserve": false,
    "watchers": null,
@@ -2833,7 +2833,7 @@
   {
    "title": "2007 Mercedes-Benz SL550 50th Anniversary Edition",
    "url": "https://bringatrailer.com/listing/2007-mercedes-benz-sl550-194/",
-   "bid": 10000,
+   "bid": 11288,
    "end": 1798144140,
    "no_reserve": true,
    "watchers": null,
@@ -2848,7 +2848,7 @@
   {
    "title": "2021 Mercedes-Benz GLC300",
    "url": "https://bringatrailer.com/listing/2021-mercedes-benz-glc300/",
-   "bid": 7700,
+   "bid": 7800,
    "end": 1798144200,
    "no_reserve": true,
    "watchers": null,
@@ -2878,7 +2878,7 @@
   {
    "title": "15k-Mile 1999 Ford Escort LX Sedan",
    "url": "https://bringatrailer.com/listing/1999-ford-escort-4/",
-   "bid": 2400,
+   "bid": 3000,
    "end": 1798144320,
    "no_reserve": true,
    "watchers": null,
@@ -2893,7 +2893,7 @@
   {
    "title": "1988 Mercedes-Benz 560SEL",
    "url": "https://bringatrailer.com/listing/1988-mercedes-benz-560sel-53/",
-   "bid": 5000,
+   "bid": 6500,
    "end": 1798144380,
    "no_reserve": false,
    "watchers": null,
@@ -2983,7 +2983,7 @@
   {
    "title": "2023 Land Rover Range Rover P530 SE",
    "url": "https://bringatrailer.com/listing/2023-land-rover-range-rover-all-trims-15/",
-   "bid": 40000,
+   "bid": 45000,
    "end": 1798144740,
    "no_reserve": false,
    "watchers": null,
@@ -3046,7 +3046,7 @@
    "bid": 152420,
    "end": 1798144980,
    "no_reserve": false,
-   "watchers": 635,
+   "watchers": 644,
    "ref": 238000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -3070,7 +3070,7 @@
      "This car was listed before and did not sell."
     ],
     "desk": null,
-    "views": 4042,
+    "views": 4093,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -3133,7 +3133,7 @@
   {
    "title": "47k-Mile 1995 Mercedes-Benz SL600",
    "url": "https://bringatrailer.com/listing/1995-mercedes-benz-sl600-42/",
-   "bid": 15500,
+   "bid": 16000,
    "end": 1798145220,
    "no_reserve": true,
    "watchers": null,
