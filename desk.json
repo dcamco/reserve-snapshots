@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T08:06:54.613911-06:00",
+ "generated_at": "2026-12-25T08:08:40.240772-06:00",
  "last_activity": "2026-12-25",
  "tickets": [
   {
@@ -47,9 +47,9 @@
    "title": "32k-Mile 2003 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-103/",
    "bid": 35000,
-   "time_left": "10d 4h",
+   "time_left": "10d 3h",
    "close_at": "2027-01-04T12:07:00-06:00",
-   "status": "ticketed (awaiting lock)",
+   "status": "LOCKED",
    "ticketed_at": "2026-12-25",
    "ended_at": null
   },
