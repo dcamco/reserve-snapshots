@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T15:03:11.985666-06:00",
- "bid_at": 1798232549.5596218,
+ "generated_at": "2026-12-25T16:04:42.416188-06:00",
+ "bid_at": 1798236240.441355,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -43,15 +43,14 @@
     "ai_est": null,
     "why": null,
     "pros": [
-     "Rare yellow gated manual: ~2-3% of 360 production",
-     "Only 25k miles; fuel pump/lines recently replaced professionally",
-     "Seller covers all US import duties and tariffs"
+     "Yellow + manual gated: ~2-3% of production, extremely rare",
+     "Seller covers all import tariffs/duties for US buyers",
+     "Major service June 2025: timing belt, tensioners, all fluids"
     ],
     "cons": [
-     "Repainted ~3yr ago; undermines original-paint rarity premium value",
-     "Critical items unconfirmed: variator/TCU/pre-cats (budget $4-9k risk)",
-     "14-year pre-2014 service gap; provenance break on rare spec",
-     "Non-US: smaller bidder pool, typical 5-15% source discount applies"
+     "Repainted ~3 years ago; not original paint (-$8-15k)",
+     "Pre-2014 service history missing; 5+ years maintenance unknown",
+     "Variator & F1 TCU: critical PPI items require confirmation"
     ],
     "warnings": [
      "Recent sales run above our comps model, so its number may be low.",
@@ -72,7 +71,7 @@
   {
    "title": "289-Powered 1968 Ford Mustang California Special 4-Speed",
    "url": "https://bringatrailer.com/listing/1968-ford-mustang-425/",
-   "bid": 24444,
+   "bid": 25000,
    "end": 1798308120,
    "no_reserve": false,
    "watchers": null,
@@ -107,15 +106,16 @@
     "ai_est": 160000,
     "why": "23-year single-owner tenure = trophy trigger; price at p90 floor despite mods",
     "pros": [
-     "23-year tenure, 52k miles, trophy-class preservation signal",
-     "Rare Brooklands Green, manual, supercharged, Antera wheels, integrated aesthetic",
-     "Supercharged (documented $25k Comptech), passes California emissions despite modifications"
+     "23-year continuous owner; trophy tenure signal regardless of mileage",
+     "52k miles, garage-kept, lightly driven; clean Carfax, no accidents",
+     "Major service March 2023; specialist inspection completed; records provided",
+     "Passes California smog despite supercharger; street-legal with documentation"
     ],
     "cons": [
-     "Supercharger pre-installed (2003), no install receipts/documentation; intercooler/internal",
-     "No original parts included, loses appeal to purist collectors",
-     "Failed prior auction, now 43% below model hammer baseline",
-     "Minimal recent driving, dormancy risk, aging fuel/fluid staleness unaddressed"
+     "Relist after failed prior auction signals buyer demand skepticism",
+     "Supercharger dyno unavailable; 385-415 HP claims lack documented verification",
+     "Console/door damage noted; climate control board recently repaired",
+     "Engine internals unconfirmed despite power claims; install receipts missing"
     ],
     "warnings": [
      "This car was listed before and did not sell.",
@@ -149,7 +149,7 @@
    "bid": 30100,
    "end": 1798308300,
    "no_reserve": false,
-   "watchers": 1530,
+   "watchers": 1549,
    "ref": 56000,
    "ref_src": "AI",
    "ref_conf": "A",
@@ -166,20 +166,20 @@
     "ai_est": 56000,
     "why": "Recent tape ~$63-68k but 216k TMU odometer forces mileage-adjusted discount; healthy compression limits downsi",
     "pros": [
-     "Manual G50 transmission\u2014premium desirable spec vs automatics",
-     "Compression adequate for mileage; engine not severely worn",
-     "Guards Red with Targa; desirable original aesthetic",
-     "Recent repairs documented; A/C, heat, all systems work"
+     "Manual G50\u2014genuine premium spec vs automatics of era.",
+     "Engine compression healthy; documented recent service work shows care.",
+     "Clean Carfax title; electrical system now fully operational/tested.",
+     "Recent market momentum strong; similar models +63% upward trend."
     ],
     "cons": [
-     "Odometer replaced; true mileage unknown despite TMU disclosure",
-     "216,000 miles very high; major service history incomplete",
-     "No documented belt or timing work for high mileage",
-     "Seller promotional (6 of 12 comments); market bid reflects doubt"
+     "Repaired odometer/TMU; seller's 'minus 400 miles' unresolved doubt.",
+     "216k miles + 1987 age; electrical system complexity history.",
+     "Seller tenure brief (~7.5k miles); prior ownership opaque.",
+     "Bid 46% below model median; market skepticism evident."
     ],
     "warnings": [],
     "desk": null,
-    "views": 9868,
+    "views": 10184,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -233,7 +233,7 @@
   {
    "title": "1996 Toyota 4Runner SR5 4WD 5-Speed",
    "url": "https://bringatrailer.com/listing/1996-toyota-4runner-92/",
-   "bid": 6500,
+   "bid": 6750,
    "end": 1798308540,
    "no_reserve": true,
    "watchers": null,
@@ -248,7 +248,7 @@
   {
    "title": "2025 Land Rover Range Rover Sport SV Edition Two",
    "url": "https://bringatrailer.com/listing/2025-land-rover-range-rover-sport-2/",
-   "bid": 88888,
+   "bid": 90000,
    "end": 1798308600,
    "no_reserve": false,
    "watchers": null,
@@ -263,7 +263,7 @@
   {
    "title": "Euro 1984 Mercedes-Benz 280SL 5-Speed",
    "url": "https://bringatrailer.com/listing/1984-mercedes-benz-280sl-43/",
-   "bid": 5500,
+   "bid": 5600,
    "end": 1798308660,
    "no_reserve": true,
    "watchers": null,
@@ -323,7 +323,7 @@
   {
    "title": "One-Owner 1998 AM General Hummer Wagon",
    "url": "https://bringatrailer.com/listing/1998-am-general-hummer-civilian-18/",
-   "bid": 35000,
+   "bid": 35500,
    "end": 1798308960,
    "no_reserve": false,
    "watchers": null,
@@ -338,7 +338,7 @@
   {
    "title": "1997 Ford Ranger XLT SuperCab 4\u00d74 4.0L 5-Speed",
    "url": "https://bringatrailer.com/listing/1997-ford-ranger-20/",
-   "bid": 9100,
+   "bid": 9240,
    "end": 1798309020,
    "no_reserve": true,
    "watchers": null,
@@ -356,7 +356,7 @@
    "bid": 65000,
    "end": 1798309080,
    "no_reserve": false,
-   "watchers": 659,
+   "watchers": 663,
    "ref": 96000,
    "ref_src": "desk",
    "ref_conf": "A",
@@ -373,15 +373,16 @@
     "ai_est": null,
     "why": null,
     "pros": [
-     "23k-mile time-capsule specimen: genuinely rare for 2002 model",
-     "Argento Nurburgring: desirable factory color, uncommon on 360",
-     "Carfax clean; no reported accidents or prior damage"
+     "23k miles on 2002: genuine time-capsule rarity",
+     "Carfax clean; no accident or damage claims",
+     "Bid $65k vs median $99k: 34% discount room",
+     "F1 on Spider: desirable performance variant choice"
     ],
     "cons": [
-     "No maintenance records despite explicit thread request; F1 unknown",
-     "F1 TCU software unverified; early VINs shipped clutch-eating tune",
-     "Pre-cats fitted: deterioration/ingestion catastrophic; urgent PPI inspection needed",
-     "Non-OEM shields plus radio fuse failure signal deferred maintenance"
+     "F1 clutch wear unknown; full service vague",
+     "Non-OEM shields contradict 'original' time-capsule positioning",
+     "Seller evasive on critical technical PPI questions",
+     "Variator recall, F1 TCU tune, pre-cats unverified"
     ],
     "warnings": [],
     "desk": {
@@ -390,7 +391,7 @@
      "buy_if": "Full service records posted showing belt or major service within three years and a clean F1 system with no fault history, and hammer at or under fair. Dealer flip, records unshown, bumper scuff hold fair under the 20k mile prints",
      "locked_at": "2026-12-19T08:27:04-06:00"
     },
-    "views": 2805,
+    "views": 2850,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -414,14 +415,14 @@
   {
    "title": "19k-Mile 2018 Porsche Panamera Turbo",
    "url": "https://bringatrailer.com/listing/2018-porsche-panamera-turbo-34/",
-   "bid": 70000,
+   "bid": 75000,
    "end": 1798309200,
    "no_reserve": false,
-   "watchers": 949,
+   "watchers": 953,
    "ref": 51000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 137,
+   "deal_pct": 147,
    "tracked": true,
    "car_id": "porsche-panamera-971",
    "detail": {
@@ -434,20 +435,22 @@
     "ai_est": 51000,
     "why": "Unresolved Nov-2026 odometer inconsistency guts low-mile premium; cap at tape lower quartile",
     "pros": [
-     "19k miles \u2014 genuine time-capsule; last turbo V8 era",
-     "Well-optioned spec \u2014 Sport Chrono, CF, surround view, massage",
-     "Window sticker present; spec verified against build sheet"
+     "19k miles: exceptional time-capsule condition; ultra-low deterioration risk.",
+     "Complete spec documented: Sport Chrono, matrix lights, massage.",
+     "Last pure-ICE turbo generation; strong collector market segment.",
+     "Willing pre-purchase inspection; window sticker documents build authenticity."
     ],
     "cons": [
-     "Mileage inconsistency (Nov 2026) unresolved; seller evasion on explanation",
-     "Wheel micro-scratches confirmed; paint condition unclear; 'showroom' claim contradicted",
-     "No PPI/service history; cooling FIRE recall status unknown"
+     "Unresolved Carfax mileage inconsistency Nov 2026; raises credible doubt.",
+     "Seller initially claimed showroom; later revealed micro-scratches on wheels.",
+     "Bid $75k at 47% premium; likely hype-driven overvaluation.",
+     "Known issues: cooling leaks, air-suspension, PDK shifts; verify recalls."
     ],
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5765,
+    "views": 5855,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -456,7 +459,7 @@
   {
    "title": "2020 Rolls-Royce Ghost Zenith Collection",
    "url": "https://bringatrailer.com/listing/2020-rolls-royce-ghost-4/",
-   "bid": 65000,
+   "bid": 71111,
    "end": 1798309200,
    "no_reserve": false,
    "watchers": null,
@@ -546,7 +549,7 @@
   {
    "title": "1994 Chevrolet K1500 Suburban Silverado 4\u00d74",
    "url": "https://bringatrailer.com/listing/1994-chevrolet-suburban-41/",
-   "bid": 850,
+   "bid": 950,
    "end": 1798309620,
    "no_reserve": true,
    "watchers": null,
@@ -609,7 +612,7 @@
    "bid": 44000,
    "end": 1798309860,
    "no_reserve": false,
-   "watchers": 652,
+   "watchers": 659,
    "ref": 60000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -626,16 +629,16 @@
     "ai_est": 60000,
     "why": "Ordinary tiptronic cab; tape median ~$59k, fresh documented 993 rebuild offsets higher 79k miles",
     "pros": [
-     "Specialist engine rebuild Chapman Auto Werks full documentation verifiable",
-     "Service records 2020-2024; recent tires; clean Carfax report",
-     "Heated seats, AC, transmission, top, windows, wipers functional",
-     "Automatic transmission appeals to buyers unable to drive manual"
+     "Full engine rebuild Chapman Auto Werks\u2014documented, verifiable.",
+     "Clean Carfax, 79k miles, fresh tires, systems work.",
+     "Seller candid; disclosed window leaks, drain issues, cosmetics.",
+     "Tiptronic auto, heated seats, A/C suit comfort seekers."
     ],
     "cons": [
-     "Driver-side drain leaks during rain; unresolved, affects long-distance travel",
-     "Oil visible around heat exchangers (Apr 2024); undiagnosed",
-     "Window frame loose since Jan 2023; unresolved Apr 2024",
-     "Tiptronic headwind + garage-queen history; bid 44% below comps"
+     "Oil around heat exchangers post-rebuild\u2014mechanic response vague, unresolved.",
+     "Driver-side drain leaks; water ingress risks long-distance drive.",
+     "Window seals worn, soft-top liner torn, radio broken.",
+     "Brief tenure; dealer-flip history indicates possible ownership churn."
     ],
     "warnings": [
      "Few sales with this gearbox, so the estimate also uses other gearboxes.",
@@ -643,7 +646,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4350,
+    "views": 4418,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -757,7 +760,7 @@
   {
    "title": "2023 Mercedes-AMG GT63 S 4-Door Coupe Manufaktur Edition",
    "url": "https://bringatrailer.com/listing/2023-mercedes-benz-gt63-s-amg-four-door-2/",
-   "bid": 71500,
+   "bid": 73666,
    "end": 1798310340,
    "no_reserve": false,
    "watchers": null,
@@ -772,7 +775,7 @@
   {
    "title": "41k-Mile 2011 Cadillac Escalade Platinum",
    "url": "https://bringatrailer.com/listing/2011-cadillac-escalade-14/",
-   "bid": 19000,
+   "bid": 22500,
    "end": 1798310400,
    "no_reserve": false,
    "watchers": null,
@@ -817,7 +820,7 @@
   {
    "title": "1974 Yamaha TY250 Trials",
    "url": "https://bringatrailer.com/listing/1974-yamaha-ty250-2/",
-   "bid": 1400,
+   "bid": 2000,
    "end": 1798310580,
    "no_reserve": true,
    "watchers": null,
@@ -832,7 +835,7 @@
   {
    "title": "2025 Porsche Cayenne Turbo E-Hybrid Coupe",
    "url": "https://bringatrailer.com/listing/2025-porsche-cayenne-turbo-e-hybrid-4/",
-   "bid": 70000,
+   "bid": 82000,
    "end": 1798310640,
    "no_reserve": false,
    "watchers": null,
@@ -907,7 +910,7 @@
   {
    "title": "30-Years-Owned, 1.6L-Powered 1965 Volkswagen Beetle Sunroof Sedan",
    "url": "https://bringatrailer.com/listing/1965-volkswagen-beetle-158/",
-   "bid": 9300,
+   "bid": 10000,
    "end": 1798310940,
    "no_reserve": true,
    "watchers": null,
@@ -922,7 +925,7 @@
   {
    "title": "1964 Chevrolet Corvette Convertible L75 327/300 4-Speed",
    "url": "https://bringatrailer.com/listing/1964-chevrolet-corvette-399/",
-   "bid": 40250,
+   "bid": 40500,
    "end": 1798311000,
    "no_reserve": false,
    "watchers": null,
@@ -952,7 +955,7 @@
   {
    "title": "1994 Land Rover Otokar Defender 110 County 5-Speed",
    "url": "https://bringatrailer.com/listing/1994-land-rover-defender-110-76/",
-   "bid": 19250,
+   "bid": 21000,
    "end": 1798311120,
    "no_reserve": false,
    "watchers": null,
@@ -1012,7 +1015,7 @@
   {
    "title": "Supercharged 5.0L Coyote-Powered, GT500E-Style 1968 Ford Mustang Fastback",
    "url": "https://bringatrailer.com/listing/1968-ford-mustang-427/",
-   "bid": 75000,
+   "bid": 77000,
    "end": 1798311360,
    "no_reserve": false,
    "watchers": null,
@@ -1027,7 +1030,7 @@
   {
    "title": "1967 Ford Fairlane 500 Convertible 289",
    "url": "https://bringatrailer.com/listing/1967-ford-fairlane-500-13/",
-   "bid": 5000,
+   "bid": 5200,
    "end": 1798311420,
    "no_reserve": false,
    "watchers": null,
@@ -1180,7 +1183,7 @@
    "bid": 22500,
    "end": 1798312020,
    "no_reserve": true,
-   "watchers": 544,
+   "watchers": 545,
    "ref": 31000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1212,7 +1215,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4850,
+    "views": 4881,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -1251,7 +1254,7 @@
   {
    "title": "2005 BMW Z4 Roadster 2.5i 5-Speed",
    "url": "https://bringatrailer.com/listing/2005-bmw-z4-roadster-49/",
-   "bid": 2100,
+   "bid": 2800,
    "end": 1798312200,
    "no_reserve": true,
    "watchers": null,
@@ -1524,7 +1527,7 @@
    "bid": 85000,
    "end": 1798313400,
    "no_reserve": false,
-   "watchers": 746,
+   "watchers": 747,
    "ref": 55762,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1556,7 +1559,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4599,
+    "views": 4625,
     "n_bids": 16,
     "n_bidders": 9,
     "bids": [
@@ -1918,7 +1921,7 @@
    "bid": 65000,
    "end": 1798314660,
    "no_reserve": false,
-   "watchers": 1059,
+   "watchers": 1060,
    "ref": 72500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1949,7 +1952,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6139,
+    "views": 6181,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -2036,7 +2039,7 @@
    "bid": 25000,
    "end": 1798315020,
    "no_reserve": false,
-   "watchers": 393,
+   "watchers": 395,
    "ref": 23000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2067,7 +2070,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 2196,
+    "views": 2207,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -2169,7 +2172,7 @@
    "bid": 47000,
    "end": 1798315440,
    "no_reserve": false,
-   "watchers": 784,
+   "watchers": 785,
    "ref": 84351,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2203,7 +2206,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4916,
+    "views": 4942,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -2230,7 +2233,7 @@
    "bid": 55000,
    "end": 1798315560,
    "no_reserve": false,
-   "watchers": 993,
+   "watchers": 997,
    "ref": 101000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2264,7 +2267,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4828,
+    "views": 4861,
     "n_bids": null,
     "n_bidders": null,
     "bids": []
@@ -2273,7 +2276,7 @@
   {
    "title": "2026 GMC Yukon 4WD Denali Ultimate",
    "url": "https://bringatrailer.com/listing/2026-gmc-yukon-denali-ultimate-2/",
-   "bid": 77500,
+   "bid": 78000,
    "end": 1798315620,
    "no_reserve": false,
    "watchers": null,
@@ -2536,7 +2539,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6903,
+    "views": 6941,
     "n_bids": 15,
     "n_bidders": 5,
     "bids": [
@@ -2651,7 +2654,7 @@
   {
    "title": "Original-Owner 2000 Subaru Outback",
    "url": "https://bringatrailer.com/listing/2000-subaru-outback-9/",
-   "bid": 4500,
+   "bid": 4600,
    "end": 1798316760,
    "no_reserve": true,
    "watchers": null,
