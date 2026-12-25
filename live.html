@@ -46,7 +46,7 @@ a { color:var(--ink); text-decoration:none } a:active, a:hover { color:var(--acc
 </style></head><body>
 <div class='pages'><a id='boardtab' href='./'>Board</a><a class='here' aria-current='page' href='live.html'>Live 24h</a><a href='comps.html'>Comps</a><a href='indicators.html'>Indicators</a></div><script>try{var v=localStorage.getItem('rsv_view'),b=document.getElementById('boardtab');if(v&&b&&/^(index|drew|ech)\.html$/.test(v))b.href=v}catch(e){}</script>
 <h1>Live Auction Board</h1>
-<div class="sub">BaT lots ending within 24h · generated 12/24 21:02 CST · edge = how far the bid sits below the model ref, (ref − bid) ÷ ref, hammer-to-hammer, fees excluded · ★ = ref confidence</div>
+<div class="sub">BaT lots ending within 24h · generated 12/24 22:01 CST · edge = how far the bid sits below the model ref, (ref − bid) ÷ ref, hammer-to-hammer, fees excluded · ★ = ref confidence</div>
 <div class="bar">
 <button data-f="nr" aria-pressed="false">No reserve</button>
 <button data-f="trk" aria-pressed="false">Tracked</button>
@@ -84,7 +84,7 @@ r.style.display=ok?'':'none';});}
 document.querySelectorAll('.bar button[data-f]').forEach(function(btn){btn.onclick=function(){
 btn.setAttribute('aria-pressed',btn.classList.toggle('on'));applyF();};});
 // refresh + staleness
-var GEN=1798167759;
+var GEN=1798171301;
 // Bids are frozen at publish while the countdowns tick, so say how old they are, loudly once stale.
 function age(){var m=Math.round((Date.now()/1000-GEN)/60),b=document.getElementById('rfsh'),
 t=m<1?'now':m<60?m+'m':Math.floor(m/60)+'h '+(m%60)+'m';
