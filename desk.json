@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T12:14:19.040821-06:00",
+ "generated_at": "2026-12-26T12:24:53.954581-06:00",
  "last_activity": "2026-12-26",
  "tickets": [
   {
@@ -47,7 +47,7 @@
    "title": "20k-Mile 1994 Ferrari 348 Spider",
    "url": "https://bringatrailer.com/listing/1994-ferrari-348-52/",
    "bid": 78500,
-   "time_left": "3d 2h",
+   "time_left": "3d 1h",
    "close_at": "2026-12-29T14:24:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-23",
@@ -57,7 +57,7 @@
    "title": "20k-Mile 1994 Ferrari 348 Spider",
    "url": "https://bringatrailer.com/de/listing/1994-ferrari-348-52/",
    "bid": 78000,
-   "time_left": "3d 2h",
+   "time_left": "3d 1h",
    "close_at": "2026-12-29T14:24:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
@@ -71,26 +71,6 @@
    "close_at": "2027-01-02T12:07:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
-   "ended_at": null
-  },
-  {
-   "title": "23k-Mile 2002 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/de/listing/2002-ferrari-360-spider-79/",
-   "bid": 65000,
-   "time_left": "3m",
-   "close_at": "2026-12-26T12:18:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-19",
-   "ended_at": null
-  },
-  {
-   "title": "23k-Mile 2002 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-79/",
-   "bid": 69999,
-   "time_left": "3m",
-   "close_at": "2026-12-26T12:18:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-19",
    "ended_at": null
   },
   {
@@ -192,6 +172,26 @@
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
    "ended_at": null
+  },
+  {
+   "title": "23k-Mile 2002 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/de/listing/2002-ferrari-360-spider-79/",
+   "bid": 65000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-19",
+   "ended_at": "2026-12-26"
+  },
+  {
+   "title": "23k-Mile 2002 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-79/",
+   "bid": 69999,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-19",
+   "ended_at": "2026-12-26"
   },
   {
    "title": "40k-Kilometer 2000 Ferrari 360 Modena 6-Speed",
