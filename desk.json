@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T08:20:26.843247-06:00",
+ "generated_at": "2026-12-26T08:22:23.323256-06:00",
  "last_activity": "2026-12-26",
  "tickets": [
   {
@@ -39,7 +39,7 @@
    "bid": 50000,
    "time_left": "10d 3h",
    "close_at": "2027-01-05T12:07:00-06:00",
-   "status": "ticketed (awaiting lock)",
+   "status": "LOCKED",
    "ticketed_at": "2026-12-26",
    "ended_at": null
   },
@@ -77,7 +77,7 @@
    "title": "23k-Mile 2002 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/de/listing/2002-ferrari-360-spider-79/",
    "bid": 65000,
-   "time_left": "3h 57m",
+   "time_left": "3h 55m",
    "close_at": "2026-12-26T12:18:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
@@ -87,7 +87,7 @@
    "title": "23k-Mile 2002 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-79/",
    "bid": 65000,
-   "time_left": "3h 57m",
+   "time_left": "3h 55m",
    "close_at": "2026-12-26T12:18:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
@@ -117,7 +117,7 @@
    "title": "40k-Kilometer 2000 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-117/",
    "bid": 145000,
-   "time_left": "3h 40m",
+   "time_left": "3h 38m",
    "close_at": "2026-12-26T12:01:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-18",
@@ -127,7 +127,7 @@
    "title": "40k-Kilometer 2000 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/de/listing/2000-ferrari-360-modena-117/",
    "bid": 145000,
-   "time_left": "3h 40m",
+   "time_left": "3h 38m",
    "close_at": "2026-12-26T12:01:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-19",
