@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T15:01:45.192682-06:00",
- "bid_at": 1798405267.595681,
+ "generated_at": "2026-12-27T16:01:41.623117-06:00",
+ "bid_at": 1798408861.2103171,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -11,7 +11,7 @@
    "bid": 1100000,
    "end": 1798480800,
    "no_reserve": false,
-   "watchers": 861,
+   "watchers": 865,
    "ref": 1450000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -28,22 +28,22 @@
     "ai_est": 1450000,
     "why": "Time-capsule 1,100mi rare SVJ Roadster; recent tape far above stale baseline; anchor top of distribution",
     "pros": [
-     "1,100 miles on 2021 \u2014 time-capsule rarity",
-     "CPO warranty through mid-2027 \u2014 residual protection",
-     "SVJ Roadster rarity: final gen, ~800 produced",
-     "Stock original; clean Carfax; no accidents"
+     "Time-capsule 1,100 miles on 2021 model; nearly new condition.",
+     "Factory CPO warranty through June 2027 covers major failures.",
+     "All stock, clean Carfax, no accidents or modifications; original.",
+     "Lamborghini dealer verified at purchase; well-maintained and serviced."
     ],
     "cons": [
-     "Mileage claim vague \u2014 no ECU scan provided",
-     "Dealer flip \u2014 no long-term owner provenance",
-     "24% below hammer \u2014 market signals risk/uncertainty",
-     "No PPI documented; $20-30k variance potential"
+     "Dealer flip; no long-term ownership history; trophy tier N/A.",
+     "ECU mileage verification not provided despite explicit bidder requests.",
+     "Current bid $1.1M is 24% below $1.45M model hammer.",
+     "SVJ Roadster comps thin and blended; valuation baseline uncertain."
     ],
     "warnings": [
      "Few sales of this exact version, so the estimate also uses related versions."
     ],
     "desk": null,
-    "views": 7847,
+    "views": 8015,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -68,7 +68,7 @@
    "bid": 540000,
    "end": 1798481100,
    "no_reserve": false,
-   "watchers": 1311,
+   "watchers": 1322,
    "ref": 180000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -85,16 +85,16 @@
     "ai_est": 180000,
     "why": "Genuine rare factory Scuderia variant, clean low-mile example; trophy tier prices at/above p90 floor",
     "pros": [
-     "Rare Grigio Silverstone paint: estimated 30-45 examples worldwide.",
-     "Time-capsule mileage: 14,000 miles on 2009 Ferrari.",
-     "Correct 2009 model year for Alcantara interior.",
-     "Clean Carfax; prior owner vouches for quality."
+     "Genuine Scuderia variant, not base F430 coupe.",
+     "Extremely rare color: only 30-45 Grigio Silverstone.",
+     "2009 Alcantara interior preferable to 2008 variant.",
+     "14,000 miles; clean Carfax; complete factory spec."
     ],
     "cons": [
-     "Service records absent; F1 gearbox clutch wear unverified.",
-     "F430 exhaust manifold crack risk; PPI listen essential.",
-     "Carbon-ceramic brakes wear unknown; replacement costs ~$12k.",
-     "Premium ($535k) evaporates if PPI uncovers major issues."
+     "F1 gearbox actuator/clutch health unknown; specialist PPI.",
+     "Exhaust manifolds: common F430 signature failure unaddressed.",
+     "Carbon-ceramic brakes: wear status unknown, $12k replacement.",
+     "Dealer sourced: no long-term provenance premium basis."
     ],
     "warnings": [
      "We have no past sales of this exact gearbox or version to price from.",
@@ -104,7 +104,7 @@
      "Few sales of this exact version, so the estimate also uses related versions."
     ],
     "desk": null,
-    "views": 9643,
+    "views": 9883,
     "n_bids": 1,
     "n_bidders": 1,
     "bids": [
@@ -136,7 +136,7 @@
    "bid": 200000,
    "end": 1798481700,
    "no_reserve": false,
-   "watchers": 1681,
+   "watchers": 1684,
    "ref": 345000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -167,7 +167,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 12591,
+    "views": 12729,
     "n_bids": 5,
     "n_bidders": 4,
     "bids": [
@@ -620,7 +620,7 @@
    "bid": 126001,
    "end": 1798484460,
    "no_reserve": false,
-   "watchers": 1235,
+   "watchers": 1243,
    "ref": 158000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -637,23 +637,22 @@
     "ai_est": 158000,
     "why": "Ordinary TR; undisclosed silver-to-yellow color change plus Canada location discount tape median.",
     "pros": [
-     "23k miles; pristine time-capsule condition for 1987",
-     "Factory manual gearbox; gated shifter; original architecture",
-     "Clean Carfax; no accidents, salvage, or liens",
-     "Recent 2025 belt service documented and completed"
+     "Genuine 23k-mile example; rare low-usage time-capsule condition",
+     "Manual transmission preferred variant; clean title and Carfax",
+     "Completed recent full mechanical service, under 100 miles"
     ],
     "cons": [
-     "Repaint (silver-to-yellow) undisclosed; seller confirms but date, details unresolved",
-     "Chassis corrosion remediation unverified; no photos or treatment-scope documentation",
-     "Belt service incomplete; tensioner, seals, differential work status unclear",
-     "Canada location; 5-15% discount; prior sale relist; import tariffs"
+     "Repainted yellow from original silver; lost originality premium",
+     "Corrosion remediation and service details unconfirmed by seller",
+     "Prior sale by same seller failed to complete",
+     "Canada location: 10% tariff plus $1.8k import fees"
     ],
     "warnings": [
      "This car was listed before and did not sell.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9737,
+    "views": 9927,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -682,7 +681,7 @@
    "bid": 201777,
    "end": 1798484520,
    "no_reserve": false,
-   "watchers": 1007,
+   "watchers": 1011,
    "ref": 290000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -699,15 +698,16 @@
     "ai_est": 290000,
     "why": "Recent tape rerate overrides stale baseline; anchor dispersed median ~$300k, slight mileage trim",
     "pros": [
-     "Documented 1-of-4 standard ACR rarity per FCA records.",
-     "11,000 miles, climate-controlled storage, show-prepared; exceptional preservation.",
-     "Stryker Orange paint praised by factory production builder.",
-     "Recent comparables cleared $255k; current bid 21% below."
+     "11k miles, climate-stored, show-ready: exceptionally rare time-capsule.",
+     "Stryker Orange: documented rarest, most desirable Gen5 color.",
+     "Current bid 21% below recent $255k comparable sales.",
+     "Clean title, no-accident history, strong ownership documentation."
     ],
     "cons": [
-     "Brake pads unreplaced since ownership; ~$3k service deferred.",
-     "Standard ACR, not Extreme; market prefers Extreme aero.",
-     "Rarity claim (1 of 4) lacks in-listing documentation."
+     "Standard ACR, not Extreme: market materially prefers Extreme package.",
+     "Brake pads unreplaced; deferred maintenance on performance car.",
+     "Market conflicted: recent tape $255k vs. current bid $201k.",
+     "1 of 4 claim needs production-doc verification for value."
     ],
     "warnings": [
      "Few sales of this exact version, so the estimate also uses related versions.",
@@ -715,7 +715,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 8754,
+    "views": 8858,
     "n_bids": 9,
     "n_bidders": 5,
     "bids": [
@@ -809,7 +809,7 @@
    "bid": 245000,
    "end": 1798484820,
    "no_reserve": false,
-   "watchers": 1505,
+   "watchers": 1506,
    "ref": 352000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -826,22 +826,20 @@
     "ai_est": 352000,
     "why": "Special-order Exclusive 964 Turbo, but dealer flip, dispersed tape; hype discounted, below p90",
     "pros": [
-     "Sonderwunschprogramm interior\u2014factory-documented rare variant",
-     "44k miles shows exceptional time-capsule preservation",
-     "Clean Carfax with no reported accidents",
-     "5-speed manual turbo, Guards Red, desirable configuration"
+     "Sonderwunsch interior (gray leather, red piping)\u2014documented rare spec",
+     "44k miles, clean Carfax, no reported accident history",
+     "Well-detailed presentation, original cosmoline preserved on undercarriage"
     ],
     "cons": [
-     "Dealer flip with no long-term ownership history",
-     "Original paint status not explicitly confirmed by seller",
-     "No documented service since 2022; major items unaddressed",
-     "Pre-2018 ownership and maintenance history entirely undocumented"
+     "Sparse service docs (clutch 2018, AC 2022, then gap)",
+     "Acknowledged bolster/piping wear contradicts pristine condition claims",
+     "Dealer flip, no long-term tenure; elevated bid-support risk"
     ],
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9840,
+    "views": 9892,
     "n_bids": 8,
     "n_bidders": 4,
     "bids": [
@@ -1003,7 +1001,7 @@
   {
    "title": "34k-Mile 1997 Chevrolet Corvette Coupe",
    "url": "https://bringatrailer.com/listing/1997-chevrolet-corvette-coupe-33/",
-   "bid": 11000,
+   "bid": 11250,
    "end": 1798485360,
    "no_reserve": true,
    "watchers": null,
@@ -1108,7 +1106,7 @@
   {
    "title": "2023 Wolf Racing Cars GB08 Thunder",
    "url": "https://bringatrailer.com/listing/2023-wolf-gb08-thunder/",
-   "bid": 12000,
+   "bid": 12333,
    "end": 1798485840,
    "no_reserve": false,
    "watchers": null,
@@ -1153,7 +1151,7 @@
   {
    "title": "1985 Chevrolet Camaro IROC-Z",
    "url": "https://bringatrailer.com/listing/1985-chevrolet-camaro-z28-iroc-z-40/",
-   "bid": 15000,
+   "bid": 15250,
    "end": 1798485960,
    "no_reserve": false,
    "watchers": null,
@@ -1348,7 +1346,7 @@
   {
    "title": "1970 Chevrolet Corvette Coupe 4-Speed",
    "url": "https://bringatrailer.com/listing/1970-chevrolet-corvette-coupe-67/",
-   "bid": 26000,
+   "bid": 26250,
    "end": 1798486860,
    "no_reserve": true,
    "watchers": null,
@@ -1428,15 +1426,16 @@
     "ai_est": 131000,
     "why": "Recent tape runs above stale baseline; higher miles, track use, replacement engine offset",
     "pros": [
-     "G6 engine replacement: final 991.1 revision, documented in records.",
-     "Factory Sport Chrono, front-axle lift, LED PDLS+, Light Design.",
-     "First owner tracked competently; clean undercarriage, expert service history."
+     "G6 replacement engine: final 991.1 revision, 19k miles post-installation",
+     "Only 37k miles; full PPF, Pilot Sport 4S tires",
+     "Extensive service documentation; professional track-maintenance executed well throughout",
+     "Clean undercarriage/suspension; expert reviewer confirms competent track maintenance"
     ],
     "cons": [
-     "Engine replacement warranty paperwork missing; documentation incomplete despite stamp.",
-     "First owner tracked car; suspension/brake wear history uncertain.",
-     "Aftermarket Soul exhaust; original headers/catalytic converters originality unconfirmed.",
-     "Quick current-owner flip; PDK variant pricing ambiguous in market."
+     "Engine replacement unverified: no factory warranty/service paperwork documented",
+     "Unresolved: Seller denied track use; service records prove otherwise",
+     "Market skepticism evident: 33% below $185k recent comparable sales",
+     "Brief current-owner tenure; rapid sale post-exhaust upgrade suggests concern"
     ],
     "warnings": [
      "We have no past sales of this exact gearbox or version to price from.",
@@ -1901,7 +1900,7 @@
     ],
     "warnings": [],
     "desk": null,
-    "views": 2613,
+    "views": 2627,
     "n_bids": 5,
     "n_bidders": 5,
     "bids": [
@@ -2081,7 +2080,7 @@
    "bid": 150000,
    "end": 1798488780,
    "no_reserve": false,
-   "watchers": 447,
+   "watchers": 450,
    "ref": 52000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2116,7 +2115,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 2656,
+    "views": 2671,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2277,7 +2276,7 @@
   {
    "title": "2004 Lexus LS430 Ultra Luxury Package",
    "url": "https://bringatrailer.com/listing/2004-lexus-ls430-89/",
-   "bid": 9500,
+   "bid": 11000,
    "end": 1798489320,
    "no_reserve": true,
    "watchers": null,
@@ -2325,7 +2324,7 @@
    "bid": 222222,
    "end": 1798489500,
    "no_reserve": true,
-   "watchers": 925,
+   "watchers": 926,
    "ref": 272000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2357,7 +2356,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 7644,
+    "views": 7692,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2503,7 +2502,7 @@
   {
    "title": "47k-Mile 2009 Mercedes-Benz SL550",
    "url": "https://bringatrailer.com/listing/2009-mercedes-benz-sl550-144/",
-   "bid": 5550,
+   "bid": 5650,
    "end": 1798489980,
    "no_reserve": false,
    "watchers": null,
@@ -2551,7 +2550,7 @@
    "bid": 55000,
    "end": 1798490100,
    "no_reserve": false,
-   "watchers": 1273,
+   "watchers": 1275,
    "ref": 87000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2585,7 +2584,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5668,
+    "views": 5711,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2629,7 +2628,7 @@
    "bid": 24000,
    "end": 1798490220,
    "no_reserve": false,
-   "watchers": 791,
+   "watchers": 794,
    "ref": 26500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2661,7 +2660,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4399,
+    "views": 4435,
     "n_bids": 8,
     "n_bidders": 6,
     "bids": [
@@ -2721,7 +2720,7 @@
    "bid": 6300,
    "end": 1798490340,
    "no_reserve": false,
-   "watchers": 465,
+   "watchers": 467,
    "ref": 38000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2753,7 +2752,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4073,
+    "views": 4115,
     "n_bids": 7,
     "n_bidders": 5,
     "bids": [
