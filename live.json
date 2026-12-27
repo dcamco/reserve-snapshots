@@ -1,8 +1,66 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T11:02:14.131559-06:00",
- "bid_at": 1798390934.107497,
+ "generated_at": "2026-12-27T12:00:39.070181-06:00",
+ "bid_at": 1798394439.0643861,
  "near_close_hours": 2,
  "hours": 24.0,
- "lots": []
+ "lots": [
+  {
+   "title": "1,100-Mile 2021 Lamborghini Aventador LP770-4 SVJ Roadster",
+   "url": "https://bringatrailer.com/listing/2021-lamborghini-aventador-lp770-4-svj-roadster-16/",
+   "bid": 1100000,
+   "end": 1798480800,
+   "no_reserve": false,
+   "watchers": 843,
+   "ref": 1450000,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 76,
+   "tracked": true,
+   "car_id": "lamborghini-aventador",
+   "detail": {
+    "miles": null,
+    "gearbox": "automated",
+    "vin": "ZHWUN6ZD2MLA10314",
+    "n_comps": 29,
+    "p_sold": 0.72,
+    "comps_est": 860000,
+    "ai_est": 1450000,
+    "why": "Time-capsule 1,100mi rare SVJ Roadster; recent tape far above stale baseline; anchor top of distribution",
+    "pros": [
+     "1,100 miles on 2021 \u2014 time-capsule rarity",
+     "CPO warranty through mid-2027 \u2014 residual protection",
+     "SVJ Roadster rarity: final gen, ~800 produced",
+     "Stock original; clean Carfax; no accidents"
+    ],
+    "cons": [
+     "Mileage claim vague \u2014 no ECU scan provided",
+     "Dealer flip \u2014 no long-term owner provenance",
+     "24% below hammer \u2014 market signals risk/uncertainty",
+     "No PPI documented; $20-30k variance potential"
+    ],
+    "warnings": [
+     "Few sales of this exact version, so the estimate also uses related versions."
+    ],
+    "desk": null,
+    "views": 7399,
+    "n_bids": 3,
+    "n_bidders": 3,
+    "bids": [
+     [
+      1797530715,
+      200
+     ],
+     [
+      1797531086,
+      669420
+     ],
+     [
+      1797534611,
+      900000
+     ]
+    ]
+   }
+  }
+ ]
 }
