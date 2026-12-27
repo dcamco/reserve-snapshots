@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T16:01:41.623117-06:00",
- "bid_at": 1798408861.2103171,
+ "generated_at": "2026-12-27T17:02:47.686155-06:00",
+ "bid_at": 1798412528.785234,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -11,7 +11,7 @@
    "bid": 1100000,
    "end": 1798480800,
    "no_reserve": false,
-   "watchers": 865,
+   "watchers": 872,
    "ref": 1450000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -43,7 +43,7 @@
      "Few sales of this exact version, so the estimate also uses related versions."
     ],
     "desk": null,
-    "views": 8015,
+    "views": 8249,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -65,14 +65,14 @@
   {
    "title": "14k-Mile 2009 Ferrari 430 Scuderia",
    "url": "https://bringatrailer.com/listing/2009-ferrari-430-scuderia-24/",
-   "bid": 540000,
+   "bid": 550000,
    "end": 1798481100,
    "no_reserve": false,
    "watchers": 1322,
    "ref": 180000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 300,
+   "deal_pct": 306,
    "tracked": true,
    "car_id": "ferrari-f430",
    "detail": {
@@ -136,7 +136,7 @@
    "bid": 200000,
    "end": 1798481700,
    "no_reserve": false,
-   "watchers": 1684,
+   "watchers": 1690,
    "ref": 345000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -153,21 +153,18 @@
     "ai_est": 345000,
     "why": "Rare low-mile WLS near p90, but euro-market and unresolved provenance/docs cap upside",
     "pros": [
-     "20k miles; original paint; manual transmission",
-     "Factory WLS/lowering documented on original invoice",
-     "Leak-down test passed; recent Porsche Classic service",
-     "Sales invoices present; paint meter readings confirm original"
+     "Genuine WLS factory variant: 1-of-~22 for 1991, fully documented.",
+     "32k km, 20k miles on 1991 Turbo: time-capsule mileage."
     ],
     "cons": [
-     "Dealer flip; no long-term-owner provenance; high pair ratio",
-     "Euro-market RoW car; 5-15% discount; registration friction",
-     "Pre-import history gap; 34-year ownership minimally documented"
+     "Grey-market European origin: standard 5-15% discount, limited bidder pool.",
+     "Dealer flip, no long-term tenure; 2,600-lot professional seller inventory."
     ],
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 12729,
+    "views": 12851,
     "n_bids": 5,
     "n_bidders": 4,
     "bids": [
@@ -212,7 +209,7 @@
   {
    "title": "1973 Ferrari Dino 246 GTS",
    "url": "https://bringatrailer.com/listing/1973-ferrari-dino-246-gts-21/",
-   "bid": 270000,
+   "bid": 275000,
    "end": 1798482600,
    "no_reserve": false,
    "watchers": null,
@@ -347,7 +344,7 @@
   {
    "title": "1976 Honda CB750",
    "url": "https://bringatrailer.com/listing/1976-honda-cb750-36/",
-   "bid": 10500,
+   "bid": 10750,
    "end": 1798483380,
    "no_reserve": true,
    "watchers": null,
@@ -527,7 +524,7 @@
   {
    "title": "1993 Daihatsu Hijet 4WD 4-Speed",
    "url": "https://bringatrailer.com/listing/1993-daihatsu-hijet-8/",
-   "bid": 3800,
+   "bid": 3925,
    "end": 1798484100,
    "no_reserve": true,
    "watchers": null,
@@ -572,7 +569,7 @@
   {
    "title": "2017 Audi Q7 3.0T Prestige",
    "url": "https://bringatrailer.com/listing/2017-audi-q7-34/",
-   "bid": 10000,
+   "bid": 10250,
    "end": 1798484280,
    "no_reserve": true,
    "watchers": null,
@@ -620,7 +617,7 @@
    "bid": 126001,
    "end": 1798484460,
    "no_reserve": false,
-   "watchers": 1243,
+   "watchers": 1249,
    "ref": 158000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -652,7 +649,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9927,
+    "views": 10030,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -776,7 +773,7 @@
   {
    "title": "Single-Family-Owned 2006 Cadillac XLR Star Black Limited Edition",
    "url": "https://bringatrailer.com/listing/2006-cadillac-xlr-76/",
-   "bid": 12500,
+   "bid": 13450,
    "end": 1798484700,
    "no_reserve": false,
    "watchers": null,
@@ -809,7 +806,7 @@
    "bid": 245000,
    "end": 1798484820,
    "no_reserve": false,
-   "watchers": 1506,
+   "watchers": 1511,
    "ref": 352000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -839,7 +836,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9892,
+    "views": 9932,
     "n_bids": 8,
     "n_bidders": 4,
     "bids": [
@@ -926,7 +923,7 @@
   {
    "title": "2024 Mini Cooper Hardtop 2-Door 6-Speed",
    "url": "https://bringatrailer.com/listing/2024-mini-cooper/",
-   "bid": 2800,
+   "bid": 5900,
    "end": 1798485060,
    "no_reserve": false,
    "watchers": null,
@@ -1091,7 +1088,7 @@
   {
    "title": "47k-Mile 2004 Mercedes-Benz C230 Kompressor Sport Sedan",
    "url": "https://bringatrailer.com/listing/2004-mercedes-benz-c230-kompressor-sport-sedan-8/",
-   "bid": 2800,
+   "bid": 2900,
    "end": 1798485720,
    "no_reserve": true,
    "watchers": null,
@@ -1316,7 +1313,7 @@
   {
    "title": "2017 Mercedes-Benz C63 S AMG Cabriolet",
    "url": "https://bringatrailer.com/listing/2017-mercedes-benz-c63-s-amg-cabriolet-7/",
-   "bid": 12500,
+   "bid": 13500,
    "end": 1798486740,
    "no_reserve": false,
    "watchers": null,
@@ -1331,7 +1328,7 @@
   {
    "title": "4.6L-Powered 1953 Ford F-100",
    "url": "https://bringatrailer.com/listing/1953-ford-f-100-95/",
-   "bid": 21250,
+   "bid": 22250,
    "end": 1798486800,
    "no_reserve": false,
    "watchers": null,
@@ -1361,7 +1358,7 @@
   {
    "title": "1949 Diamond T 306 Stake-Bed Truck",
    "url": "https://bringatrailer.com/listing/1949-diamond-t-model-306-truck/",
-   "bid": 5000,
+   "bid": 5100,
    "end": 1798486920,
    "no_reserve": false,
    "watchers": null,
@@ -1409,7 +1406,7 @@
    "bid": 123991,
    "end": 1798487100,
    "no_reserve": false,
-   "watchers": 1057,
+   "watchers": 1059,
    "ref": 131000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1442,7 +1439,7 @@
      "Recent sales run above our comps model, so its number may be low."
     ],
     "desk": null,
-    "views": 6205,
+    "views": 6267,
     "n_bids": 9,
     "n_bidders": 3,
     "bids": [
@@ -1503,7 +1500,7 @@
   {
    "title": "1957 Dodge W200 Power Wagon V8 4\u00d74 4-Speed",
    "url": "https://bringatrailer.com/listing/1957-dodge-power-wagon-17/",
-   "bid": 6500,
+   "bid": 6666,
    "end": 1798487220,
    "no_reserve": true,
    "watchers": null,
@@ -1518,7 +1515,7 @@
   {
    "title": "41k-Mile 2016 Porsche Panamera GTS",
    "url": "https://bringatrailer.com/listing/2016-porsche-panamera-gts-20/",
-   "bid": 19000,
+   "bid": 22000,
    "end": 1798487280,
    "no_reserve": false,
    "watchers": null,
@@ -1683,7 +1680,7 @@
   {
    "title": "Modified 1967 Porsche 912 Coupe 5-Speed",
    "url": "https://bringatrailer.com/listing/1967-porsche-912-coupe-105/",
-   "bid": 11000,
+   "bid": 11500,
    "end": 1798487940,
    "no_reserve": false,
    "watchers": null,
@@ -1701,7 +1698,7 @@
    "bid": 20250,
    "end": 1798488060,
    "no_reserve": false,
-   "watchers": 836,
+   "watchers": 844,
    "ref": 39500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1731,7 +1728,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4004,
+    "views": 4104,
     "n_bids": 9,
     "n_bidders": 7,
     "bids": [
@@ -1837,7 +1834,7 @@
   {
    "title": "1964 BMW R69S",
    "url": "https://bringatrailer.com/listing/1964-bmw-r69s-19/",
-   "bid": 10000,
+   "bid": 15500,
    "end": 1798488360,
    "no_reserve": false,
    "watchers": null,
@@ -1870,7 +1867,7 @@
    "bid": 28250,
    "end": 1798488480,
    "no_reserve": false,
-   "watchers": 451,
+   "watchers": 452,
    "ref": null,
    "ref_src": null,
    "ref_conf": null,
@@ -1887,20 +1884,20 @@
     "ai_est": null,
     "why": null,
     "pros": [
-     "One owner, 16,000 miles, documented April 2003 build",
-     "Manual 6-speed transmission\u2014market rarity and strong collector demand",
-     "Clean Carfax; no accident history documented",
-     "SVT authenticity confirmed; factory certificate included"
+     "16k miles: extreme time-capsule spec for 2003 car",
+     "One-owner genuine supercharged manual Cobra Convertible",
+     "Clean Carfax and SVT Certificate of Authenticity included",
+     "Factory supercharger + six-speed manual = core desirability"
     ],
     "cons": [
-     "Original fluid maintenance history unanswered by seller",
-     "No driving video; engine and transmission unverified",
-     "Service records absent; timing chain/belt status unknown",
-     "23-year-old soft-top age and condition undisclosed"
+     "No service records; seller dodged original fluids question",
+     "Reproduction window sticker signals missing/replaced original items",
+     "Seller ignored undercarriage photo request; condition unverified",
+     "No recent comps; model trades sluggish (57% P sold)"
     ],
     "warnings": [],
     "desk": null,
-    "views": 2627,
+    "views": 2647,
     "n_bids": 5,
     "n_bidders": 5,
     "bids": [
@@ -1978,7 +1975,7 @@
    "bid": 168000,
    "end": 1798488720,
    "no_reserve": false,
-   "watchers": 1235,
+   "watchers": 1238,
    "ref": 125000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1995,15 +1992,16 @@
     "ai_est": 125000,
     "why": "Trophy: rare 000 Package, 90-mi time-capsule manual; price above p90 near tape top",
     "pros": [
-     "90-mile time-capsule; PPF, factory warranty through April",
-     "Manual 6-speed transmission rare in modern Spyders; premium",
-     "Bespoke Brewster Green + Ascot Brown plaid leather"
+     "Manual transmission plus Exclusive Manufaktur colors\u2014true collector-tier rarity.",
+     "90-mile time-capsule condition plus PPF plus April 2027 warranty.",
+     "Complete provenance: window sticker, Manufaktur cert, original parts.",
+     "Carbon buckets, LSD, GT4 intake confirm real performance credentials."
     ],
     "cons": [
-     "Relist after prior sale collapsed\u2014prior bidders walked",
-     "Painted Fuch-wheels actively disliked by knowledgeable buyers overall",
-     "90-mile storage car; soft-top + 4.0 engine unverified PPI",
-     "Current bid $167k above model P90; hype-driven premium"
+     "RELIST: prior sale failed\u2014same seller, market priced caution.",
+     "4.0 engine-failure tail-risk on some track examples; PPI critical.",
+     "90 miles/three-year hold signals speculation; track-abuse inspection mandatory.",
+     "Plaid inserts plus painted wheels polarizing; ~$3k revert cost."
     ],
     "warnings": [
      "This car was listed before and did not sell.",
@@ -2011,7 +2009,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 8679,
+    "views": 8779,
     "n_bids": 14,
     "n_bidders": 9,
     "bids": [
@@ -2080,7 +2078,7 @@
    "bid": 150000,
    "end": 1798488780,
    "no_reserve": false,
-   "watchers": 450,
+   "watchers": 452,
    "ref": 52000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2097,16 +2095,14 @@
     "ai_est": 52000,
     "why": "Rare 403-mi Edition 8 commemorative trophy; recent tape re-rate, price top of distribution",
     "pros": [
-     "403 miles\u2014essentially brand new, time-capsule condition.",
-     "Edition 8 final V8\u2014documented production variant rarity.",
-     "Julep paint, Imperial Blue interior\u2014rare factory options.",
-     "Clean Carfax, factory checkover, warranty through 2027."
+     "403 miles; factory condition, essentially unworn time-capsule.",
+     "Warranty through Nov 2027; Bentley service-vetted condition.",
+     "Edition 8 final V8 variant; end-of-line significance."
     ],
     "cons": [
-     "Seller 35% of thread; high promotional behavior undermines credibility.",
-     "Model comps invalid; can't anchor valuation to recent sales.",
-     "No third-party inspection or comprehensive service records provided.",
-     "50% discount from MSRP; investigate cause before bid escalation."
+     "51% depreciation from $309,250 MSRP; steep first-year loss.",
+     "Comparable sales data too thin; market price unverified.",
+     "Warranty expires Nov 2027; Bentley out-of-warranty maintenance expensive."
     ],
     "warnings": [
      "Few sales of this exact version, so the estimate also uses related versions.",
@@ -2115,7 +2111,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 2671,
+    "views": 2685,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2156,7 +2152,7 @@
   {
    "title": "AM General HMMWV M1045A2",
    "url": "https://bringatrailer.com/listing/am-general-hmmwv-8/",
-   "bid": 8400,
+   "bid": 8500,
    "end": 1798488900,
    "no_reserve": false,
    "watchers": null,
@@ -2171,7 +2167,7 @@
   {
    "title": "2005 Saab 9-3 Aero Convertible 5-Speed",
    "url": "https://bringatrailer.com/listing/2005-saab-9-3-29/",
-   "bid": 5000,
+   "bid": 5100,
    "end": 1798488900,
    "no_reserve": true,
    "watchers": null,
@@ -2201,7 +2197,7 @@
   {
    "title": "1958 Edsel Villager Wagon",
    "url": "https://bringatrailer.com/listing/1958-edsel-villager-2/",
-   "bid": 14000,
+   "bid": 14250,
    "end": 1798489020,
    "no_reserve": false,
    "watchers": null,
@@ -2324,7 +2320,7 @@
    "bid": 222222,
    "end": 1798489500,
    "no_reserve": true,
-   "watchers": 926,
+   "watchers": 927,
    "ref": 272000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2341,22 +2337,22 @@
     "ai_est": 272000,
     "why": "Rare final-edition Type S time-capsule at 1,700mi; trophy-priced at/above p90, minor dings fixed-dollar.",
     "pros": [
-     "Type S rarity: 1-of-350, complete carbon, ceramic brakes",
-     "1,700 miles on 4-year-old chassis; exceptional time-capsule condition",
-     "Three Carfax oil changes, hood PDR disclosed, clean title",
-     "Lightweight Package, window sticker preserved; complete spec integrity"
+     "Type S rarity plus 1,700 miles equals trophy time-capsule",
+     "Full carbon fiber package, ceramic brakes meet core requirements",
+     "Clean Carfax, documented maintenance, PDR hood dent with photo proof",
+     "Factory battery tender, cover included, extensive PPF protection included"
     ],
     "cons": [
-     "Dealer flip: 2-month ownership; seller actively cycles premium cars",
-     "Tires original, 5+ years old; replacement ~$1.5k",
-     "Hybrid motor system unverified; PPI-only check required; unknown risk",
-     "Cosmetic work evident: hood PDR, PPF edges, lip scuffs"
+     "Dealer flip pattern in months suggests no ownership confidence",
+     "PPF coverage details unclear; tires original, 5 years aged",
+     "Bid 18% under hammer; premium spec commands limited upside",
+     "Short tenure, dealer flip, hybrid system unchecked for durability"
     ],
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 7692,
+    "views": 7772,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2442,7 +2438,7 @@
   {
    "title": "2006 Mercedes-Benz SL55 AMG",
    "url": "https://bringatrailer.com/listing/2006-mercedes-benz-sl55-amg-61/",
-   "bid": 17000,
+   "bid": 17250,
    "end": 1798489740,
    "no_reserve": true,
    "watchers": null,
@@ -2457,7 +2453,7 @@
   {
    "title": "2026 Chevrolet Corvette Stingray Coupe 2LT",
    "url": "https://bringatrailer.com/listing/2026-chevrolet-corvette-stingray-7/",
-   "bid": 50000,
+   "bid": 53000,
    "end": 1798489800,
    "no_reserve": false,
    "watchers": null,
@@ -2550,7 +2546,7 @@
    "bid": 55000,
    "end": 1798490100,
    "no_reserve": false,
-   "watchers": 1275,
+   "watchers": 1283,
    "ref": 87000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2584,7 +2580,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5711,
+    "views": 5758,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -2628,7 +2624,7 @@
    "bid": 24000,
    "end": 1798490220,
    "no_reserve": false,
-   "watchers": 794,
+   "watchers": 795,
    "ref": 26500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2645,22 +2641,23 @@
     "ai_est": 26500,
     "why": "Ordinary modified C5 Z06, no cats; anchor tape median, dock aftermarket undocumented mods",
     "pros": [
-     "45k genuine miles on 20-year-old car \u2014 time-capsule rarity",
-     "Service documented: cam, lifters, springs, differential rebuild, post-break-in completed",
-     "Manual transmission, smooth clutch, no electrical/water damage, AC/heat works"
+     "Exceptional 45k miles for age; standard mileage premium applies",
+     "Documented cam, valve springs, lifters, diff rebuild post-break-in; dyno-verified",
+     "Manual transmission; electrical/HVAC functional, fresh slave cylinder upgrade",
+     "Market escalating; last 3 prints +68%; baseline anchor undervalued"
     ],
     "cons": [
-     "Catalytic converters removed \u2014 $3-5k liability to restore, resale risk",
-     "Relist (prior sale failed); open recall unaddressed \u2014 market doubt",
-     "Mystery parts: Holley rails, LS1 intake swap, unverified clutch",
-     "Pre-ownership engine work undocumented; no long-term service history provenance"
+     "Cats removed; seller doesn't explain resale/emissions concern",
+     "Factory heads uncertain; LS1 intake flagged odd; clutch unknown",
+     "Pre-ownership cam work incomplete; dyno available but parts unknown",
+     "Unresolved Carfax recall; parasitic electrical drain undiagnosed"
     ],
     "warnings": [
      "This car was listed before and did not sell.",
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4435,
+    "views": 4473,
     "n_bids": 8,
     "n_bidders": 6,
     "bids": [
@@ -2720,7 +2717,7 @@
    "bid": 6300,
    "end": 1798490340,
    "no_reserve": false,
-   "watchers": 467,
+   "watchers": 468,
    "ref": 38000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2752,7 +2749,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4115,
+    "views": 4165,
     "n_bids": 7,
     "n_bidders": 5,
     "bids": [
@@ -2865,7 +2862,7 @@
   {
    "title": "4.6L-Powered 1995 Land Rover Range Rover County Classic SWB",
    "url": "https://bringatrailer.com/listing/1995-land-rover-range-rover-county-classic-3-3/",
-   "bid": 6500,
+   "bid": 7000,
    "end": 1798490640,
    "no_reserve": true,
    "watchers": null,
@@ -2910,7 +2907,7 @@
   {
    "title": "35k-Mile 2020 Bentley Continental GT V8 Coupe",
    "url": "https://bringatrailer.com/listing/2020-bentley-continental-gt-v8-18/",
-   "bid": 55000,
+   "bid": 57500,
    "end": 1798490820,
    "no_reserve": false,
    "watchers": null,
