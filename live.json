@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T16:03:29.664825-06:00",
- "bid_at": 1798495371.9643872,
+ "generated_at": "2026-12-28T17:02:42.646769-06:00",
+ "bid_at": 1798498919.900194,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -11,7 +11,7 @@
    "bid": 620000,
    "end": 1798567200,
    "no_reserve": false,
-   "watchers": 1477,
+   "watchers": 1488,
    "ref": 525000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -41,7 +41,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9214,
+    "views": 9463,
     "n_bids": 12,
     "n_bidders": 6,
     "bids": [
@@ -189,7 +189,7 @@
   {
    "title": "2023 Porsche Cayenne Platinum Edition",
    "url": "https://bringatrailer.com/listing/2023-porsche-cayenne-14/",
-   "bid": 27000,
+   "bid": 28500,
    "end": 1798567620,
    "no_reserve": false,
    "watchers": null,
@@ -264,7 +264,7 @@
   {
    "title": "1996 Ford F-250 XLT SuperCab 7.5L 4\u00d74",
    "url": "https://bringatrailer.com/listing/1996-ford-f-250-224/",
-   "bid": 5100,
+   "bid": 5500,
    "end": 1798567920,
    "no_reserve": false,
    "watchers": null,
@@ -485,7 +485,7 @@
   {
    "title": "2013 Land Rover LR2 HSE Lux",
    "url": "https://bringatrailer.com/listing/2013-land-rover-lr2-5-2/",
-   "bid": 1300,
+   "bid": 1750,
    "end": 1798568700,
    "no_reserve": true,
    "watchers": null,
@@ -545,7 +545,7 @@
   {
    "title": "1992 Honda Civic SiR-S Hatchback 5-Speed",
    "url": "https://bringatrailer.com/listing/1992-honda-civic-58/",
-   "bid": 14500,
+   "bid": 16000,
    "end": 1798568940,
    "no_reserve": false,
    "watchers": null,
@@ -608,7 +608,7 @@
    "bid": 22500,
    "end": 1798569120,
    "no_reserve": false,
-   "watchers": 1413,
+   "watchers": 1425,
    "ref": 56500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -625,21 +625,22 @@
     "ai_est": 56500,
     "why": "Tape median ~$64k, below baseline; TMU, deferred maintenance, unreplaced cracked fuel lines deduct dollars",
     "pros": [
-     "Manual transmission, SC desirable, Petrol Blue, Fuchs wheels original",
-     "Service records document history; matching numbers verified by community",
-     "Post-restoration will be valuable; 3.0L respected; solid platform"
+     "SC model well-regarded; manual transmission desirable among enthusiasts",
+     "Petrol Blue Metallic; Fuchs original; thread calls color great",
+     "Heat exchangers original, clean; thread notes not beat up",
+     "SC platform solid for restoration; torquey, fun characteristics noted"
     ],
     "cons": [
-     "Mileage revised twice, odometer inop 2007, no compression tests",
-     "$14k+ deferred maintenance: fuel lines, AC, seals, paint work",
-     "Seven year storage gap; exterior signals neglect; paint undocumented",
-     "Cracked fuel lines unreplaced; brake system condition unknown; risky"
+     "Mileage unverified: seller revised estimate 30k\u219250k; promised tests failed",
+     "Engine pulled early 2000s; no compression/leak-down tests available",
+     "Cracked fuel lines, brake lines, seals, AC, paint deferred",
+     "Storage damage evident; dealer flip; minimal actual work done"
     ],
     "warnings": [
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 7063,
+    "views": 7207,
     "n_bids": 5,
     "n_bidders": 5,
     "bids": [
@@ -837,7 +838,7 @@
    "bid": 90000,
    "end": 1798569780,
    "no_reserve": false,
-   "watchers": 1010,
+   "watchers": 1019,
    "ref": 117500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -869,7 +870,7 @@
      "The listing mentions past damage, and the estimate was cut for it."
     ],
     "desk": null,
-    "views": 4447,
+    "views": 4510,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -895,7 +896,7 @@
   {
    "title": "312-Powered 1954 Ford Crestline Sunliner",
    "url": "https://bringatrailer.com/listing/1954-ford-crestline-sunliner-5/",
-   "bid": 7500,
+   "bid": 7600,
    "end": 1798569840,
    "no_reserve": true,
    "watchers": null,
@@ -925,7 +926,7 @@
   {
    "title": "1951 Studebaker Commander Land Cruiser",
    "url": "https://bringatrailer.com/listing/1951-studebaker-land-cruiser/",
-   "bid": 6600,
+   "bid": 6700,
    "end": 1798569960,
    "no_reserve": false,
    "watchers": null,
@@ -1045,7 +1046,7 @@
   {
    "title": "Ex\u2013Al Scheib, 350-Powered 1934 Ford Phaeton Hot Rod",
    "url": "https://bringatrailer.com/listing/1934-ford-hot-rod-58/",
-   "bid": 12034,
+   "bid": 13400,
    "end": 1798570500,
    "no_reserve": false,
    "watchers": null,
@@ -1075,7 +1076,7 @@
   {
    "title": "1969 Toyota Land Cruiser FJ40 4-Speed",
    "url": "https://bringatrailer.com/listing/1969-toyota-land-cruiser-fj40-100/",
-   "bid": 8500,
+   "bid": 8700,
    "end": 1798570620,
    "no_reserve": false,
    "watchers": null,
@@ -1093,7 +1094,7 @@
    "bid": 70000,
    "end": 1798570680,
    "no_reserve": false,
-   "watchers": 1199,
+   "watchers": 1213,
    "ref": 182000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1127,7 +1128,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9086,
+    "views": 9409,
     "n_bids": 11,
     "n_bidders": 10,
     "bids": [
@@ -1214,7 +1215,7 @@
    "bid": 7000,
    "end": 1798570920,
    "no_reserve": false,
-   "watchers": 411,
+   "watchers": 416,
    "ref": 24133,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1246,7 +1247,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3455,
+    "views": 3498,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -1369,7 +1370,7 @@
   {
    "title": "2018 Chevrolet Silverado 2500HD WT 4\u00d74",
    "url": "https://bringatrailer.com/listing/2018-chevrolet-silverado-2500hd-2/",
-   "bid": 5949,
+   "bid": 6100,
    "end": 1798571280,
    "no_reserve": true,
    "watchers": null,
@@ -1459,7 +1460,7 @@
   {
    "title": "2021 Renegade Vienna 25VRML",
    "url": "https://bringatrailer.com/listing/2021-renegade-vienna-25vrml/",
-   "bid": 40000,
+   "bid": 41000,
    "end": 1798571640,
    "no_reserve": false,
    "watchers": null,
@@ -1522,7 +1523,7 @@
    "bid": 24000,
    "end": 1798571880,
    "no_reserve": false,
-   "watchers": 555,
+   "watchers": 557,
    "ref": 25328,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1555,7 +1556,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4960,
+    "views": 5007,
     "n_bids": 6,
     "n_bidders": 5,
     "bids": [
@@ -1724,7 +1725,7 @@
   {
    "title": "39k-Mile 2008 Volvo XC90 3.2",
    "url": "https://bringatrailer.com/listing/2008-volvo-xc90-5/",
-   "bid": 5500,
+   "bid": 5600,
    "end": 1798572480,
    "no_reserve": true,
    "watchers": null,
@@ -1787,7 +1788,7 @@
    "bid": 86000,
    "end": 1798572720,
    "no_reserve": false,
-   "watchers": 840,
+   "watchers": 843,
    "ref": 102000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1820,7 +1821,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4415,
+    "views": 4465,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -1906,7 +1907,7 @@
   {
    "title": "2004 Porsche 911 Carrera Cabriolet 6-Speed",
    "url": "https://bringatrailer.com/listing/2004-porsche-911-carrera-cabriolet-45/",
-   "bid": 11000,
+   "bid": 11250,
    "end": 1798573020,
    "no_reserve": true,
    "watchers": null,
@@ -2176,7 +2177,7 @@
   {
    "title": "42k-Mile 2006 Porsche 911 Carrera S Cabriolet 6-Speed",
    "url": "https://bringatrailer.com/listing/2006-porsche-911-carrera-s-cabriolet-150/",
-   "bid": 31161,
+   "bid": 31500,
    "end": 1798574100,
    "no_reserve": false,
    "watchers": null,
@@ -2239,7 +2240,7 @@
    "bid": 56789,
    "end": 1798574340,
    "no_reserve": false,
-   "watchers": 651,
+   "watchers": 654,
    "ref": 47000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2270,7 +2271,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 2733,
+    "views": 2752,
     "n_bids": 6,
     "n_bidders": 6,
     "bids": [
@@ -2364,14 +2365,14 @@
   {
    "title": "4,400-Mile 2018 Mercedes-AMG GT R",
    "url": "https://bringatrailer.com/listing/2018-mercedes-amg-gt-r-29/",
-   "bid": 151069,
+   "bid": 152500,
    "end": 1798574640,
    "no_reserve": false,
-   "watchers": 1018,
+   "watchers": 1027,
    "ref": 155000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 97,
+   "deal_pct": 98,
    "tracked": true,
    "car_id": "mercedes-amg-gt",
    "detail": {
@@ -2397,7 +2398,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5101,
+    "views": 5167,
     "n_bids": 12,
     "n_bidders": 6,
     "bids": [
@@ -2458,7 +2459,7 @@
    "bid": 86500,
    "end": 1798574700,
    "no_reserve": false,
-   "watchers": 1275,
+   "watchers": 1278,
    "ref": 123000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2490,7 +2491,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5796,
+    "views": 5830,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -2527,7 +2528,7 @@
   {
    "title": "1987 Porsche 944 5-Speed",
    "url": "https://bringatrailer.com/listing/1987-porsche-944-105/",
-   "bid": 6100,
+   "bid": 6500,
    "end": 1798574820,
    "no_reserve": true,
    "watchers": null,
@@ -2635,7 +2636,7 @@
    "bid": 200000,
    "end": 1798575240,
    "no_reserve": false,
-   "watchers": 950,
+   "watchers": 954,
    "ref": 245000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2667,7 +2668,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4407,
+    "views": 4436,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -2703,7 +2704,7 @@
    "bid": 3000,
    "end": 1798575360,
    "no_reserve": true,
-   "watchers": 444,
+   "watchers": 448,
    "ref": 9127,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2737,7 +2738,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 2843,
+    "views": 2885,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -2804,7 +2805,7 @@
   {
    "title": "30k-Mile 2000 Honda Civic Si",
    "url": "https://bringatrailer.com/listing/2000-honda-civic-si-444/",
-   "bid": 27777,
+   "bid": 28077,
    "end": 1798575600,
    "no_reserve": false,
    "watchers": null,
@@ -2867,7 +2868,7 @@
    "bid": 84000,
    "end": 1798575840,
    "no_reserve": true,
-   "watchers": 775,
+   "watchers": 777,
    "ref": 76000,
    "ref_src": "desk",
    "ref_conf": "A",
@@ -2904,7 +2905,7 @@
      "buy_if": "original selling dealer documents the 2018 fire as minor and professionally repaired, PPI finds no fire evidence in harness or engine bay and no electrical faults including the reverse-light circuit, and hammer at or below fair",
      "locked_at": "2026-12-23T08:07:03-06:00"
     },
-    "views": 4110,
+    "views": 4142,
     "n_bids": 8,
     "n_bidders": 7,
     "bids": [
