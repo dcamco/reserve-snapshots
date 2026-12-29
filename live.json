@@ -1,115 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T11:01:57.398354-06:00",
- "bid_at": 1798563680.554591,
+ "generated_at": "2026-12-29T12:02:19.672358-06:00",
+ "bid_at": 1798567303.923934,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
-  {
-   "title": "5k-Mile 2005 Ford GT",
-   "url": "https://bringatrailer.com/listing/2005-ford-gt-256/",
-   "bid": 636000,
-   "end": 1798567200,
-   "no_reserve": false,
-   "watchers": 1733,
-   "ref": 525000,
-   "ref_src": "AI",
-   "ref_conf": "B",
-   "deal_pct": 121,
-   "tracked": true,
-   "car_id": "ford-gt",
-   "detail": {
-    "miles": 5000,
-    "gearbox": "manual",
-    "vin": "1FAFP90S75Y400406",
-    "n_comps": 10,
-    "p_sold": 0.85,
-    "comps_est": 517193,
-    "ai_est": 525000,
-    "why": "Ordinary 5k-mile driver FGT; anchor tape median, no trophy tenure/variant trigger.",
-    "pros": [
-     "5k miles, manual, iconic Centennial White/blue stripes documented.",
-     "Original BBS wheels and spares included, preservation-focused presentation.",
-     "Clean Carfax with no reported accidents or damage."
-    ],
-    "cons": [
-     "Already 21% above hammer; buyer premium adds 10-15%.",
-     "Dealer flip, not collector-owned; no long-ownership story appeal."
-    ],
-    "warnings": [
-     "Recent sales of this model vary a lot, so treat the estimate as rough."
-    ],
-    "desk": null,
-    "views": 15800,
-    "n_bids": 12,
-    "n_bidders": 6,
-    "bids": [
-     [
-      1797905112,
-      20000
-     ],
-     [
-      1797906307,
-      444444
-     ],
-     [
-      1797910237,
-      501673
-     ],
-     [
-      1797910761,
-      555555
-     ],
-     [
-      1797912603,
-      600000
-     ],
-     [
-      1797912777,
-      601601
-     ],
-     [
-      1797942030,
-      602601
-     ],
-     [
-      1797979354,
-      605000
-     ],
-     [
-      1797985196,
-      606000
-     ],
-     [
-      1797986127,
-      607000
-     ],
-     [
-      1798039296,
-      610000
-     ],
-     [
-      1798136479,
-      620000
-     ]
-    ]
-   }
-  },
-  {
-   "title": "1986 Porsche 911 Turbo Coupe",
-   "url": "https://bringatrailer.com/listing/1986-porsche-911-turbo-coupe-89-2/",
-   "bid": 129930,
-   "end": 1798567260,
-   "no_reserve": false,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
   {
    "title": "1983 Pontiac Firebird SE",
    "url": "https://bringatrailer.com/listing/1983-pontiac-firebird-13/",
@@ -128,7 +23,7 @@
   {
    "title": "30k-Mile 2007 Ford Mustang GT Roush Stage 3 Roadster 5-Speed",
    "url": "https://bringatrailer.com/listing/2007-ford-mustang-roush-stage-3-roadster/",
-   "bid": 20000,
+   "bid": 21250,
    "end": 1798567380,
    "no_reserve": false,
    "watchers": null,
@@ -143,7 +38,7 @@
   {
    "title": "47k-Mile 1975 Chevrolet Corvette Coupe",
    "url": "https://bringatrailer.com/listing/1975-chevrolet-corvette-157/",
-   "bid": 22500,
+   "bid": 24351,
    "end": 1798567440,
    "no_reserve": false,
    "watchers": null,
@@ -158,7 +53,7 @@
   {
    "title": "2000 Jeep Wrangler Sport 4.0",
    "url": "https://bringatrailer.com/listing/2000-jeep-wrangler-140/",
-   "bid": 3850,
+   "bid": 5100,
    "end": 1798567500,
    "no_reserve": true,
    "watchers": null,
@@ -188,7 +83,7 @@
   {
    "title": "2023 Porsche Cayenne Platinum Edition",
    "url": "https://bringatrailer.com/listing/2023-porsche-cayenne-14/",
-   "bid": 37020,
+   "bid": 37500,
    "end": 1798567620,
    "no_reserve": false,
    "watchers": null,
@@ -203,7 +98,7 @@
   {
    "title": "389 Tri-Power-Equipped 1960 Pontiac Catalina Sport Sedan",
    "url": "https://bringatrailer.com/listing/1960-pontiac-catalina-30/",
-   "bid": 31500,
+   "bid": 35250,
    "end": 1798567680,
    "no_reserve": false,
    "watchers": null,
@@ -248,7 +143,7 @@
   {
    "title": "2019 Lincoln Navigator L Reserve 4\u00d74",
    "url": "https://bringatrailer.com/listing/2019-lincoln-navigator-l-2/",
-   "bid": 22500,
+   "bid": 28250,
    "end": 1798567860,
    "no_reserve": false,
    "watchers": null,
@@ -263,7 +158,7 @@
   {
    "title": "1996 Ford F-250 XLT SuperCab 7.5L 4\u00d74",
    "url": "https://bringatrailer.com/listing/1996-ford-f-250-224/",
-   "bid": 7800,
+   "bid": 8500,
    "end": 1798567920,
    "no_reserve": false,
    "watchers": null,
@@ -278,7 +173,7 @@
   {
    "title": "1966 Chevrolet Corvette Convertible L72 427/425 4-Speed",
    "url": "https://bringatrailer.com/listing/1966-chevrolet-corvette-convertible-366/",
-   "bid": 73500,
+   "bid": 74500,
    "end": 1798567980,
    "no_reserve": false,
    "watchers": null,
@@ -293,7 +188,7 @@
   {
    "title": "ZZ502-Powered 1971 Chevrolet Chevelle Malibu Sport Coupe 6-Speed",
    "url": "https://bringatrailer.com/listing/1971-chevrolet-chevelle-94/",
-   "bid": 40000,
+   "bid": 41000,
    "end": 1798568040,
    "no_reserve": false,
    "watchers": null,
@@ -311,7 +206,7 @@
    "bid": 102500,
    "end": 1798568100,
    "no_reserve": true,
-   "watchers": 1634,
+   "watchers": 1644,
    "ref": 85000,
    "ref_src": "AI",
    "ref_conf": "A",
@@ -343,7 +238,7 @@
      "This car was listed before and did not sell."
     ],
     "desk": null,
-    "views": 26216,
+    "views": 26815,
     "n_bids": 14,
     "n_bidders": 10,
     "bids": [
@@ -409,7 +304,7 @@
   {
    "title": "2,800-Mile 1986 Chevrolet Camaro IROC-Z",
    "url": "https://bringatrailer.com/listing/1986-chevrolet-camaro-z28-iroc-z-39/",
-   "bid": 37000,
+   "bid": 37500,
    "end": 1798568160,
    "no_reserve": false,
    "watchers": null,
@@ -424,7 +319,7 @@
   {
    "title": "One-Owner 2016 Porsche Boxster Spyder DeMan 4.5L 6-Speed",
    "url": "https://bringatrailer.com/listing/2016-porsche-boxster-spyder-70/",
-   "bid": 93000,
+   "bid": 96000,
    "end": 1798568220,
    "no_reserve": false,
    "watchers": null,
@@ -439,7 +334,7 @@
   {
    "title": "2024 Chevrolet Corvette Z06 Convertible 3LZ",
    "url": "https://bringatrailer.com/listing/2024-chevrolet-corvette-z06-184/",
-   "bid": 85500,
+   "bid": 86000,
    "end": 1798568280,
    "no_reserve": false,
    "watchers": null,
@@ -484,7 +379,7 @@
   {
    "title": "2013 Land Rover LR2 HSE Lux",
    "url": "https://bringatrailer.com/listing/2013-land-rover-lr2-5-2/",
-   "bid": 4100,
+   "bid": 4900,
    "end": 1798568700,
    "no_reserve": true,
    "watchers": null,
@@ -514,7 +409,7 @@
   {
    "title": "350-Powered 1966 Chevrolet C10 Panel",
    "url": "https://bringatrailer.com/listing/1966-chevrolet-c10-panel/",
-   "bid": 13050,
+   "bid": 14000,
    "end": 1798568820,
    "no_reserve": false,
    "watchers": null,
@@ -529,7 +424,7 @@
   {
    "title": "2025 Porsche 911 Turbo S Cabriolet",
    "url": "https://bringatrailer.com/listing/2025-porsche-911-turbo-s-cabriolet-12/",
-   "bid": 227000,
+   "bid": 235000,
    "end": 1798568880,
    "no_reserve": false,
    "watchers": null,
@@ -607,7 +502,7 @@
    "bid": 43000,
    "end": 1798569120,
    "no_reserve": false,
-   "watchers": 1600,
+   "watchers": 1612,
    "ref": 56500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -638,7 +533,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9867,
+    "views": 10082,
     "n_bids": 5,
     "n_bidders": 5,
     "bids": [
@@ -683,24 +578,9 @@
   {
    "title": "Supercharged 1999 Ford Mustang SVT Cobra Coupe",
    "url": "https://bringatrailer.com/listing/1999-ford-mustang-svt-cobra-coupe-14/",
-   "bid": 10750,
+   "bid": 11300,
    "end": 1798569240,
    "no_reserve": true,
-   "watchers": null,
-   "ref": null,
-   "ref_src": null,
-   "ref_conf": null,
-   "deal_pct": null,
-   "tracked": false,
-   "car_id": null,
-   "detail": null
-  },
-  {
-   "title": "383-Powered 1968 Dodge Coronet Hardtop",
-   "url": "https://bringatrailer.com/listing/1968-dodge-coronet-16/",
-   "bid": 16000,
-   "end": 1798569240,
-   "no_reserve": false,
    "watchers": null,
    "ref": null,
    "ref_src": null,
@@ -728,7 +608,7 @@
   {
    "title": "2002 BMW 540i 6-Speed",
    "url": "https://bringatrailer.com/listing/2002-bmw-540i-124/",
-   "bid": 6500,
+   "bid": 6600,
    "end": 1798569360,
    "no_reserve": true,
    "watchers": null,
@@ -758,7 +638,7 @@
   {
    "title": "25k-Mile 2010 Chevrolet Camaro Coupe 2SS RS 6-Speed",
    "url": "https://bringatrailer.com/listing/2010-chevrolet-camaro-coupe-130/",
-   "bid": 17999,
+   "bid": 19500,
    "end": 1798569480,
    "no_reserve": false,
    "watchers": null,
@@ -773,7 +653,7 @@
   {
    "title": "35k-Mile 2006 Lexus LS430",
    "url": "https://bringatrailer.com/listing/2006-lexus-ls430-67/",
-   "bid": 14694,
+   "bid": 15555,
    "end": 1798569540,
    "no_reserve": true,
    "watchers": null,
@@ -803,7 +683,7 @@
   {
    "title": "2009 Toyota 4Runner Limited V8 4WD",
    "url": "https://bringatrailer.com/listing/2009-toyota-4runner-14/",
-   "bid": 14250,
+   "bid": 14500,
    "end": 1798569660,
    "no_reserve": false,
    "watchers": null,
@@ -818,7 +698,7 @@
   {
    "title": "1982 Toyota Land Cruiser FJ43 5-Speed by FJ Company",
    "url": "https://bringatrailer.com/listing/1982-toyota-land-cruiser-fj43-33/",
-   "bid": 30250,
+   "bid": 36000,
    "end": 1798569720,
    "no_reserve": false,
    "watchers": null,
@@ -836,7 +716,7 @@
    "bid": 90000,
    "end": 1798569780,
    "no_reserve": false,
-   "watchers": 1133,
+   "watchers": 1147,
    "ref": 117500,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -870,7 +750,7 @@
      "The listing mentions past damage, and the estimate was cut for it."
     ],
     "desk": null,
-    "views": 6217,
+    "views": 6459,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -896,7 +776,7 @@
   {
    "title": "312-Powered 1954 Ford Crestline Sunliner",
    "url": "https://bringatrailer.com/listing/1954-ford-crestline-sunliner-5/",
-   "bid": 9600,
+   "bid": 10500,
    "end": 1798569840,
    "no_reserve": true,
    "watchers": null,
@@ -926,7 +806,7 @@
   {
    "title": "1951 Studebaker Commander Land Cruiser",
    "url": "https://bringatrailer.com/listing/1951-studebaker-land-cruiser/",
-   "bid": 7100,
+   "bid": 7200,
    "end": 1798569960,
    "no_reserve": false,
    "watchers": null,
@@ -941,7 +821,7 @@
   {
    "title": "2010 Volkswagen New Beetle Convertible Final Edition",
    "url": "https://bringatrailer.com/listing/2010-volkswagen-new-beetle-11/",
-   "bid": 7603,
+   "bid": 9500,
    "end": 1798570020,
    "no_reserve": true,
    "watchers": null,
@@ -956,7 +836,7 @@
   {
    "title": "1996 Ford Bronco XLT",
    "url": "https://bringatrailer.com/listing/1996-ford-bronco-296/",
-   "bid": 5600,
+   "bid": 5700,
    "end": 1798570080,
    "no_reserve": true,
    "watchers": null,
@@ -986,7 +866,7 @@
   {
    "title": "2007 Lexus LS460 L",
    "url": "https://bringatrailer.com/listing/2007-lexus-ls460-l-15/",
-   "bid": 10000,
+   "bid": 10250,
    "end": 1798570200,
    "no_reserve": false,
    "watchers": null,
@@ -1091,14 +971,14 @@
   {
    "title": "1999 Ferrari 456M GT 6-Speed",
    "url": "https://bringatrailer.com/listing/1999-ferrari-456m-gt-8/",
-   "bid": 80000,
+   "bid": 83000,
    "end": 1798570680,
    "no_reserve": false,
-   "watchers": 1340,
+   "watchers": 1352,
    "ref": 182000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 44,
+   "deal_pct": 46,
    "tracked": true,
    "car_id": "ferrari-456",
    "detail": {
@@ -1127,7 +1007,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 12125,
+    "views": 12448,
     "n_bids": 11,
     "n_bidders": 10,
     "bids": [
@@ -1211,14 +1091,14 @@
   {
    "title": "Original-Owner 1991 BMW 318i Convertible 5-Speed",
    "url": "https://bringatrailer.com/listing/1991-bmw-318i-e30-22/",
-   "bid": 7900,
+   "bid": 8100,
    "end": 1798570920,
    "no_reserve": false,
-   "watchers": 465,
+   "watchers": 470,
    "ref": 24133,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 33,
+   "deal_pct": 34,
    "tracked": true,
    "car_id": "bmw-e30",
    "detail": {
@@ -1246,7 +1126,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 4343,
+    "views": 4463,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -1279,7 +1159,7 @@
   {
    "title": "454-Powered 1968 Chevrolet Camaro Coupe",
    "url": "https://bringatrailer.com/listing/1968-chevrolet-camaro-492/",
-   "bid": 16111,
+   "bid": 17252,
    "end": 1798571040,
    "no_reserve": false,
    "watchers": null,
@@ -1294,7 +1174,7 @@
   {
    "title": "1955 Jaguar XK140 MC Fixed Head Coupe",
    "url": "https://bringatrailer.com/listing/1955-jaguar-xk140-36/",
-   "bid": 35000,
+   "bid": 37500,
    "end": 1798571040,
    "no_reserve": false,
    "watchers": null,
@@ -1324,7 +1204,7 @@
   {
    "title": "34k-Mile 1999 Mazda MX-5 Miata 5-Speed",
    "url": "https://bringatrailer.com/listing/1999-mazda-mx-5-miata-239/",
-   "bid": 6800,
+   "bid": 7250,
    "end": 1798571160,
    "no_reserve": true,
    "watchers": null,
@@ -1339,7 +1219,7 @@
   {
    "title": "2006 Cadillac DTS Performance",
    "url": "https://bringatrailer.com/listing/2006-cadillac-dts-29/",
-   "bid": 6450,
+   "bid": 7100,
    "end": 1798571220,
    "no_reserve": true,
    "watchers": null,
@@ -1369,7 +1249,7 @@
   {
    "title": "2018 Chevrolet Silverado 2500HD WT 4\u00d74",
    "url": "https://bringatrailer.com/listing/2018-chevrolet-silverado-2500hd-2/",
-   "bid": 7900,
+   "bid": 10000,
    "end": 1798571280,
    "no_reserve": true,
    "watchers": null,
@@ -1384,7 +1264,7 @@
   {
    "title": "2003 Chevrolet Suburban 2500 LT 4\u00d74",
    "url": "https://bringatrailer.com/listing/2003-chevrolet-suburban-47/",
-   "bid": 17250,
+   "bid": 17500,
    "end": 1798571340,
    "no_reserve": true,
    "watchers": null,
@@ -1522,7 +1402,7 @@
    "bid": 24000,
    "end": 1798571880,
    "no_reserve": false,
-   "watchers": 582,
+   "watchers": 585,
    "ref": 25328,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1554,7 +1434,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5752,
+    "views": 5826,
     "n_bids": 6,
     "n_bidders": 5,
     "bids": [
@@ -1588,7 +1468,7 @@
   {
    "title": "1983 Jeep CJ-7 Laredo",
    "url": "https://bringatrailer.com/listing/1983-jeep-cj-7-92/",
-   "bid": 13000,
+   "bid": 15250,
    "end": 1798571940,
    "no_reserve": true,
    "watchers": null,
@@ -1663,7 +1543,7 @@
   {
    "title": "46-Mile 2024 Alfa Romeo Giulia Quadrifoglio",
    "url": "https://bringatrailer.com/listing/2024-alfa-romeo-giulia-quadrifoglio-4/",
-   "bid": 66500,
+   "bid": 67000,
    "end": 1798572240,
    "no_reserve": false,
    "watchers": null,
@@ -1693,7 +1573,7 @@
   {
    "title": "2003 BMW M3 Convertible",
    "url": "https://bringatrailer.com/listing/2003-bmw-m3-convertible-186/",
-   "bid": 5000,
+   "bid": 7500,
    "end": 1798572360,
    "no_reserve": false,
    "watchers": null,
@@ -1708,7 +1588,7 @@
   {
    "title": "Cummins 4BT-Powered Custom Ford Delivery Truck",
    "url": "https://bringatrailer.com/listing/1950-ford-f-1-bread-delivery-truck/",
-   "bid": 20000,
+   "bid": 30000,
    "end": 1798572420,
    "no_reserve": false,
    "watchers": null,
@@ -1753,7 +1633,7 @@
   {
    "title": "GT350-Style 1965 Ford Mustang Fastback w/Fuel-Injected 347 Stroker & 5-Speed",
    "url": "https://bringatrailer.com/listing/1965-ford-mustang-1014/",
-   "bid": 45250,
+   "bid": 46000,
    "end": 1798572600,
    "no_reserve": false,
    "watchers": null,
@@ -1768,7 +1648,7 @@
   {
    "title": "Devin-Bodied MG TD Race Car 4-Speed",
    "url": "https://bringatrailer.com/listing/1951-mg-td-94/",
-   "bid": 9000,
+   "bid": 10300,
    "end": 1798572660,
    "no_reserve": false,
    "watchers": null,
@@ -1786,7 +1666,7 @@
    "bid": 91000,
    "end": 1798572720,
    "no_reserve": false,
-   "watchers": 915,
+   "watchers": 924,
    "ref": 102000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -1817,7 +1697,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5378,
+    "views": 5567,
     "n_bids": 4,
     "n_bidders": 4,
     "bids": [
@@ -1871,6 +1751,21 @@
    "detail": null
   },
   {
+   "title": "383-Powered 1968 Dodge Coronet Hardtop",
+   "url": "https://bringatrailer.com/listing/1968-dodge-coronet-16/",
+   "bid": 16250,
+   "end": 1798572840,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
    "title": "2004 Dodge Ram 3500 Laramie Quad Cab Cummins 4\u00d74",
    "url": "https://bringatrailer.com/listing/2004-dodge-ram-3500-17/",
    "bid": 20000,
@@ -1903,7 +1798,7 @@
   {
    "title": "2004 Porsche 911 Carrera Cabriolet 6-Speed",
    "url": "https://bringatrailer.com/listing/2004-porsche-911-carrera-cabriolet-45/",
-   "bid": 13500,
+   "bid": 14250,
    "end": 1798573020,
    "no_reserve": true,
    "watchers": null,
@@ -1933,7 +1828,7 @@
   {
    "title": "1950 Chevrolet 3600 5-Window Pickup 4-Speed",
    "url": "https://bringatrailer.com/listing/1950-chevrolet-3600-pickup-20/",
-   "bid": 4400,
+   "bid": 4700,
    "end": 1798573140,
    "no_reserve": false,
    "watchers": null,
@@ -1978,7 +1873,7 @@
   {
    "title": "42k-Mile 1995 Chevrolet K1500 Silverado Z71 4\u00d74",
    "url": "https://bringatrailer.com/listing/1995-chevrolet-k1500-pickup-34/",
-   "bid": 21250,
+   "bid": 22000,
    "end": 1798573320,
    "no_reserve": false,
    "watchers": null,
@@ -2023,7 +1918,7 @@
   {
    "title": "2026 Porsche 911 Spirit 70",
    "url": "https://bringatrailer.com/listing/2026-porsche-911-spirit-70-3/",
-   "bid": 155000,
+   "bid": 200000,
    "end": 1798573500,
    "no_reserve": false,
    "watchers": null,
@@ -2053,7 +1948,7 @@
   {
    "title": "SEMA-Exhibited 2024 Ford F-250 Super Duty Crew Cab Platinum 4\u00d74",
    "url": "https://bringatrailer.com/listing/2024-ford-f-250-super-duty-8/",
-   "bid": 68000,
+   "bid": 68500,
    "end": 1798573680,
    "no_reserve": false,
    "watchers": null,
@@ -2113,7 +2008,7 @@
   {
    "title": "2012 Land Rover Range Rover Supercharged",
    "url": "https://bringatrailer.com/listing/2012-land-rover-range-rover-229-2/",
-   "bid": 12500,
+   "bid": 14000,
    "end": 1798573920,
    "no_reserve": true,
    "watchers": null,
@@ -2173,7 +2068,7 @@
   {
    "title": "42k-Mile 2006 Porsche 911 Carrera S Cabriolet 6-Speed",
    "url": "https://bringatrailer.com/listing/2006-porsche-911-carrera-s-cabriolet-150/",
-   "bid": 48500,
+   "bid": 48750,
    "end": 1798574100,
    "no_reserve": false,
    "watchers": null,
@@ -2236,7 +2131,7 @@
    "bid": 56789,
    "end": 1798574340,
    "no_reserve": false,
-   "watchers": 703,
+   "watchers": 714,
    "ref": 47000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2266,7 +2161,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3544,
+    "views": 3673,
     "n_bids": 6,
     "n_bidders": 6,
     "bids": [
@@ -2315,7 +2210,7 @@
   {
    "title": "1:1 Scale McLaren MP4/4 Display Model & McLaren Marlboro-Style Livery Chair",
    "url": "https://bringatrailer.com/listing/display-model-143/",
-   "bid": 32000,
+   "bid": 37500,
    "end": 1798574460,
    "no_reserve": false,
    "watchers": null,
@@ -2345,7 +2240,7 @@
   {
    "title": "27k-Mile 1999 Mercedes-Benz SL500",
    "url": "https://bringatrailer.com/listing/1999-mercedes-benz-sl500-360/",
-   "bid": 8700,
+   "bid": 8800,
    "end": 1798574580,
    "no_reserve": true,
    "watchers": null,
@@ -2363,7 +2258,7 @@
    "bid": 152500,
    "end": 1798574640,
    "no_reserve": false,
-   "watchers": 1069,
+   "watchers": 1077,
    "ref": 155000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2392,7 +2287,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5969,
+    "views": 6110,
     "n_bids": 12,
     "n_bidders": 6,
     "bids": [
@@ -2453,7 +2348,7 @@
    "bid": 91132,
    "end": 1798574700,
    "no_reserve": false,
-   "watchers": 1332,
+   "watchers": 1340,
    "ref": 123000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2485,7 +2380,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 6828,
+    "views": 6962,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -2507,7 +2402,7 @@
   {
    "title": "Supercharged, Fuel-Injected Ford 427ci SOHC Cammer V8 Engine",
    "url": "https://bringatrailer.com/listing/engine-395/",
-   "bid": 23250,
+   "bid": 23500,
    "end": 1798574760,
    "no_reserve": false,
    "watchers": null,
@@ -2522,7 +2417,7 @@
   {
    "title": "1987 Porsche 944 5-Speed",
    "url": "https://bringatrailer.com/listing/1987-porsche-944-105/",
-   "bid": 8300,
+   "bid": 8700,
    "end": 1798574820,
    "no_reserve": true,
    "watchers": null,
@@ -2537,7 +2432,7 @@
   {
    "title": "1960s Giordani F1 Pedal Car",
    "url": "https://bringatrailer.com/listing/pedal-car-92/",
-   "bid": 444,
+   "bid": 888,
    "end": 1798574880,
    "no_reserve": true,
    "watchers": null,
@@ -2567,7 +2462,7 @@
   {
    "title": "1969 Oldsmobile Delta 88 Convertible",
    "url": "https://bringatrailer.com/listing/1969-oldsmobile-delta-88-3/",
-   "bid": 8500,
+   "bid": 8600,
    "end": 1798575000,
    "no_reserve": true,
    "watchers": null,
@@ -2630,7 +2525,7 @@
    "bid": 200000,
    "end": 1798575240,
    "no_reserve": false,
-   "watchers": 1026,
+   "watchers": 1039,
    "ref": 245000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2663,7 +2558,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 5818,
+    "views": 6081,
     "n_bids": 2,
     "n_bidders": 2,
     "bids": [
@@ -2699,7 +2594,7 @@
    "bid": 5150,
    "end": 1798575360,
    "no_reserve": true,
-   "watchers": 508,
+   "watchers": 519,
    "ref": 9127,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -2733,7 +2628,7 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 3682,
+    "views": 3783,
     "n_bids": 3,
     "n_bidders": 3,
     "bids": [
@@ -2815,7 +2710,7 @@
   {
    "title": "2007 Dynamax DynaQuest 260 Motorhome",
    "url": "https://bringatrailer.com/listing/2007-dynamax-dynaquest-260/",
-   "bid": 25000,
+   "bid": 27750,
    "end": 1798575660,
    "no_reserve": false,
    "watchers": null,
@@ -2830,7 +2725,7 @@
   {
    "title": "2,800-Mile 2010 Tesla Roadster Sport R80 3.0",
    "url": "https://bringatrailer.com/listing/2010-tesla-roadster-sport-15/",
-   "bid": 45000,
+   "bid": 45250,
    "end": 1798575720,
    "no_reserve": false,
    "watchers": null,
@@ -2863,7 +2758,7 @@
    "bid": 84000,
    "end": 1798575840,
    "no_reserve": true,
-   "watchers": 820,
+   "watchers": 826,
    "ref": 76000,
    "ref_src": "desk",
    "ref_conf": "A",
@@ -2900,7 +2795,7 @@
      "buy_if": "original selling dealer documents the 2018 fire as minor and professionally repaired, PPI finds no fire evidence in harness or engine bay and no electrical faults including the reverse-light circuit, and hammer at or below fair",
      "locked_at": "2026-12-23T08:07:03-06:00"
     },
-    "views": 5086,
+    "views": 5195,
     "n_bids": 8,
     "n_bidders": 7,
     "bids": [
@@ -2942,7 +2837,7 @@
   {
    "title": "GT500E-Style, 302-Powered 1967 Ford Mustang Fastback 5-Speed",
    "url": "https://bringatrailer.com/listing/1967-ford-mustang-559/",
-   "bid": 41000,
+   "bid": 47500,
    "end": 1798575900,
    "no_reserve": false,
    "watchers": null,
@@ -2972,7 +2867,7 @@
   {
    "title": "2024 Midwest Automotive Designs Luxe Cruiser",
    "url": "https://bringatrailer.com/listing/2024-midwest-automotive-designs-sprinter-rv-conversion-14/",
-   "bid": 40000,
+   "bid": 41000,
    "end": 1798576020,
    "no_reserve": false,
    "watchers": null,
@@ -2983,6 +2878,90 @@
    "tracked": false,
    "car_id": null,
    "detail": null
+  },
+  {
+   "title": "1995 Nissan Skyline GT-R V-Spec NISMO R1-Specification 5-Speed",
+   "url": "https://bringatrailer.com/listing/1995-nissan-skyline-gt-r-41/",
+   "bid": 60888,
+   "end": 1798653600,
+   "no_reserve": false,
+   "watchers": 858,
+   "ref": 68540,
+   "ref_src": "AI",
+   "ref_conf": "B",
+   "deal_pct": 89,
+   "tracked": true,
+   "car_id": "nissan-skyline-gtr",
+   "detail": {
+    "miles": 70000,
+    "gearbox": "manual",
+    "vin": "BCNR33006785",
+    "n_comps": 57,
+    "p_sold": 0.71,
+    "comps_est": 54832,
+    "ai_est": 68540,
+    "why": "Genuine NISMO R1 rare variant: trophy tier, p90-anchored less AU/mileage dings",
+    "pros": [
+     "Rare factory NISMO R1; manual trans appeals to collectors.",
+     "Moderate mileage with some Japanese service records documented."
+    ],
+    "cons": [
+     "Relist stalled lot; credible undercarriage-rust concerns not publicly resolved.",
+     "Australian location: ~$4k shipping, import friction, standard 5-15% discount.",
+     "Replacement odometer cluster; mileage provenance unclear; service record gaps."
+    ],
+    "warnings": [
+     "This car was listed before and did not sell.",
+     "The AI wanted to move the estimate further; we limited how far it could go.",
+     "Recent sales of this model vary a lot, so treat the estimate as rough."
+    ],
+    "desk": null,
+    "views": 9202,
+    "n_bids": 10,
+    "n_bidders": 7,
+    "bids": [
+     [
+      1797973632,
+      1000
+     ],
+     [
+      1797973893,
+      1111
+     ],
+     [
+      1797974075,
+      5033
+     ],
+     [
+      1797975048,
+      5333
+     ],
+     [
+      1797977365,
+      20000
+     ],
+     [
+      1798067145,
+      28888
+     ],
+     [
+      1798069128,
+      30000
+     ],
+     [
+      1798075706,
+      32000
+     ],
+     [
+      1798118369,
+      38888
+     ],
+     [
+      1798140543,
+      40000
+     ]
+    ]
+   }
   }
  ]
 }
