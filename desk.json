@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T14:13:38.193030-06:00",
+ "generated_at": "2026-12-29T14:24:16.349714-06:00",
  "last_activity": "2026-12-26",
  "tickets": [
   {
@@ -19,26 +19,6 @@
    "bid": 50000,
    "time_left": "6d 21h",
    "close_at": "2027-01-05T12:07:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-26",
-   "ended_at": null
-  },
-  {
-   "title": "20k-Mile 1994 Ferrari 348 Spider",
-   "url": "https://bringatrailer.com/listing/1994-ferrari-348-52/",
-   "bid": 90000,
-   "time_left": "10m",
-   "close_at": "2026-12-29T14:24:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-23",
-   "ended_at": null
-  },
-  {
-   "title": "20k-Mile 1994 Ferrari 348 Spider",
-   "url": "https://bringatrailer.com/de/listing/1994-ferrari-348-52/",
-   "bid": 78000,
-   "time_left": "10m",
-   "close_at": "2026-12-29T14:24:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
    "ended_at": null
@@ -77,7 +57,7 @@
    "title": "49k-Mile 1985 Ferrari 308 GTS Quattrovalvole",
    "url": "https://bringatrailer.com/listing/1985-ferrari-308-gts-quattrovalvole-65/",
    "bid": 42500,
-   "time_left": "23h 39m",
+   "time_left": "23h 28m",
    "close_at": "2026-12-30T13:53:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-24",
@@ -87,7 +67,7 @@
    "title": "49k-Mile 1985 Ferrari 308 GTS Quattrovalvole",
    "url": "https://bringatrailer.com/de/listing/1985-ferrari-308-gts-quattrovalvole-65/",
    "bid": 35000,
-   "time_left": "23h 39m",
+   "time_left": "23h 28m",
    "close_at": "2026-12-30T13:53:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
@@ -137,7 +117,7 @@
    "title": "Twin-Turbocharged 2003 Ferrari 360 Modena 6-Speed Conversion",
    "url": "https://bringatrailer.com/listing/2003-ferrari-360-modena-66/",
    "bid": 62000,
-   "time_left": "22h 33m",
+   "time_left": "22h 22m",
    "close_at": "2026-12-30T12:47:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-24",
@@ -147,7 +127,7 @@
    "title": "Twin-Turbocharged 2003 Ferrari 360 Modena 6-Speed Conversion",
    "url": "https://bringatrailer.com/de/listing/2003-ferrari-360-modena-66/",
    "bid": 49999,
-   "time_left": "22h 33m",
+   "time_left": "22h 22m",
    "close_at": "2026-12-30T12:47:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
@@ -170,6 +150,26 @@
    "time_left": "ended",
    "close_at": null,
    "status": "NO_LOCK",
+   "ticketed_at": "2026-12-26",
+   "ended_at": "2026-12-29"
+  },
+  {
+   "title": "20k-Mile 1994 Ferrari 348 Spider",
+   "url": "https://bringatrailer.com/listing/1994-ferrari-348-52/",
+   "bid": 90000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-23",
+   "ended_at": "2026-12-29"
+  },
+  {
+   "title": "20k-Mile 1994 Ferrari 348 Spider",
+   "url": "https://bringatrailer.com/de/listing/1994-ferrari-348-52/",
+   "bid": 78000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
    "ticketed_at": "2026-12-26",
    "ended_at": "2026-12-29"
   },
