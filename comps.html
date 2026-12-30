@@ -140,17 +140,20 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 <script>
 let D=null, I={}, R=[];
 const $=s=>document.querySelector(s), money=n=>n==null?'–':'$'+Math.round(n).toLocaleString();
-Promise.all([fetch('comps.json?v=1798600399').then(r=>r.json()),
-             fetch('intel.json?v=1798600399').then(r=>r.json()).catch(()=>({}))])
+Promise.all([fetch('comps.json?v=1798602695').then(r=>r.json()),
+             fetch('intel.json?v=1798602695').then(r=>r.json()).catch(()=>({}))])
   .then(([d,i])=>{D=d;I=i;init();})
   .catch(e=>{$('#meta').innerHTML="<span class='down'>The comps feed didn't load.</span> "
     +"Reload the page, or open a model page from the <a href='./'>board</a> for its tape.";
     console.error(e);});
+// Feed text is escaped before it goes into HTML and only http(s) links are linked (WI-46).
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function safeUrl(u){return /^https?:\/\//i.test(String(u||''))?esc(u):'#';}
 function premium(src,h){const p=D.premiums[src]||D.premium_default;let f=Math.max(h*p[0],p[1]);if(p[2])f=Math.min(f,p[2]);return f;}
 function allin(src,h){return h+premium(src,h);}
 function init(){
   const cars=Object.entries(D.cars).sort((a,b)=>a[1].localeCompare(b[1]));
-  $('#f_car').innerHTML=cars.map(([id,n])=>`<option value='${id}'>${n}</option>`).join('');
+  $('#f_car').innerHTML=cars.map(([id,n])=>`<option value='${esc(id)}'>${esc(n)}</option>`).join('');
   const params=new URLSearchParams(location.search);
   if(params.get('car')&&D.cars[params.get('car')]) $('#f_car').value=params.get('car');
   ['f_win','f_ymin','f_ymax','f_mi'].forEach(id=>{const v=params.get(id.slice(2));if(v!==null)$('#'+id).value=v;});
@@ -259,12 +262,12 @@ function chainRows(rows,px){
     .sort((a,b)=>b[1][b[1].length-1][1]<a[1][a[1].length-1][1]?-1:1);
 }
 function fmtChain(vin,v,px){
-  const seq=v.map(r=>`${r[1].slice(0,7)} <span class='mono'>${money(px(r))}</span>`).join(' → ');
+  const seq=v.map(r=>`${esc(r[1].slice(0,7))} <span class='mono'>${money(px(r))}</span>`).join(' → ');
   const first=px(v[0]), last=px(v[v.length-1]);
   const d=first?((last/first-1)*100):null;
   const dd=d==null?'':` <b class='${d>=0?"up":"down"}'>(${d>=0?'+':''}${d.toFixed(0)}%)</b>`;
-  return `<div style='margin:4px 0'><span class='mono dim'>${vin.slice(-8)}</span> · ${seq}${dd}
-    · <a href='${v[v.length-1][9]}' target='_blank'>listing</a></div>`;
+  return `<div style='margin:4px 0'><span class='mono dim'>${esc(vin.slice(-8))}</span> · ${seq}${dd}
+    · <a href='${safeUrl(v[v.length-1][9])}' target='_blank' rel='noopener'>listing</a></div>`;
 }
 function chains(px){
   const el=$('#chains'); const ch=chainRows(R,px);
@@ -281,13 +284,13 @@ document.addEventListener('DOMContentLoaded',()=>{
     hits.forEach(r=>{(byV[r[10]]=byV[r[10]]||[]).push(r);});
     $('#chains').innerHTML=Object.entries(byV).map(([vin,v])=>{
       v.sort((a,b)=>a[1]<b[1]?-1:1);
-      return `<div style='margin:4px 0'><b class='mono'>${vin}</b> (${D.cars[v[0][0]]||v[0][0]})`+fmtChain('',v,px)+`</div>`;
+      return `<div style='margin:4px 0'><b class='mono'>${esc(vin)}</b> (${esc(D.cars[v[0][0]]||v[0][0])})`+fmtChain('',v,px)+`</div>`;
     }).join('')||'no VIN match in clean-comp pool';
   });
 });
 function setOpts(id,vals){
   const el=$('#'+id), cur=el.value;
-  el.innerHTML=`<option value=''>all</option>`+vals.map(v=>`<option>${v}</option>`).join('');
+  el.innerHTML=`<option value=''>all</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join('');
   if(vals.includes(cur))el.value=cur;
 }
 function pct(xs,p){if(!xs.length)return null;const k=(xs.length-1)*p,f=Math.floor(k),c=Math.min(f+1,xs.length-1);return xs[f]+(xs[c]-xs[f])*(k-f);}
@@ -308,10 +311,10 @@ function chart(px){
 }
 function table(px){
   const tb=$('#tbl tbody'); const rows=R.slice(0,400);
-  tb.innerHTML=rows.map(r=>`<tr><td>${r[1]}</td><td class='r mono'>${money(px(r))}</td>
-    <td class='r mono'>${r[3]==null?'–':r[3].toLocaleString()}</td><td>${r[4]||''}</td>
-    <td>${r[5]||''}</td><td>${r[6]||''}</td><td class='dim'>${r[7]}</td>
-    <td><a href='${r[9]}' target='_blank'>${(r[8]||'').replace(/</g,'&lt;')}</a></td></tr>`).join('');
+  tb.innerHTML=rows.map(r=>`<tr><td>${esc(r[1])}</td><td class='r mono'>${money(px(r))}</td>
+    <td class='r mono'>${r[3]==null?'–':r[3].toLocaleString()}</td><td>${esc(r[4])}</td>
+    <td>${esc(r[5])}</td><td>${esc(r[6])}</td><td class='dim'>${esc(r[7])}</td>
+    <td><a href='${safeUrl(r[9])}' target='_blank' rel='noopener'>${esc(r[8])}</a></td></tr>`).join('');
   $('#shown').textContent=`showing ${rows.length.toLocaleString()} of ${R.length.toLocaleString()} (newest first)`;
 }
 function useMedian(){const m=$('#s_med').textContent.replace(/[$,]/g,'');if(m&&m!=='–')$('#c_val').value=Math.round(+m);fob();}
