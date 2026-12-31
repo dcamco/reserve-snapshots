@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T23:51:33.017370-06:00",
+ "generated_at": "2026-12-31T05:24:54.869119-06:00",
  "last_activity": "2026-12-30",
  "tickets": [
   {
    "title": "1978 Ferrari 308 GT4",
    "url": "https://bringatrailer.com/listing/1978-ferrari-308-gt4-14/",
    "bid": 44444,
-   "time_left": "12h 19m",
+   "time_left": "6h 46m",
    "close_at": "2026-12-31T12:11:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-24",
@@ -27,7 +27,7 @@
    "title": "2002 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-77-2/",
    "bid": 50000,
-   "time_left": "5d 12h",
+   "time_left": "5d 6h",
    "close_at": "2027-01-05T12:07:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
@@ -47,7 +47,7 @@
    "title": "22k-Mile 2001 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-117/",
    "bid": 63360,
-   "time_left": "2d 12h",
+   "time_left": "2d 6h",
    "close_at": "2027-01-02T12:07:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
@@ -57,7 +57,7 @@
    "title": "32k-Mile 2003 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-103/",
    "bid": 45000,
-   "time_left": "4d 12h",
+   "time_left": "4d 6h",
    "close_at": "2027-01-04T12:07:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-25",
@@ -97,7 +97,7 @@
    "title": "8k-Mile 2003 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-104/",
    "bid": 80000,
-   "time_left": "4d 12h",
+   "time_left": "4d 6h",
    "close_at": "2027-01-04T12:06:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-25",
@@ -107,7 +107,7 @@
    "title": "Euro 2000 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-116-2/",
    "bid": 120000,
-   "time_left": "4d 12h",
+   "time_left": "4d 6h",
    "close_at": "2027-01-04T12:05:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-25",
@@ -139,7 +139,7 @@
    "bid": 67200,
    "time_left": "ended",
    "close_at": null,
-   "status": "LOCKED",
+   "status": "scored",
    "ticketed_at": "2026-12-24",
    "ended_at": "2026-12-30"
   },
@@ -149,7 +149,7 @@
    "bid": 18000,
    "time_left": "ended",
    "close_at": null,
-   "status": "LOCKED",
+   "status": "scored",
    "ticketed_at": "2026-12-30",
    "ended_at": "2026-12-30"
   },
@@ -159,7 +159,7 @@
    "bid": 87500,
    "time_left": "ended",
    "close_at": null,
-   "status": "LOCKED",
+   "status": "scored",
    "ticketed_at": "2026-12-24",
    "ended_at": "2026-12-30"
   },
@@ -2050,6 +2050,22 @@
    "mode": "live"
   },
   {
+   "title": "49k-Mile 1985 Ferrari 308 GTS Quattrovalvole",
+   "url": "https://bringatrailer.com/listing/1985-ferrari-308-gts-quattrovalvole-65/",
+   "expected": 84000.0,
+   "hammer": null,
+   "err_pct": null,
+   "mode": "live"
+  },
+  {
+   "title": "Twin-Turbocharged 2003 Ferrari 360 Modena 6-Speed Conversion",
+   "url": "https://bringatrailer.com/listing/2003-ferrari-360-modena-66/",
+   "expected": 62000.0,
+   "hammer": null,
+   "err_pct": null,
+   "mode": "live"
+  },
+  {
    "title": "1982 Ferrari 308 GTSi",
    "url": "https://bringatrailer.com/listing/1982-ferrari-308-gtsi-11/",
    "expected": 82000.0,
@@ -2079,6 +2095,14 @@
    "expected": 118000.0,
    "hammer": 135000.0,
    "err_pct": -12.6,
+   "mode": "live"
+  },
+  {
+   "title": "One-Owner 2007 Bentley Continental Flying Spur",
+   "url": "https://bringatrailer.com/listing/2007-bentley-continental-flying-spur-33/",
+   "expected": 15500.0,
+   "hammer": 19750.0,
+   "err_pct": -21.5,
    "mode": "live"
   }
  ]
