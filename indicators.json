@@ -90578,19 +90578,6 @@
         }
       }
     ],
-    "hagerty.market_index": [
-      {
-        "as_of": "2027-01-01",
-        "value": 0.0,
-        "n": null,
-        "unit": "index",
-        "source": "hagerty-public",
-        "extra": {
-          "url": "https://www.hagerty.com/media/market-trends/hagerty-insider/hagerty-market-rating/monthly-market-report-november-2026/",
-          "label": "Hagerty Market Index (open-ended)"
-        }
-      }
-    ],
     "hagerty.market_rating": [
       {
         "as_of": "2027-01-01",
