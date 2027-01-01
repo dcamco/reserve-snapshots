@@ -46,7 +46,7 @@ a { color:var(--ink); text-decoration:none } a:active, a:hover { color:var(--acc
 </style></head><body>
 <div class='pages'><a id='boardtab' href='./'>Board</a><a class='here' aria-current='page' href='live.html'>Live 24h</a><a href='comps.html'>Comps</a><a href='indicators.html'>Indicators</a></div><script>try{var v=localStorage.getItem('rsv_view'),b=document.getElementById('boardtab');if(v&&b&&/^(index|drew|ech)\.html$/.test(v))b.href=v}catch(e){}</script>
 <h1>Live Auction Board</h1>
-<div class="sub">BaT lots ending within 24h · generated 1/1 11:01 CST · edge = how far the bid sits below the model ref, (ref − bid) ÷ ref, hammer-to-hammer, fees excluded · ★ = ref confidence</div>
+<div class="sub">BaT lots ending within 24h · generated 1/1 12:02 CST · edge = how far the bid sits below the model ref, (ref − bid) ÷ ref, hammer-to-hammer, fees excluded · ★ = ref confidence</div>
 <div class="bar">
 <button data-f="nr" aria-pressed="false">No reserve</button>
 <button data-f="trk" aria-pressed="false">Tracked</button>
@@ -62,7 +62,9 @@ a { color:var(--ink); text-decoration:none } a:active, a:hover { color:var(--acc
 <div class="twrap"><table id="b">
 <thead><tr><th data-k="end">Ends</th><th data-k="t">Lot</th><th data-k="bid" class="num">Bid</th>
 <th class="num">Ref</th><th data-k="deal" class="num">Edge</th><th class="num">Watchers</th></tr></thead>
-<tbody></tbody></table></div>
+<tbody><tr data-end="1798912800" data-bid="27000" data-deal="999" data-nr="0" data-trk="0" data-t="396-powered 1966 chevrolet chevelle malibu sport coupe"><td class="cd" data-end="1798912800">—</td><td class="tt"><a href="https://bringatrailer.com/listing/1966-chevrolet-chevelle-malibu-117/" target="_blank" rel="noopener">396-Powered 1966 Chevrolet Chevelle Malibu Sport Coupe</a></td><td class="num" data-l="Bid">$27,000</td><td class="num rf" data-l="Ref"></td><td class="num dl " data-l="Edge"></td><td class="num wc" data-l="watchers"></td></tr>
+<tr data-end="1798912860" data-bid="8888" data-deal="999" data-nr="0" data-trk="0" data-t="39k-mile 1994 jaguar xjs convertible 2+2 convertible"><td class="cd" data-end="1798912860">—</td><td class="tt"><a href="https://bringatrailer.com/listing/1994-jaguar-xjs-convertible-58/" target="_blank" rel="noopener">39k-Mile 1994 Jaguar XJS Convertible 2+2 Convertible</a></td><td class="num" data-l="Bid">$8,888</td><td class="num rf" data-l="Ref"></td><td class="num dl " data-l="Edge"></td><td class="num wc" data-l="watchers"></td></tr>
+<tr data-end="1798912920" data-bid="85500" data-deal="999" data-nr="1" data-trk="0" data-t="coyote-powered 1977 ford bronco by heritage bronco"><td class="cd" data-end="1798912920">—</td><td class="tt"><a href="https://bringatrailer.com/listing/1977-ford-bronco-260-2/" target="_blank" rel="noopener">Coyote-Powered 1977 Ford Bronco by Heritage Bronco</a> <span class=nr>NR</span></td><td class="num" data-l="Bid">$85,500</td><td class="num rf" data-l="Ref"></td><td class="num dl " data-l="Edge"></td><td class="num wc" data-l="watchers"></td></tr></tbody></table></div>
 <script>
 function tick(){var n=Date.now()/1000;document.querySelectorAll('td.cd').forEach(function(c){
 var e=+c.dataset.end,s=e-n;if(s<=0){c.textContent='ended';return}
@@ -84,7 +86,7 @@ r.style.display=ok?'':'none';});}
 document.querySelectorAll('.bar button[data-f]').forEach(function(btn){btn.onclick=function(){
 btn.setAttribute('aria-pressed',btn.classList.toggle('on'));applyF();};});
 // refresh + staleness
-var GEN=1798822905;
+var GEN=1798826572;
 // Bids are frozen at publish while the countdowns tick, so say how old they are, loudly once stale.
 function age(){var m=Math.round((Date.now()/1000-GEN)/60),b=document.getElementById('rfsh'),
 t=m<1?'now':m<60?m+'m':Math.floor(m/60)+'h '+(m%60)+'m';

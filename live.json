@@ -1,8 +1,54 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T11:01:45.401589-06:00",
- "bid_at": 1798822905.399675,
+ "generated_at": "2027-01-01T12:02:52.351941-06:00",
+ "bid_at": 1798826568.03167,
  "near_close_hours": 2,
  "hours": 24.0,
- "lots": []
+ "lots": [
+  {
+   "title": "396-Powered 1966 Chevrolet Chevelle Malibu Sport Coupe",
+   "url": "https://bringatrailer.com/listing/1966-chevrolet-chevelle-malibu-117/",
+   "bid": 27000,
+   "end": 1798912800,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "39k-Mile 1994 Jaguar XJS Convertible 2+2 Convertible",
+   "url": "https://bringatrailer.com/listing/1994-jaguar-xjs-convertible-58/",
+   "bid": 8888,
+   "end": 1798912860,
+   "no_reserve": false,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  },
+  {
+   "title": "Coyote-Powered 1977 Ford Bronco by Heritage Bronco",
+   "url": "https://bringatrailer.com/listing/1977-ford-bronco-260-2/",
+   "bid": 85500,
+   "end": 1798912920,
+   "no_reserve": true,
+   "watchers": null,
+   "ref": null,
+   "ref_src": null,
+   "ref_conf": null,
+   "deal_pct": null,
+   "tracked": false,
+   "car_id": null,
+   "detail": null
+  }
+ ]
 }
