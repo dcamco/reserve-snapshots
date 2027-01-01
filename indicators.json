@@ -1813,8 +1813,8 @@
           "nissan-300zx"
         ],
         "skipped": [],
-        "clean": -0.012547547796924574,
-        "mixed": -0.012666800101969078
+        "clean": -0.020837008471973117,
+        "mixed": -0.02123550178058864
       },
       "trophy": {
         "label": "Trophy (basket car_ids, all trans)",
@@ -1830,8 +1830,8 @@
           "porsche-991-gt3"
         ],
         "skipped": [],
-        "clean": 0.03679927792683557,
-        "mixed": 0.03566758135349346
+        "clean": 0.05592245472564894,
+        "mixed": 0.05551489416141231
       },
       "air_cooled": {
         "label": "Air-cooled",
@@ -1842,8 +1842,8 @@
           "porsche-993"
         ],
         "skipped": [],
-        "clean": 0.025883698822910306,
-        "mixed": 0.02623860637873432
+        "clean": 0.045189857809378786,
+        "mixed": 0.04592430866381747
       },
       "modern_exotic": {
         "label": "Modern-exotic",
@@ -1862,14 +1862,14 @@
           "mclaren-720s"
         ],
         "skipped": [],
-        "clean": 0.0170764497147311,
-        "mixed": 0.013702632430295791
+        "clean": 0.02633210332711422,
+        "mixed": 0.0209552964169879
       }
     },
     "bid_depth": {
-      "n_samples": 51342,
-      "median_n_bids": 6.0,
-      "median_n_bidders": 5.0,
+      "n_samples": 51415,
+      "median_n_bids": 6,
+      "median_n_bidders": 5,
       "source": "lot_stats (endgame snapshots)"
     },
     "boat_left": {
@@ -1882,6 +1882,8 @@
           "facet": "bmw-e30/manual/318",
           "med_90d": 20000.0,
           "med_t12": 15500.0,
+          "n_90d": 3,
+          "n_t12": 11,
           "ratio": 1.2903225806451613
         },
         {
@@ -1891,6 +1893,8 @@
           "facet": "bmw-e46-m3/smg/coupe",
           "med_90d": 29625.0,
           "med_t12": 22500.0,
+          "n_90d": 4,
+          "n_t12": 19,
           "ratio": 1.3166666666666667
         },
         {
@@ -1900,6 +1904,8 @@
           "facet": "ford-raptor/auto/gen1_crew",
           "med_90d": 50499.5,
           "med_t12": 36916.5,
+          "n_90d": 6,
+          "n_t12": 16,
           "ratio": 1.367938455704089
         },
         {
@@ -1909,6 +1915,8 @@
           "facet": "honda-integra-type-r-dc2/manual/98spec",
           "med_90d": 55875.0,
           "med_t12": 40000.0,
+          "n_90d": 4,
+          "n_t12": 13,
           "ratio": 1.396875
         },
         {
@@ -1918,6 +1926,8 @@
           "facet": "lamborghini-gallardo/e_gear/superleggera",
           "med_90d": 580000.0,
           "med_t12": 428500.0,
+          "n_90d": 3,
+          "n_t12": 8,
           "ratio": 1.353558926487748
         },
         {
@@ -1927,6 +1937,8 @@
           "facet": "mercedes-c217/auto/s65_coupe",
           "med_90d": 127500.0,
           "med_t12": 92500.0,
+          "n_90d": 4,
+          "n_t12": 8,
           "ratio": 1.3783783783783783
         },
         {
@@ -1936,6 +1948,8 @@
           "facet": "nissan-skyline-gtr/manual/r32_gtr",
           "med_90d": 115500.0,
           "med_t12": 79000.0,
+          "n_90d": 5,
+          "n_t12": 41,
           "ratio": 1.4620253164556962
         },
         {
@@ -1945,6 +1959,8 @@
           "facet": "porsche-968/manual/base",
           "med_90d": 34250.0,
           "med_t12": 26484.0,
+          "n_90d": 4,
+          "n_t12": 24,
           "ratio": 1.2932336505059658
         },
         {
@@ -1954,6 +1970,8 @@
           "facet": "porsche-997-turbo/manual/997.1_cab",
           "med_90d": 141000.0,
           "med_t12": 112500.0,
+          "n_90d": 4,
+          "n_t12": 14,
           "ratio": 1.2533333333333334
         }
       ],
@@ -2044,8 +2062,8 @@
       "n_sold": 47,
       "days": 7,
       "source": "weekly_read.stall_metrics",
-      "prior_ns_rate": 0.2248062015503876,
-      "prior_reserve_gap": 0.4482758620689655
+      "prior_ns_rate": 0.2824427480916031,
+      "prior_reserve_gap": 0.5277777777777778
     },
     "manual_premium": {
       "manual_median": 54911.0,
@@ -2066,7 +2084,7 @@
       {
         "tier": "blue_chip",
         "index_30d": 115,
-        "index_30d_real": 114,
+        "index_30d_real": 112,
         "prior_90d": 112,
         "n_now": 14,
         "n_prior": 78
@@ -2074,7 +2092,7 @@
       {
         "tier": "air_cooled",
         "index_30d": 99,
-        "index_30d_real": 99,
+        "index_30d_real": 98,
         "prior_90d": 104,
         "n_now": 38,
         "n_prior": 168
@@ -2090,7 +2108,7 @@
       {
         "tier": "jdm",
         "index_30d": 85,
-        "index_30d_real": 85,
+        "index_30d_real": 84,
         "prior_90d": 112,
         "n_now": 19,
         "n_prior": 101
@@ -2098,7 +2116,7 @@
       {
         "tier": "donor_auto",
         "index_30d": 116,
-        "index_30d_real": 116,
+        "index_30d_real": 115,
         "prior_90d": 126,
         "n_now": 10,
         "n_prior": 35
@@ -2114,7 +2132,7 @@
       {
         "tier": "ech_hack",
         "index_30d": 124,
-        "index_30d_real": 124,
+        "index_30d_real": 123,
         "prior_90d": 116,
         "n_now": 12,
         "n_prior": 38
@@ -2138,7 +2156,29 @@
         "yoy": 0.020000000000000018,
         "median_90d": 26366.0,
         "n_90d_sold": 719,
-        "vs_t12": 0.03396078431372551
+        "vs_t12": 0.03396078431372551,
+        "k_yoy": {
+          "n_now": 3915,
+          "n_base": 3646,
+          "share_now": 0.47954434100930915,
+          "share_base": 0.5396684428656009,
+          "rate_now": 0.797956577266922,
+          "rate_base": 0.8121228743828853,
+          "share_chg_pts": -6.0,
+          "rate_chg_pts": -1.4,
+          "thin": false
+        },
+        "k_90d": {
+          "n_now": 978,
+          "n_base": 3915,
+          "share_now": 0.4513151822796493,
+          "share_base": 0.47954434100930915,
+          "rate_now": 0.7351738241308794,
+          "rate_base": 0.797956577266922,
+          "share_chg_pts": -2.8,
+          "rate_chg_pts": -6.3,
+          "thin": false
+        }
       },
       {
         "key": "50_100k",
@@ -2157,7 +2197,29 @@
         "yoy": -0.008498583569405138,
         "median_90d": 68500.0,
         "n_90d_sold": 371,
-        "vs_t12": -0.021428571428571463
+        "vs_t12": -0.021428571428571463,
+        "k_yoy": {
+          "n_now": 1890,
+          "n_base": 1644,
+          "share_now": 0.23150416462518372,
+          "share_base": 0.2433392539964476,
+          "rate_now": 0.8021164021164021,
+          "rate_base": 0.809610705596107,
+          "share_chg_pts": -1.2,
+          "rate_chg_pts": -0.7,
+          "thin": false
+        },
+        "k_90d": {
+          "n_now": 506,
+          "n_base": 1890,
+          "share_now": 0.233502538071066,
+          "share_base": 0.23150416462518372,
+          "rate_now": 0.733201581027668,
+          "rate_base": 0.8021164021164021,
+          "share_chg_pts": 0.2,
+          "rate_chg_pts": -6.9,
+          "thin": false
+        }
       },
       {
         "key": "100_250k",
@@ -2176,7 +2238,29 @@
         "yoy": 0.05167724388032635,
         "median_90d": 145888.0,
         "n_90d_sold": 349,
-        "vs_t12": 0.00612413793103439
+        "vs_t12": 0.00612413793103439,
+        "k_yoy": {
+          "n_now": 1723,
+          "n_base": 1186,
+          "share_now": 0.2110485056344929,
+          "share_base": 0.17554766133806987,
+          "rate_now": 0.811955890887986,
+          "rate_base": 0.790893760539629,
+          "share_chg_pts": 3.6,
+          "rate_chg_pts": 2.1,
+          "thin": false
+        },
+        "k_90d": {
+          "n_now": 481,
+          "n_base": 1723,
+          "share_now": 0.22196585140747577,
+          "share_base": 0.2110485056344929,
+          "rate_now": 0.7255717255717256,
+          "rate_base": 0.811955890887986,
+          "share_chg_pts": 1.1,
+          "rate_chg_pts": -8.6,
+          "thin": false
+        }
       },
       {
         "key": "gt_250k",
@@ -2195,18 +2279,66 @@
         "yoy": 0.018309859154929553,
         "median_90d": 359979.0,
         "n_90d_sold": 134,
-        "vs_t12": -0.004207468879668053
+        "vs_t12": -0.004207468879668053,
+        "k_yoy": {
+          "n_now": 636,
+          "n_base": 280,
+          "share_now": 0.07790298873101421,
+          "share_base": 0.04144464179988159,
+          "rate_now": 0.7955974842767296,
+          "rate_base": 0.7964285714285714,
+          "share_chg_pts": 3.6,
+          "rate_chg_pts": -0.1,
+          "thin": false
+        },
+        "k_90d": {
+          "n_now": 202,
+          "n_base": 636,
+          "share_now": 0.09321642824180895,
+          "share_base": 0.07790298873101421,
+          "rate_now": 0.6633663366336634,
+          "rate_base": 0.7955974842767296,
+          "share_chg_pts": 1.5,
+          "rate_chg_pts": -13.2,
+          "thin": false
+        }
       }
     ],
-    "price_bands_note": "This universe is enthusiast cars on ingested tape, not Hagerty's ~$26k median market. K-shape instrument is median YoY and 90d-vs-T12m by band, not ST.",
+    "price_bands_panel": {
+      "yoy_sources": [
+        "barrett-jackson",
+        "bringatrailer",
+        "carsandbids",
+        "dupont",
+        "hagerty",
+        "mecum",
+        "rmsothebys",
+        "somo"
+      ],
+      "d90_sources": [
+        "barrett-jackson",
+        "bringatrailer",
+        "carsandbids",
+        "dupont",
+        "hagerty",
+        "mecum",
+        "rmsothebys",
+        "somo"
+      ],
+      "min_band_n": 8,
+      "n_t12": 8164,
+      "n_prior_t12": 6756,
+      "n_90d": 2167
+    },
+    "price_bands_note": "This universe is enthusiast cars on ingested tape, not Hagerty's ~$26k median market. K-shape = each price band's share of resolved lots and its sell-through, T12m vs prior T12m and 90d vs T12m, on a constant-source panel (only houses with resolved lots in both windows). Within-band median YoY is kept as context, not the instrument: fixed bands pin it near zero by construction.",
     "floors": {
       "bcv_p20": {
-        "label": "BCV p20 (clean 12m, analysis.bcv.bcv)",
+        "label": "BCV p20 (clean 12m)",
         "median": 45000.0,
         "n_cars": 99
       },
       "floor_90d_p25": {
-        "label": "90d floor p25 all-in (serve._floor_90d)",
+        "label": "90d floor p25, with buyer's premium",
         "median": 49481.25,
         "n_cars": 85
       }
@@ -2374,7 +2506,7 @@
       },
       {
         "_truncated": true,
-        "n_total": 102
+        "n_total": 105
       }
     ],
     "import_unlock": {
@@ -4058,13 +4190,13 @@
       {
         "as_of": "2027-01-01",
         "value": 5.0,
-        "n": 51342,
+        "n": 51415,
         "unit": "count",
         "source": "ingested-tape",
         "extra": {
-          "n_samples": 51342,
-          "median_n_bids": 6.0,
-          "median_n_bidders": 5.0,
+          "n_samples": 51415,
+          "median_n_bids": 6,
+          "median_n_bidders": 5,
           "source": "lot_stats (endgame snapshots)"
         }
       }
@@ -72320,7 +72452,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": 0.025883698822910306,
+        "value": 0.045189857809378786,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -73282,7 +73414,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": 0.02623860637873432,
+        "value": 0.04592430866381747,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -76124,7 +76256,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": 0.0170764497147311,
+        "value": 0.02633210332711422,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -77094,7 +77226,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": 0.013702632430295791,
+        "value": 0.0209552964169879,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -79582,7 +79714,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": 0.03679927792683557,
+        "value": 0.05592245472564894,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -80549,7 +80681,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": 0.03566758135349346,
+        "value": 0.05551489416141231,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -84099,7 +84231,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": -0.012547547796924574,
+        "value": -0.020837008471973117,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -85075,7 +85207,7 @@
       },
       {
         "as_of": "2027-01-01",
-        "value": -0.012666800101969078,
+        "value": -0.02123550178058864,
         "n": null,
         "unit": "fraction",
         "source": "ingested-tape",
@@ -93231,7 +93363,29 @@
           "yoy": 0.05167724388032635,
           "median_90d": 145888.0,
           "n_90d_sold": 349,
-          "vs_t12": 0.00612413793103439
+          "vs_t12": 0.00612413793103439,
+          "k_yoy": {
+            "n_now": 1723,
+            "n_base": 1186,
+            "share_now": 0.2110485056344929,
+            "share_base": 0.17554766133806987,
+            "rate_now": 0.811955890887986,
+            "rate_base": 0.790893760539629,
+            "share_chg_pts": 3.6,
+            "rate_chg_pts": 2.1,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 481,
+            "n_base": 1723,
+            "share_now": 0.22196585140747577,
+            "share_base": 0.2110485056344929,
+            "rate_now": 0.7255717255717256,
+            "rate_base": 0.811955890887986,
+            "share_chg_pts": 1.1,
+            "rate_chg_pts": -8.6,
+            "thin": false
+          }
         }
       }
     ],
@@ -101384,7 +101538,29 @@
           "yoy": -0.008498583569405138,
           "median_90d": 68500.0,
           "n_90d_sold": 371,
-          "vs_t12": -0.021428571428571463
+          "vs_t12": -0.021428571428571463,
+          "k_yoy": {
+            "n_now": 1890,
+            "n_base": 1644,
+            "share_now": 0.23150416462518372,
+            "share_base": 0.2433392539964476,
+            "rate_now": 0.8021164021164021,
+            "rate_base": 0.809610705596107,
+            "share_chg_pts": -1.2,
+            "rate_chg_pts": -0.7,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 506,
+            "n_base": 1890,
+            "share_now": 0.233502538071066,
+            "share_base": 0.23150416462518372,
+            "rate_now": 0.733201581027668,
+            "rate_base": 0.8021164021164021,
+            "share_chg_pts": 0.2,
+            "rate_chg_pts": -6.9,
+            "thin": false
+          }
         }
       }
     ],
@@ -109537,7 +109713,29 @@
           "yoy": 0.018309859154929553,
           "median_90d": 359979.0,
           "n_90d_sold": 134,
-          "vs_t12": -0.004207468879668053
+          "vs_t12": -0.004207468879668053,
+          "k_yoy": {
+            "n_now": 636,
+            "n_base": 280,
+            "share_now": 0.07790298873101421,
+            "share_base": 0.04144464179988159,
+            "rate_now": 0.7955974842767296,
+            "rate_base": 0.7964285714285714,
+            "share_chg_pts": 3.6,
+            "rate_chg_pts": -0.1,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 202,
+            "n_base": 636,
+            "share_now": 0.09321642824180895,
+            "share_base": 0.07790298873101421,
+            "rate_now": 0.6633663366336634,
+            "rate_base": 0.7955974842767296,
+            "share_chg_pts": 1.5,
+            "rate_chg_pts": -13.2,
+            "thin": false
+          }
         }
       }
     ],
@@ -117690,7 +117888,29 @@
           "yoy": 0.020000000000000018,
           "median_90d": 26366.0,
           "n_90d_sold": 719,
-          "vs_t12": 0.03396078431372551
+          "vs_t12": 0.03396078431372551,
+          "k_yoy": {
+            "n_now": 3915,
+            "n_base": 3646,
+            "share_now": 0.47954434100930915,
+            "share_base": 0.5396684428656009,
+            "rate_now": 0.797956577266922,
+            "rate_base": 0.8121228743828853,
+            "share_chg_pts": -6.0,
+            "rate_chg_pts": -1.4,
+            "thin": false
+          },
+          "k_90d": {
+            "n_now": 978,
+            "n_base": 3915,
+            "share_now": 0.4513151822796493,
+            "share_base": 0.47954434100930915,
+            "rate_now": 0.7351738241308794,
+            "rate_base": 0.797956577266922,
+            "share_chg_pts": -2.8,
+            "rate_chg_pts": -6.3,
+            "thin": false
+          }
         }
       }
     ],
@@ -127491,7 +127711,7 @@
         "extra": {
           "tier": "air_cooled",
           "index_30d": 99,
-          "index_30d_real": 99,
+          "index_30d_real": 98,
           "prior_90d": 104,
           "n_now": 38,
           "n_prior": 168
@@ -130771,7 +130991,7 @@
         "extra": {
           "tier": "blue_chip",
           "index_30d": 115,
-          "index_30d_real": 114,
+          "index_30d_real": 112,
           "prior_90d": 112,
           "n_now": 14,
           "n_prior": 78
@@ -134051,7 +134271,7 @@
         "extra": {
           "tier": "donor_auto",
           "index_30d": 116,
-          "index_30d_real": 116,
+          "index_30d_real": 115,
           "prior_90d": 126,
           "n_now": 10,
           "n_prior": 35
@@ -140611,7 +140831,7 @@
         "extra": {
           "tier": "ech_hack",
           "index_30d": 124,
-          "index_30d_real": 124,
+          "index_30d_real": 123,
           "prior_90d": 116,
           "n_now": 12,
           "n_prior": 38
@@ -143891,7 +144111,7 @@
         "extra": {
           "tier": "jdm",
           "index_30d": 85,
-          "index_30d_real": 85,
+          "index_30d_real": 84,
           "prior_90d": 112,
           "n_now": 19,
           "n_prior": 101
@@ -153131,8 +153351,8 @@
           "n_sold": 47,
           "days": 7,
           "source": "weekly_read.stall_metrics",
-          "prior_ns_rate": 0.2248062015503876,
-          "prior_reserve_gap": 0.4482758620689655
+          "prior_ns_rate": 0.2824427480916031,
+          "prior_reserve_gap": 0.5277777777777778
         }
       }
     ]
@@ -153148,14 +153368,14 @@
     },
     {
       "id": "real10y_down_75bp_m2_accel",
-      "fired": false,
+      "fired": null,
       "detail": "no FRED 10y real; M2 acceleration unknown",
       "source": "fred",
       "display_only": true
     },
     {
       "id": "used_cpi_or_manheim_plus10_yoy",
-      "fired": false,
+      "fired": null,
       "detail": "used-CPI YoY n/a; Manheim YoY n/a",
       "source": "fred/manheim",
       "display_only": true
@@ -153169,14 +153389,14 @@
     },
     {
       "id": "y2k_trends_2x_and_poster_clock",
-      "fired": false,
+      "fired": null,
       "detail": "5 Y2K books near poster-clock peak; Google Trends optional/best-effort \u2014 no 2\u00d7 print this run",
       "source": "poster-clock + trends",
       "display_only": true
     },
     {
       "id": "maintenance_cpi_plus15_from_base",
-      "fired": false,
+      "fired": null,
       "detail": "no CUSR0000SETD vs base 2020-01-01",
       "source": "fred.CUSR0000SETD",
       "display_only": true
