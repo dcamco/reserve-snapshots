@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T12:05:01.594222-06:00",
+ "generated_at": "2027-01-02T12:09:40.037668-06:00",
  "last_activity": "2027-01-02",
  "tickets": [
   {
@@ -47,7 +47,7 @@
    "title": "2002 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2002-ferrari-360-spider-77-2/",
    "bid": 50000,
-   "time_left": "3d 0h",
+   "time_left": "2d 23h",
    "close_at": "2027-01-05T12:07:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
@@ -84,16 +84,6 @@
    "ended_at": null
   },
   {
-   "title": "22k-Mile 2001 Ferrari 360 Spider",
-   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-117/",
-   "bid": 85000,
-   "time_left": "1m",
-   "close_at": "2027-01-02T12:07:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2026-12-26",
-   "ended_at": null
-  },
-  {
    "title": "29k-Mile 2005 Ferrari 612 Scaglietti",
    "url": "https://bringatrailer.com/listing/2005-ferrari-612-scaglietti-49/",
    "bid": 20000,
@@ -117,7 +107,7 @@
    "title": "32k-Mile 2003 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-103/",
    "bid": 46250,
-   "time_left": "2d 0h",
+   "time_left": "1d 23h",
    "close_at": "2027-01-04T12:07:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-25",
@@ -207,7 +197,7 @@
    "title": "8k-Mile 2003 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2003-ferrari-360-spider-104/",
    "bid": 81000,
-   "time_left": "2d 0h",
+   "time_left": "1d 23h",
    "close_at": "2027-01-04T12:06:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2026-12-25",
@@ -227,7 +217,7 @@
    "title": "Euro 1978 Porsche 928 5-Speed",
    "url": "https://bringatrailer.com/listing/1978-porsche-928-85/",
    "bid": 50000,
-   "time_left": "16m",
+   "time_left": "12m",
    "close_at": "2027-01-02T12:22:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2027-01-01",
@@ -292,6 +282,16 @@
    "status": "LOCKED",
    "ticketed_at": "2026-12-22",
    "ended_at": null
+  },
+  {
+   "title": "22k-Mile 2001 Ferrari 360 Spider",
+   "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-117/",
+   "bid": 85000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2026-12-26",
+   "ended_at": "2027-01-02"
   },
   {
    "title": "1978 Ferrari 308 GT4",
