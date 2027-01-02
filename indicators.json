@@ -90589,11 +90589,34 @@
           "url": "https://www.hagerty.com/media/market-trends/hagerty-insider/hagerty-market-rating/monthly-market-report-november-2026/",
           "explainer": "https://www.hagerty.com/media/market-trends/hagerty-insider/how-the-hagerty-market-rating-works/"
         }
+      },
+      {
+        "as_of": "2027-01-02",
+        "value": 59.14,
+        "n": null,
+        "unit": "0-100",
+        "source": "hagerty-public",
+        "extra": {
+          "url": "https://www.hagerty.com/media/market-trends/hagerty-insider/hagerty-market-rating/monthly-market-report-november-2026/",
+          "explainer": "https://www.hagerty.com/media/market-trends/hagerty-insider/how-the-hagerty-market-rating-works/"
+        }
       }
     ],
     "manheim.muvvi": [
       {
         "as_of": "2027-01-01",
+        "value": 207.0,
+        "n": null,
+        "unit": "index",
+        "source": "manheim-public",
+        "extra": {
+          "url": "https://www.coxautoinc.com/insights/manheim-used-vehicle-value-index-november-2026-trends/",
+          "yoy_pct": 1.8,
+          "note": "adjacent used-car liquidity, NOT collector heat"
+        }
+      },
+      {
+        "as_of": "2027-01-02",
         "value": 207.0,
         "n": null,
         "unit": "index",
