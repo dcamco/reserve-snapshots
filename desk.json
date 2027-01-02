@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T12:20:17.984969-06:00",
+ "generated_at": "2027-01-02T12:30:56.757856-06:00",
  "last_activity": "2027-01-02",
  "tickets": [
   {
@@ -87,7 +87,7 @@
    "title": "29k-Mile 2005 Ferrari 612 Scaglietti",
    "url": "https://bringatrailer.com/listing/2005-ferrari-612-scaglietti-49/",
    "bid": 20000,
-   "time_left": "6d 0h",
+   "time_left": "5d 23h",
    "close_at": "2027-01-08T12:27:00-06:00",
    "status": "LOCKED",
    "ticketed_at": "2027-01-02",
@@ -214,16 +214,6 @@
    "ended_at": null
   },
   {
-   "title": "Euro 1978 Porsche 928 5-Speed",
-   "url": "https://bringatrailer.com/listing/1978-porsche-928-85/",
-   "bid": 50000,
-   "time_left": "1m",
-   "close_at": "2027-01-02T12:22:00-06:00",
-   "status": "LOCKED",
-   "ticketed_at": "2027-01-01",
-   "ended_at": null
-  },
-  {
    "title": "Euro 2000 Ferrari 360 Modena 6-Speed",
    "url": "https://bringatrailer.com/listing/2000-ferrari-360-modena-116-2/",
    "bid": 120000,
@@ -291,6 +281,16 @@
    "close_at": null,
    "status": "LOCKED",
    "ticketed_at": "2026-12-26",
+   "ended_at": "2027-01-02"
+  },
+  {
+   "title": "Euro 1978 Porsche 928 5-Speed",
+   "url": "https://bringatrailer.com/listing/1978-porsche-928-85/",
+   "bid": 50000,
+   "time_left": "ended",
+   "close_at": null,
+   "status": "LOCKED",
+   "ticketed_at": "2027-01-01",
    "ended_at": "2027-01-02"
   },
   {
