@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T09:02:42.950009-06:00",
- "bid_at": 1798902129.205718,
+ "generated_at": "2027-01-02T10:02:36.613612-06:00",
+ "bid_at": 1798905722.6792588,
  "near_close_hours": 2,
  "hours": 24.0,
  "lots": [
@@ -68,7 +68,7 @@
   {
    "title": "LS1-Powered 1968 Chevrolet Camaro Coupe",
    "url": "https://bringatrailer.com/listing/1968-chevrolet-camaro-493/",
-   "bid": 30250,
+   "bid": 30500,
    "end": 1798913040,
    "no_reserve": false,
    "watchers": null,
@@ -98,7 +98,7 @@
   {
    "title": "2006 Lexus LS430",
    "url": "https://bringatrailer.com/listing/2006-lexus-ls430-66/",
-   "bid": 17500,
+   "bid": 18500,
    "end": 1798913160,
    "no_reserve": false,
    "watchers": null,
@@ -113,14 +113,14 @@
   {
    "title": "22k-Mile 2001 Ferrari 360 Spider",
    "url": "https://bringatrailer.com/listing/2001-ferrari-360-spider-117/",
-   "bid": 80000,
+   "bid": 81500,
    "end": 1798913220,
    "no_reserve": false,
-   "watchers": 953,
+   "watchers": 965,
    "ref": 86000,
    "ref_src": "desk",
    "ref_conf": "A",
-   "deal_pct": 93,
+   "deal_pct": 95,
    "tracked": true,
    "car_id": "ferrari-360",
    "detail": {
@@ -150,9 +150,9 @@
      "buy_if": "<= $91,000 only with seller answer on service since Apr 2024 + April 2024 Auto Centro belt/tensioner/water pump invoice + sitter PPI (F1 pump/accumulator, clutch wear %, rotors, fuel, tire date codes/flat spots, top cycle and hydraulics, seals, no rodent damage) + clean WA title; <= $86,000 with belt invoice and PPI only; NONE on F1 pump/accumulator fault, rodent damage, or any title issue.",
      "locked_at": "2026-12-26T08:23:39-06:00"
     },
-    "views": 7366,
-    "n_bids": 19,
-    "n_bidders": 13,
+    "views": 7747,
+    "n_bids": 20,
+    "n_bidders": 14,
     "bids": [
      [
       1798299925,
@@ -229,6 +229,10 @@
      [
       1798878657,
       77777
+     ],
+     [
+      1798893735,
+      80000
      ]
     ]
    }
@@ -236,7 +240,7 @@
   {
    "title": "350-Powered 1959 Chevrolet Apache Suburban Carryall",
    "url": "https://bringatrailer.com/listing/1959-chevrolet-apache-31-suburban/",
-   "bid": 16750,
+   "bid": 18500,
    "end": 1798913280,
    "no_reserve": false,
    "watchers": null,
@@ -266,7 +270,7 @@
   {
    "title": "48k-Mile 2006 Cadillac DTS Limousine by S&S Coach",
    "url": "https://bringatrailer.com/listing/2006-cadillac-dts-31/",
-   "bid": 9777,
+   "bid": 9999,
    "end": 1798913940,
    "no_reserve": true,
    "watchers": null,
@@ -311,7 +315,7 @@
   {
    "title": "2002 BMW M Roadster",
    "url": "https://bringatrailer.com/listing/2002-bmw-m-roadster-65/",
-   "bid": 10000,
+   "bid": 10250,
    "end": 1798914060,
    "no_reserve": false,
    "watchers": null,
@@ -329,7 +333,7 @@
    "bid": 40000,
    "end": 1798914120,
    "no_reserve": false,
-   "watchers": 1200,
+   "watchers": 1215,
    "ref": 58000,
    "ref_src": "desk",
    "ref_conf": "A",
@@ -366,7 +370,7 @@
      "buy_if": "PPI confirms solid underside with no rust and healthy transaxle; budget A/C repair and aluminum front ball joint replacement into the bid; Pasha interior confirmed factory via Porsche Classic option codes; stay under walk",
      "locked_at": "2027-01-01T12:45:55-06:00"
     },
-    "views": 14190,
+    "views": 14530,
     "n_bids": 7,
     "n_bidders": 4,
     "bids": [
@@ -407,7 +411,7 @@
    "bid": 22000,
    "end": 1798914180,
    "no_reserve": false,
-   "watchers": 1369,
+   "watchers": 1377,
    "ref": 43000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -438,9 +442,9 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 12702,
-    "n_bids": 15,
-    "n_bidders": 14,
+    "views": 13001,
+    "n_bids": 16,
+    "n_bidders": 15,
     "bids": [
      [
       1798294428,
@@ -501,6 +505,10 @@
      [
       1798887083,
       21000
+     ],
+     [
+      1798897178,
+      22000
      ]
     ]
    }
@@ -553,14 +561,14 @@
   {
    "title": "1996 Porsche 911 Carrera Targa 6-Speed",
    "url": "https://bringatrailer.com/listing/1996-porsche-911-carrera-targa-67/",
-   "bid": 86969,
+   "bid": 88000,
    "end": 1798914480,
    "no_reserve": false,
-   "watchers": 1497,
+   "watchers": 1516,
    "ref": 110000,
    "ref_src": "AI",
    "ref_conf": "B",
-   "deal_pct": 79,
+   "deal_pct": 80,
    "tracked": true,
    "car_id": "porsche-993",
    "detail": {
@@ -587,9 +595,9 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 9890,
-    "n_bids": 11,
-    "n_bidders": 9,
+    "views": 10175,
+    "n_bids": 16,
+    "n_bidders": 11,
     "bids": [
      [
       1798215344,
@@ -634,6 +642,26 @@
      [
       1798852845,
       76969
+     ],
+     [
+      1798893954,
+      79000
+     ],
+     [
+      1798895562,
+      82500
+     ],
+     [
+      1798895606,
+      85000
+     ],
+     [
+      1798900104,
+      86969
+     ],
+     [
+      1798901494,
+      88000
      ]
     ]
    }
@@ -674,7 +702,7 @@
    "bid": 171000,
    "end": 1798914660,
    "no_reserve": false,
-   "watchers": 1185,
+   "watchers": 1204,
    "ref": 410000,
    "ref_src": "AI",
    "ref_conf": "B",
@@ -706,9 +734,9 @@
      "Recent sales of this model vary a lot, so treat the estimate as rough."
     ],
     "desk": null,
-    "views": 8454,
-    "n_bids": 14,
-    "n_bidders": 5,
+    "views": 8944,
+    "n_bids": 15,
+    "n_bidders": 6,
     "bids": [
      [
       1798217089,
@@ -765,6 +793,10 @@
      [
       1798863878,
       170000
+     ],
+     [
+      1798900692,
+      171000
      ]
     ]
    }
@@ -847,7 +879,7 @@
   {
    "title": "2000 Land Rover Discovery II SD",
    "url": "https://bringatrailer.com/listing/2000-land-rover-discovery-ii-79/",
-   "bid": 17000,
+   "bid": 18250,
    "end": 1798915080,
    "no_reserve": false,
    "watchers": null,
@@ -892,7 +924,7 @@
   {
    "title": "2008 Ford F-350 King Ranch Crew Cab Power Stroke 4\u00d74",
    "url": "https://bringatrailer.com/listing/2008-ford-f-350-49/",
-   "bid": 13000,
+   "bid": 13500,
    "end": 1798915260,
    "no_reserve": false,
    "watchers": null,
@@ -952,7 +984,7 @@
   {
    "title": "1969 Lincoln Continental Mark III",
    "url": "https://bringatrailer.com/listing/1969-lincoln-continental-mark-iii-24/",
-   "bid": 7250,
+   "bid": 7500,
    "end": 1798915440,
    "no_reserve": false,
    "watchers": null,
@@ -967,7 +999,7 @@
   {
    "title": "1983 Rolls-Royce Silver Spur",
    "url": "https://bringatrailer.com/listing/1983-rolls-royce-silver-spur-7-2/",
-   "bid": 3333,
+   "bid": 3450,
    "end": 1798915500,
    "no_reserve": true,
    "watchers": null,
@@ -1027,7 +1059,7 @@
   {
    "title": "American National Lincoln Tandem Pedal Car",
    "url": "https://bringatrailer.com/listing/pedal-car-93/",
-   "bid": 3500,
+   "bid": 4001,
    "end": 1798915740,
    "no_reserve": true,
    "watchers": null,
